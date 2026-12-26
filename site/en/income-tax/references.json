@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "et-proc-979-2016",
+    "type": "legislation",
+    "title": "Federal Income Tax Proclamation No. 979/2016",
+    "publisher": "Federal Negarit Gazette, 22nd Year No. 104",
+    "publisher-place": "Addis Ababa",
+    "issued": {"date-parts": [[2016, 8, 18]]},
+    "URL": "https://justice.gov.et/en/law/federal-income-tax-proclamation/",
+    "note": "The Ministry of Justice copy holds the Amharic text only; the English text was read on a facsimile of the bilingual Gazette (22nd Year No. 104) obtained from a private mirror. Art. 10 and 11 (employment income), art. 102 (application from 8 July 2016)."
+  },
+  {
+    "id": "et-proc-1395-2025",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Proclamation No. 1395/2025",
+    "publisher": "Federal Negarit Gazette, 31st Year No. 64",
+    "publisher-place": "Addis Ababa",
+    "issued": {"date-parts": [[2025, 9, 1]]},
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1395-2017.pdf",
+    "note": "Bilingual facsimile published by the Ministry of Justice. Art. 2(6) replaces art. 11 of Proclamation 979/2016 (Gazette p. 19143); art. 4(3) applies it to income derived from 8 July 2025 (p. 19180)."
+  },
+  {
+    "id": "et-reg-410-2017",
+    "type": "legislation",
+    "title": "Council of Ministers Federal Income Tax Regulation No. 410/2017",
+    "publisher": "Federal Negarit Gazette",
+    "publisher-place": "Addis Ababa",
+    "issued": {"date-parts": [[2017, 8, 24]]},
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-410-2009.pdf",
+    "note": "Implementing regulation of Proclamation 979/2016; amended by Regulations 485/2021 and 520/2022."
+  }
+]

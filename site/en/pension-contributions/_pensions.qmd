@@ -1,3 +1,62 @@
-# Overview
+# Pension contributions {#sec-pensions}
 
-<!-- TODO (G4) : chapitre à rédiger depuis dispositifs/. -->
+<!-- Un seul sujet : les taux de cotisation aux régimes fédéraux de pension. Chaque valeur est reliée
+à un texte et à un statut : voir dispositifs/cotisations-retraite.yml. -->
+
+This chapter covers the contributions paid by employees and employers to Ethiopia's two federal pension
+schemes: the scheme for public servants, which has a separate fund for the military and the police, and
+the scheme for employees of private organisations. It gives the rates set by the two Proclamations of
+2022 and ties each to its article.
+
+## Overview {#sec-pen-overview}
+
+On 18 March 2022 two Proclamations, published the same day in the Federal Negarit Gazette, replaced the
+pension laws of 2011 and their 2015 amendments. Each comes into force on its publication
+[@et-proc-1267-2022, art. 64; @et-proc-1268-2022, art. 63]. Contributions are a share of the salary,
+split between the employer and the employee (@tbl-pen-rates).
+
+| Fund | Employer | Employee | Total | Text |
+|---|---|---|---|---|
+| Civil servants | 11% | 7% | 18% | 1267/2022, art. 10 |
+| Military and police | 33% | 7% | 40% | 1267/2022, art. 11 |
+| Private organisation employees | 11% | 7% | 18% | 1268/2022, art. 10 |
+
+: Pension contribution rates since 18 March 2022 (share of salary) {#tbl-pen-rates}
+
+## Public servants: Proclamation 1267/2022 {#sec-pen-public}
+
+The Public Servants' Pension Proclamation No. 1267/2022 [@et-proc-1267-2022] repealed Proclamations
+714/2011 and 907/2015. It sets two funds. For the civil service, the government office that employs the
+public servant contributes 11% of the salary and the public servant 7% [@et-proc-1267-2022, art. 10].
+For the military and the police, the office contributes 33% and the employee 7%
+[@et-proc-1267-2022, art. 11].
+
+## Private organisation employees: Proclamation 1268/2022 {#sec-pen-private}
+
+The Private Organization Employees' Pension Proclamation No. 1268/2022 [@et-proc-1268-2022] repealed
+Proclamations 715/2011 and 908/2015 [@et-proc-1268-2022, art. 62]. The employer contributes 11% of the
+employee's salary and the employee 7% [@et-proc-1268-2022, art. 10], the same rates as in the civil
+service.
+
+## What the rates mean for a monthly wage {#sec-pen-cases}
+
+At 7% of the salary, the employee's contribution is 140 birr on a monthly wage of 2,000 birr, 350 birr on
+5,000, 700 birr on 10,000 and 1,400 birr on 20,000, in all three funds. The employer adds 11% of the wage
+for civil servants and private employees, and 33% for the military and the police.
+
+## Employer contributions and the income tax {#sec-pen-tax}
+
+The employer's contribution is exempt from the tax on employment income up to a ceiling. The Federal
+Income Tax Proclamation lists as exempt income "contributions by an employer to a pension, provident, or
+other retirement fund for the benefit of an employee provided the monthly total of contributions does not
+exceed 15% of the monthly employment income of the employee" [@et-proc-979-2016, art. 65(1)(c)]. The
+2025 amendment renumbers that article as Article 68 and adds items to its list without changing this one
+[@et-proc-1395-2025, art. 2(27)]. The 11% employer rate of the civil service and private funds lies within
+the ceiling; the 33% rate of the military and police fund exceeds it.
+
+## Not covered {#sec-pen-limits}
+
+This chapter does not yet give the rates in force before 18 March 2022, under Proclamations 714/2011 and
+715/2011 and their 2015 amendments. Nor does it settle whether the employee's 7% is deducted from the
+income subject to the tax on employment income, or how the 15% ceiling applies to the 33% employer rate of
+the military and police fund: the articles read for this guide do not say.

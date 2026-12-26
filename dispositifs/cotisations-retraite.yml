@@ -4,9 +4,8 @@
 # Taux en part du salaire. Série à fenêtre : commence le 18/03/2022 ; les régimes antérieurs
 # (Proclamations 714/2011 et 715/2011, modifiées par 907/2015 et 908/2015) ne sont pas lus (714 : scan
 # sans texte ; 715 : lien MoJ cassé) — série incomplète, voir docs/notes/backlog.md.
-# Recoupement (source tierce, non citable) : ETMOD v4.1 donne 7 % / 11 % pour les fonctionnaires et le
-# privé (en citant les lois de 2011), mais 25 % salarié / 7 % employeur pour militaires et police, contre
-# 7 % / 33 % dans la 1267/2022 : écart non résolu (règle antérieure ou inversion).
+# Recoupements avec des sources tierces (non citables), dont un écart sur militaires et police :
+# docs/notes/sources-legislatives.md, § 3.
 
 id: cotisations-retraite
 titre: Cotisations de retraite (fonction publique, secteur privé, militaires et police)

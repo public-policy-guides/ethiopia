@@ -1,0 +1,60 @@
+"""Garde-fous minimaux du contenu publié (sans rendu, sans réseau)."""
+
+import json
+import re
+from pathlib import Path
+
+import yaml
+
+RACINE = Path(__file__).resolve().parents[1]
+PUBLIC = [p for p in (RACINE / "site").rglob("*")
+          if p.suffix in {".qmd", ".json"} and "_site" not in p.parts and ".quarto" not in p.parts
+          and "_gen" not in p.parts] + sorted((RACINE / "dispositifs").glob("*.yml"))
+SECONDAIRES = re.compile(r"southmod|etmod|taxdev|ey global tax news|globaltaxnews\.ey\.com|@ey-", re.I)
+
+
+def test_dispositifs_lisibles():
+    for p in sorted((RACINE / "dispositifs").glob("*.yml")):
+        assert isinstance(yaml.safe_load(p.read_text(encoding="utf-8")), dict), p.name
+
+
+def test_references_valides_et_uniques():
+    for p in sorted((RACINE / "site").glob("*/*/references.json")):
+        ids = [r["id"] for r in json.loads(p.read_text(encoding="utf-8"))]
+        assert len(ids) == len(set(ids)), p
+
+
+def test_pas_de_source_secondaire_publique():
+    fautifs = [str(p.relative_to(RACINE)) for p in PUBLIC if SECONDAIRES.search(p.read_text(encoding="utf-8"))]
+    assert not fautifs, fautifs
+
+
+def _impot(salaire, bareme):
+    total = 0.0
+    for i, (seuil, taux) in enumerate(bareme):
+        haut = bareme[i + 1][0] if i + 1 < len(bareme) else float("inf")
+        if salaire > seuil:
+            total += (min(salaire, haut) - seuil) * taux
+    return total
+
+
+def test_cas_types_impot_conformes_au_dispositif():
+    """Le tableau des cas-types du chapitre suit les barèmes de dispositifs/impot-revenu-salaires.yml."""
+    d = yaml.safe_load((RACINE / "dispositifs" / "impot-revenu-salaires.yml").read_text(encoding="utf-8"))
+    valeurs = d["parametres"][0]["valeurs"]
+    texte = (RACINE / "site" / "en" / "income-tax" / "_income_tax.qmd").read_text(encoding="utf-8")
+    for salaire in (2000, 5000, 10000, 20000):
+        avant = _impot(salaire, valeurs["2016-07-08"])
+        apres = _impot(salaire, valeurs["2025-07-08"])
+        ligne = (f"| {salaire:,} | {avant:,.2f} | {avant / salaire:.1%} | {apres:,.2f} | {apres / salaire:.1%} |")
+        assert ligne in texte, ligne
+
+
+def test_cotisations_conformes_au_dispositif():
+    d = yaml.safe_load((RACINE / "dispositifs" / "cotisations-retraite.yml").read_text(encoding="utf-8"))
+    taux = {p["id"]: p["valeurs"]["2022-03-18"] for p in d["parametres"]}
+    texte = (RACINE / "site" / "en" / "pension-contributions" / "_pensions.qmd").read_text(encoding="utf-8")
+    for fonds, cle in (("Civil servants", "fonction_publique"), ("Military and police", "militaires_police"),
+                       ("Private organisation employees", "prive")):
+        e, s = taux[f"taux_employeur_{cle}"], taux[f"taux_salarie_{cle}"]
+        assert f"| {fonds} | {e:.0%} | {s:.0%} | {e + s:.0%} |" in texte, fonds

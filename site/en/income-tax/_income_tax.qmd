@@ -1,3 +1,87 @@
-# Overview
+# Income tax on employment income {#sec-income-tax}
 
-<!-- TODO (G4) : chapitre à rédiger depuis dispositifs/. -->
+<!-- Un seul sujet : le barème mensuel de l'impôt fédéral sur les revenus d'emploi (Schedule A).
+Chaque valeur est reliée à un texte et à un statut : voir dispositifs/impot-revenu-salaires.yml. -->
+
+This chapter covers the federal tax on employment income, the first of the schedules of the Federal
+Income Tax Proclamation No. 979/2016 (Schedule A). It follows one parameter set, the monthly schedule of
+rates and brackets, from the Proclamation of 2016 to its amendment in 2025, and ties each value to the
+text that set it, with its date of publication in the Federal Negarit Gazette and its date of effect.
+
+## Overview {#sec-eit-overview}
+
+Employment income is taxed month by month. The tax is computed on the total employment income of the
+month, without deduction of expenses [@et-proc-979-2016, art. 10(1)–(3)], and withheld by the employer.
+The income of the months of Nehassie and Pagumen, the latter being the short thirteenth month of the
+Ethiopian calendar, is added together and taxed as the income of a single month
+[@et-proc-979-2016, art. 10(4)].
+
+The schedule is set by article 11 of the Proclamation. Since 2016 it has changed once: the Income Tax
+(Amendment) Proclamation No. 1395/2025 replaced the whole article [@et-proc-1395-2025, art. 2(6)].
+Both texts were published in the Gazette after the date from which they apply (@tbl-eit-texts).
+
+| Proclamation | Gazette | Applies to income derived from | Tax-free up to (birr a month) | Top rate | Top rate above (birr a month) |
+|---|---|---|---|---|---|
+| 979/2016 | 22nd Year No. 104, 18 Aug 2016 | 8 Jul 2016 | 600 | 35% | 10,900 |
+| 1395/2025 | 31st Year No. 64, 1 Sep 2025 | 8 Jul 2025 | 2,000 | 35% | 14,000 |
+
+: Successive schedules of the tax on employment income {#tbl-eit-texts}
+
+## 2016–2025: Proclamation 979/2016 and its seven brackets {#sec-eit-2016}
+
+The Federal Income Tax Proclamation No. 979/2016 was published in the Federal Negarit Gazette on
+18 August 2016 and repealed the Income Tax Proclamation No. 286/2002. It applies "on income derived as of
+8th day of July, 2016" [@et-proc-979-2016, art. 102]: six weeks of income earned before its publication
+fell under the new schedule. The schedule had seven brackets, from a tax-free first 600 birr a month to a
+top rate of 35% above 10,900 birr [@et-proc-979-2016, art. 11].
+
+The Ministry of Justice publishes this Proclamation in Amharic only; the English text quoted here was read
+on a facsimile of the bilingual Gazette held by a private mirror. The Federal Income Tax Regulation
+No. 410/2017 [@et-reg-410-2017], which implements the Proclamation, was not used for this chapter.
+
+## Since 2025: Proclamation 1395/2025 and a tax-free band of 2,000 birr {#sec-eit-2025}
+
+The Income Tax (Amendment) Proclamation No. 1395/2025 was signed and published in the Gazette on
+1 September 2025. It replaced article 11 [@et-proc-1395-2025, art. 2(6)] and applies to income derived
+from 8 July 2025 [@et-proc-1395-2025, art. 4(3)], so that it reached back over the July and August 2025
+payrolls. The tax-free band rose from 600 to 2,000 birr a month, the first positive rate from 10% to 15%,
+and the number of brackets fell from seven to six; the top rate stayed at 35%, now above 14,000 birr
+(@tbl-eit-schedules). How employers settled the tax already withheld in July and August 2025 under the
+old schedule is not covered by the texts read for this chapter.
+
+| Rate | 979/2016, from 8 Jul 2016 | 1395/2025, from 8 Jul 2025 |
+|---|---|---|
+| 0% | 0–600 | 0–2,000 |
+| 10% | 601–1,650 | — |
+| 15% | 1,651–3,200 | 2,001–4,000 |
+| 20% | 3,201–5,250 | 4,001–7,000 |
+| 25% | 5,251–7,800 | 7,001–10,000 |
+| 30% | 7,801–10,900 | 10,001–14,000 |
+| 35% | above 10,900 | above 14,000 |
+
+: Monthly schedules of the tax on employment income (birr a month; each rate applies to the part of
+income within the bracket) {#tbl-eit-schedules}
+
+## What the change means for a monthly wage {#sec-eit-cases}
+
+Applied to a few monthly wages, the 2025 schedule removes the tax at 2,000 birr and lowers it at every
+level shown, by a smaller share of income as the wage rises (@tbl-eit-cases). The figures are computed
+from the two schedules above; the wage is taken as the whole employment income of the month, without any
+exempt allowance.
+
+| Monthly wage (birr) | Tax, 979/2016 | Average rate | Tax, 1395/2025 | Average rate |
+|---|---|---|---|---|
+| 2,000 | 157.50 | 7.9% | 0.00 | 0.0% |
+| 5,000 | 697.50 | 14.0% | 500.00 | 10.0% |
+| 10,000 | 2,045.00 | 20.4% | 1,650.00 | 16.5% |
+| 20,000 | 5,500.00 | 27.5% | 4,950.00 | 24.8% |
+
+: Monthly tax on employment income before and after 8 July 2025 (birr) {#tbl-eit-cases}
+
+## Not covered {#sec-eit-limits}
+
+This chapter does not yet cover the schedule of Proclamation 286/2002, in force before 8 July 2016; the
+exempt allowances and benefits in kind defined by Regulation 410/2017 and its amendments; or whether the
+employee's pension contribution is deducted before the schedule is applied. The exemption of the
+employer's pension contribution, up to 15% of monthly employment income, is set out in the pension
+contributions volume.

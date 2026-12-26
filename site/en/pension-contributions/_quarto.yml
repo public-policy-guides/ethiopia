@@ -3,8 +3,6 @@ project:
   type: book
   output-dir: _site
 lang: en
-filters:
-- _socle_verification.lua
 book:
   title: Pension contributions
   repo-url: https://github.com/public-policy-guides/ethiopia

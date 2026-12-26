@@ -29,11 +29,3 @@ Current taxes on income and social contributions paid by employees and employers
   Employee and employer contribution rates to the public servants' and private organisation employees' pension schemes since 2022.
 
 :::
-
-## Other pages
-
-::: {.pages-generales}
-
-- [How this guide is verified](verification.html)
-
-:::

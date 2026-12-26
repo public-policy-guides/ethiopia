@@ -1,2 +1,42 @@
 # Glossaire du recueil (socle.glossaire) : source des annexes `_glossaire.qmd` et des infobulles.
-entries: []
+# Une entrée par notion, bloc `en:` (édition anglaise). `source_definition` : une clé d'un
+# site/en/*/references.json, avec localisation.
+entries:
+  - id: schedule-a
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-979-2016, locator: "art. 10 and 11"}
+    references: []
+    voir_aussi: [negarit-gazeta]
+    en:
+      terme: Schedule A
+      definition: >-
+        The schedule of the Federal Income Tax Proclamation No. 979/2016 that taxes employment income,
+        month by month, on the total income of the month, withheld by the employer.
+      synonymes: [Employment income tax]
+
+  - id: negarit-gazeta
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1395-2025, locator: "masthead"}
+    references: []
+    voir_aussi: []
+    en:
+      terme: Federal Negarit Gazette
+      definition: >-
+        The official gazette of the Federal Democratic Republic of Ethiopia, in which Proclamations and
+        Regulations are published in Amharic and English.
+      synonymes: [Negarit Gazeta]
+
+  - id: pagumen
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-979-2016, locator: "art. 10(4)"}
+    references: []
+    voir_aussi: [schedule-a]
+    en:
+      terme: Pagumen
+      definition: >-
+        The short thirteenth month of the Ethiopian calendar; for the tax on employment income, its
+        income is added to that of Nehassie and taxed as a single month.
+      synonymes: [Pagume]

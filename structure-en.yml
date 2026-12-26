@@ -25,9 +25,6 @@ site:
   parties_mono_volume: aplatir
   pages_generales:
   - index
-  - id: verification
-    menu: true
-  verification: true
 parties:
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
