@@ -103,6 +103,21 @@ def test_indemnites_conformes_au_dispositif():
     assert f"| {v['per_diem_birr']} birr or {v['per_diem_part_salaire']:.0%} of salary, whichever is higher |" in texte
 
 
+def test_avantages_en_nature_conformes_au_dispositif():
+    """Le tableau et l'exemple du véhicule suivent dispositifs/avantages-en-nature.yml (Règlement 410/2017)."""
+    d = yaml.safe_load((RACINE / "dispositifs" / "avantages-en-nature.yml").read_text(encoding="utf-8"))
+    v = {p["id"]: p["valeurs"]["2016-07-08"] for p in d["parametres"]}
+    texte = " ".join((RACINE / "site" / "en" / "income-tax" / "_income_tax.qmd").read_text(encoding="utf-8").split())
+    assert f"{v['vehicule_taux_annuel']:.0%} a year of its cost (A × {v['vehicule_taux_annuel']:.0%} / 12)" in texte
+    cout = 2_400_000
+    mois = cout * v["vehicule_taux_annuel"] / 12
+    assert (f"cost the employer {cout:,} birr thus adds {mois:,.0f} birr a month to employment income, and "
+            f"{mois * v['vehicule_abattement_plus_5_ans']:,.0f} birr after five years") in texte
+    assert f"| {v['biens_services_part_prix']:.0%} of the normal selling price |" in texte
+    assert f"may not exceed {v['plafond_impot_part_salaire']:.0%} of the salary" in texte
+    assert "{#sec-eit-fringe}" in texte
+
+
 def test_ancres_du_glossaire_connues_et_sourcees():
     """Chaque [terme](#g-id) renvoie à une entrée de glossaire.yml dont la source est dans le volume."""
     entrees = {e["id"]: e for e in yaml.safe_load((RACINE / "glossaire.yml").read_text(encoding="utf-8"))["entries"]}

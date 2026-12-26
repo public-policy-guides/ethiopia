@@ -71,6 +71,42 @@
     "note": "Published in the Federal Negarit Gazette on 24 August 2017. Article 19(1) caps the tax on fringe benefits; Article 71 applies the Regulation to income derived as of 8 July 2016. Amended by Regulations 485/2021 and 520/2022, which do not touch employment income. Read on the Ministry of Justice facsimile."
   },
   {
+    "id": "et-reg-485-2021",
+    "type": "legislation",
+    "title": "Council of Ministers Federal Income Tax Regulation (Amendment) No. 485/2021",
+    "publisher": "Federal Negarit Gazette No. 46",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          10,
+          29
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-485-2014.pdf",
+    "note": "Art. 2 replaces or adds Articles 34, 40, 42(1), 42(5), 44(2), 56(1) and 68 of Regulation 410/2017 (leases, depreciation, losses, foreign exchange losses, capital assets); none of Articles 7 to 19 on fringe benefits. Read on the Ministry of Justice facsimile."
+  },
+  {
+    "id": "et-reg-520-2022",
+    "type": "legislation",
+    "title": "Council of Ministers Federal Income Tax (Amendment) Regulation No. 520/2022",
+    "publisher": "Federal Negarit Gazette No. 49",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          8,
+          22
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-520-2014.pdf",
+    "note": "Art. 2 adds paragraph (d) to Article 54(1) of Regulation 410/2017 (share premium in foreign currency); no change to employment income. Read on the Ministry of Justice facsimile."
+  },
+  {
     "id": "et-dir-200-2013",
     "type": "legislation",
     "title": "Ministry of Finance Directive No. 200/2013 on the implementation of income exempt from income tax",

@@ -1,0 +1,61 @@
+# Dispositif « avantages en nature inclus dans le revenu d'emploi » (Éthiopie, fédéral).
+# Saisi le 26/12/2026 d'après le Règlement du Conseil des ministres n° 410/2017 (Negarit Gazeta n° 82, 24/08/2017),
+# fac-similé bilingue du ministère de la Justice ; PDF hors git (sources/pdf/moj-reg-410-2017.pdf, SHA-256 dans
+# sources/provenance-pdf.csv). Modifié par les règlements 485/2021 (art. 34, 40, 42, 44, 56, 68) et 520/2022
+# (art. 54(1)(d)) : aucun ne touche les art. 7 à 19 (lus le 26/12/2026).
+# Base légale : Proclamation 979/2016, art. 12(1)(b) et 12(4). Avant le 08/07/2016 (Proclamation 286/2002, art. 12(1) :
+# « in cash or in kind ») : règles de valorisation non lues — série à fenêtre.
+
+id: avantages-en-nature
+titre: Valorisation des avantages en nature inclus dans le revenu d'emploi
+etapes:
+  - id: reg-410-2017
+    date_effet: "2016-07-08"
+    nature: >
+      Dix avantages en nature (art. 8(1)) : remise de dette (valeur : montant remis, art. 9(2)) ; personnel de maison
+      (sa rémunération, art. 10) ; logement (loyer de marché s'il appartient à l'employeur, loyer payé s'il est loué,
+      art. 11) ; prêt à taux réduit (écart avec le taux débiteur du marché, art. 12) ; repas (coût, art. 13) ;
+      dépenses privées (art. 15) ; biens ou services (75 % du prix de vente normal si l'employeur les vend à sa
+      clientèle, coût sinon, art. 16(2)) ; actions (art. 17) ; véhicule (coût d'acquisition × 5 % / 12 par mois,
+      droits et taxes exonérés compris, art. 14(2) ; 50 % après cinq ans de détention, art. 14(4)) ; avantage
+      résiduel (valeur de marché, art. 18). Chaque valeur diminuée de ce que paie le salarié. Exclusions (art. 8(2)
+      et 8(4)) : revenus exonérés, avantages minimes, cantine ouverte à tous, logement en zone reculée (non-cadres),
+      téléphone mobile, frais de scolarité, gardiennage, repas du personnel de l'hôtellerie-restauration, uniformes.
+      Plafond : l'impôt total sur les avantages en nature n'excède pas 10 % du salaire, hors autres avantages
+      (art. 19) ; le texte ne dit pas comment isoler cet impôt. Applicable aux revenus perçus à compter du
+      08/07/2016 (art. 71).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Council of Ministers Federal Income Tax Regulation No. 410/2017"
+        article: "art. 7(2), 8 à 19 et 71"
+        jo: "Federal Negarit Gazeta n° 82, 24 août 2017, p. 9852-9859"
+        url: https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-410-2009.pdf
+        lecture: Fac-similé bilingue du ministère de la Justice (couche texte, anglais), lu le 26/12/2026.
+
+parametres:
+  - id: vehicule_taux_annuel
+    libelle: Véhicule de fonction à usage privé, valeur annuelle en part du coût d'acquisition
+    champ: coût d'acquisition du véhicule (ou valeur de marché au début du crédit-bail)
+    unite: "%"
+    valeurs: {"2016-07-08": 0.05}
+    etapes: {"2016-07-08": reg-410-2017}
+  - id: vehicule_abattement_plus_5_ans
+    libelle: Véhicule détenu depuis plus de cinq ans, part du coût retenue
+    champ: coût d'acquisition du véhicule
+    unite: "%"
+    valeurs: {"2016-07-08": 0.5}
+    etapes: {"2016-07-08": reg-410-2017}
+  - id: biens_services_part_prix
+    libelle: Biens ou services vendus par l'employeur à sa clientèle, part du prix de vente normal
+    champ: prix de vente normal
+    unite: "%"
+    valeurs: {"2016-07-08": 0.75}
+    etapes: {"2016-07-08": reg-410-2017}
+  - id: plafond_impot_part_salaire
+    libelle: Plafond de l'impôt total sur les avantages en nature, en part du salaire
+    champ: salaire mensuel hors autres avantages liés à l'emploi
+    unite: "%"
+    valeurs: {"2016-07-08": 0.10}
+    etapes: {"2016-07-08": reg-410-2017}
