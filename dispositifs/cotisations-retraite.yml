@@ -1,0 +1,93 @@
+# Dispositif « cotisations de retraite » (Éthiopie, régimes fédéraux).
+# Saisi le 26/12/2026 (Q89 a, étape 2) d'après les fac-similés du Federal Negarit Gazeta publiés par le
+# Ministry of Justice ; PDF hors git (sources/pdf/, SHA-256 dans sources/provenance-pdf.csv).
+# Taux en part du salaire. Série à fenêtre : commence le 18/03/2022 ; les régimes antérieurs
+# (Proclamations 714/2011 et 715/2011, modifiées par 907/2015 et 908/2015) ne sont pas lus (714 : scan
+# sans texte ; 715 : lien MoJ cassé) — série incomplète, voir docs/notes/backlog.md.
+# Recoupement (source tierce, non citable) : ETMOD v4.1 donne 7 % / 11 % pour les fonctionnaires et le
+# privé (en citant les lois de 2011), mais 25 % salarié / 7 % employeur pour militaires et police, contre
+# 7 % / 33 % dans la 1267/2022 : écart non résolu (règle antérieure ou inversion).
+
+id: cotisations-retraite
+titre: Cotisations de retraite (fonction publique, secteur privé, militaires et police)
+etapes:
+  - id: proc-1267-2022
+    date_effet: "2022-03-18"
+    regime: fonction publique
+    nature: >
+      Public Servants' Pension Proclamation No. 1267/2022. Fonds de pension de la fonction publique
+      civile (art. 10) : 11 % à la charge de l'administration employeur, 7 % à la charge de l'agent.
+      Fonds des militaires et de la police (art. 11) : 33 % à la charge de l'administration, 7 % à la
+      charge de l'agent. En vigueur à la publication au Negarit Gazeta (art. 64). Abroge les
+      Proclamations 714/2011 et 907/2015.
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Public Servants' Pension Proclamation No. 1267/2022"
+        article: "art. 10, 11 et 64"
+        jo: "Federal Negarit Gazette, 28th Year No. 15, Addis Ababa, 18 March 2022"
+        url: https://justice.gov.et/en/law/public-servants-pension-proclamation/
+        lecture: PDF officiel du MoJ (bilingue, couche texte), PDF p. 10 (art. 10-11) et dernière page (art. 64).
+
+  - id: proc-1268-2022
+    date_effet: "2022-03-18"
+    regime: secteur privé
+    nature: >
+      Private Organization Employees' Pension Proclamation No. 1268/2022, art. 10 : cotisations au fonds
+      de pension des salariés des organisations privées, assises sur le salaire — 11 % à la charge de
+      l'employeur, 7 % à la charge du salarié. En vigueur à la publication (art. 63). Abroge les
+      Proclamations 715/2011 et 908/2015 (art. 62).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Private Organization Employees' Pension Proclamation No. 1268/2022"
+        article: "art. 10, 62 et 63"
+        jo: "Federal Negarit Gazette, 28th Year No. 16, Addis Ababa, 18 March 2022, p. 14067"
+        url: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation/
+        lecture: PDF officiel du MoJ (bilingue, couche texte), PDF p. 7 (art. 10) et dernière page.
+
+parametres:
+  - id: taux_employeur_fonction_publique
+    libelle: Cotisation employeur, fonction publique civile
+    champ: salaire de l'agent
+    unite: "%"
+    regime: fonction publique
+    valeurs: {"2022-03-18": 0.11}
+    etapes: {"2022-03-18": proc-1267-2022}
+  - id: taux_salarie_fonction_publique
+    libelle: Cotisation salariale, fonction publique civile
+    champ: salaire de l'agent
+    unite: "%"
+    regime: fonction publique
+    valeurs: {"2022-03-18": 0.07}
+    etapes: {"2022-03-18": proc-1267-2022}
+  - id: taux_employeur_militaires_police
+    libelle: Cotisation employeur, militaires et police
+    champ: salaire de l'agent
+    unite: "%"
+    regime: fonction publique
+    valeurs: {"2022-03-18": 0.33}
+    etapes: {"2022-03-18": proc-1267-2022}
+  - id: taux_salarie_militaires_police
+    libelle: Cotisation salariale, militaires et police
+    champ: salaire de l'agent
+    unite: "%"
+    regime: fonction publique
+    valeurs: {"2022-03-18": 0.07}
+    etapes: {"2022-03-18": proc-1267-2022}
+  - id: taux_employeur_prive
+    libelle: Cotisation employeur, secteur privé
+    champ: salaire du salarié
+    unite: "%"
+    regime: secteur privé
+    valeurs: {"2022-03-18": 0.11}
+    etapes: {"2022-03-18": proc-1268-2022}
+  - id: taux_salarie_prive
+    libelle: Cotisation salariale, secteur privé
+    champ: salaire du salarié
+    unite: "%"
+    regime: secteur privé
+    valeurs: {"2022-03-18": 0.07}
+    etapes: {"2022-03-18": proc-1268-2022}
