@@ -1,0 +1,56 @@
+# Manifeste de l'édition « en » (engendré par ppg-init, relu sur le modèle de ../ghana/structure-en.yml).
+# Volumes rangés par compte (gabarit sequence-comptes).
+site:
+  titre: Ethiopia policy guide
+  sous_titre: History, texts, data and analysis of public policy
+  auteur: ''
+  langue: en
+  langues:
+  - en
+  langue_defaut: en
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
+  couleur_principale: '#1b6b4f'
+  repo_url: https://github.com/public-policy-guides/ethiopia
+  include_after_body:
+  - _glossaire.infobulles.html
+  bibliography:
+  - references.json
+  - ../references.json
+  objet: Ethiopia's income tax on employment income since 2016 and its pension contributions since 2022, each value
+    dated and tied to the Proclamation or Regulation that set it.
+  gabarit_parties: sequence-comptes
+  comptes_vides: masquer
+  volume_mono_chapitre: entree
+  parties_mono_volume: aplatir
+  pages_generales:
+  - index
+  - id: verification
+    menu: true
+  verification: true
+parties:
+- titre: IV. Secondary distribution of income
+  compte: distribution_secondaire
+  resume: Current taxes on income and social contributions paid by employees and employers.
+  volumes:
+  - slug: income-tax
+    titre: Income tax on employment income
+    resume: The monthly schedule withheld by employers (Schedule A), Proclamation by Proclamation since 2016.
+    chapitres:
+    - index.qmd
+    - _income_tax.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Pension contributions, volume: pension-contributions}
+  - slug: pension-contributions
+    titre: Pension contributions
+    resume: Employee and employer contribution rates to the public servants' and private organisation employees'
+      pension schemes since 2022.
+    chapitres:
+    - index.qmd
+    - _pensions.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Income tax on employment income, volume: income-tax}

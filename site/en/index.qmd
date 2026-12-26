@@ -1,0 +1,39 @@
+---
+title: Ethiopia policy guide
+subtitle: History, texts, data and analysis of public policy
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+::: {.objet-precis}
+Ethiopia's income tax on employment income since 2016 and its pension contributions since 2022, each value dated and tied to the Proclamation or Regulation that set it.
+:::
+
+## Parts
+
+::: {.sommaire-parties}
+
+### IV. Secondary distribution of income {#partie-1}
+
+[Secondary distribution of income account]{.etiquette-compte}
+
+Current taxes on income and social contributions paid by employees and employers.
+
+- [Income tax on employment income](./income-tax/)
+
+  The monthly schedule withheld by employers (Schedule A), Proclamation by Proclamation since 2016.
+
+- [Pension contributions](./pension-contributions/)
+
+  Employee and employer contribution rates to the public servants' and private organisation employees' pension schemes since 2022.
+
+:::
+
+## Other pages
+
+::: {.pages-generales}
+
+- [How this guide is verified](verification.html)
+
+:::
