@@ -101,7 +101,9 @@ other retirement fund for the benefit of an employee provided the monthly total 
 exceed 15% of the monthly employment income of the employee" [@et-proc-979-2016, art. 65(1)(c)]. The
 2025 amendment renumbers that article as Article 68 and adds items to its list without changing this one
 [@et-proc-1395-2025, art. 2(27)]. The 11% employer rate of the civil service and private funds lies within
-the ceiling; the 33% rate of the military and police fund exceeds it.
+the ceiling; the 33% rate of the military and police fund exceeds it. The same list exempts the benefits
+themselves, "a pension to the extent exempt from tax under the Public Servants Pension Proclamation or the
+Private Organisation Employees' Pension Proclamation" [@et-proc-979-2016, art. 65(1)(d)].
 
 The employee's contribution has no such exemption. The 2022 Proclamations, like those of 2011, provide
 that "no tax shall be payable on benefits received, pension contributions collected and profits earned
