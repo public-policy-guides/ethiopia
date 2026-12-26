@@ -1,6 +1,6 @@
 # Dispositif « cotisations de retraite » (Éthiopie, régimes fédéraux).
 # Saisi le 26/12/2026 d'après les fac-similés du Federal Negarit Gazeta publiés par le Ministry of Justice ;
-# PDF hors git (sources/pdf/, SHA-256 dans sources/provenance-pdf.csv). Taux en part du salaire.
+# PDF hors git (~/data/policy-guides-sources/ethiopia/corpus/, SHA-256 dans ~/data/policy-guides-sources/ethiopia/corpus/provenance.csv). Taux en part du salaire.
 # 2011-2022 : Proclamations 714/2011 et 715/2011 (scans sans couche texte, lus à l'œil sur les pages utiles,
 # 26/12/2026). Montée progressive des taux (714 art. 59(2), 715 art. 57(2)) : « first year … from the effective
 # date » ; la version amharique compte aussi « depuis le jour d'entrée en vigueur, pour un an » (lue à l'œil

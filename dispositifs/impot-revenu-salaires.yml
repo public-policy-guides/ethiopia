@@ -1,6 +1,6 @@
 # Dispositif « impôt sur les revenus d'emploi » (Éthiopie, Schedule A, fédéral).
 # Saisi le 26/12/2026 (Q89 a, étape 2) d'après les fac-similés du Federal Negarit Gazeta ; PDF hors git
-# (sources/pdf/, liste et SHA-256 dans sources/provenance-pdf.csv). Aucune valeur sans lecture du texte.
+# (~/data/policy-guides-sources/ethiopia/corpus/, liste et SHA-256 dans ~/data/policy-guides-sources/ethiopia/corpus/provenance.csv). Aucune valeur sans lecture du texte.
 # Barème : [[seuil inférieur, taux marginal]] en birr par MOIS. Les textes écrivent les tranches en birr
 # entiers (« 601–1 650 ») : le seuil saisi est la borne haute de la tranche précédente (600, 1 650…),
 # taux applicable au-delà. Datation « paie » : retenue mensuelle par l'employeur (art. 10 et 88 de la 979),

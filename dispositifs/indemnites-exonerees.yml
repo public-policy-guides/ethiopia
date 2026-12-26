@@ -1,7 +1,7 @@
 # Dispositif « indemnités exonérées de l'impôt sur les revenus d'emploi » (Éthiopie, fédéral).
 # Saisi le 26/12/2026 d'après la Directive du ministre des Finances n° 200/2013 (listée aussi sous le n° 1/2011),
-# PDF du ministère des Finances (amharique seul, couche texte) ; PDF hors git (sources/pdf/mof-directive-1-2011.pdf,
-# SHA-256 dans sources/provenance-pdf.csv). Lecture de l'amharique par l'agent : traduction à faire relire.
+# PDF du ministère des Finances (amharique seul, couche texte) ; PDF hors git (~/data/policy-guides-sources/ethiopia/corpus/mof/mof-directive-1-2011.pdf,
+# SHA-256 dans ~/data/policy-guides-sources/ethiopia/corpus/provenance.csv). Lecture de l'amharique par l'agent : traduction à faire relire.
 # Dates : signée le 20 Megabit 2011 E.C., en vigueur le 1er Miyazia 2011 E.C. (art. 14) ; conversions CALCULÉES
 # (29/03/2019 et 09/04/2019). Avant le 09/04/2019 : directives 21/2001 et 102/2007 de l'ERCA (abrogées, art. 13),
 # non lues — série à fenêtre.
