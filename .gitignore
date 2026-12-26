@@ -71,3 +71,7 @@ data/diagnostics/
 .claude/
 .pi/
 sources/pdf/
+
+# rendu des pages générales (ppg-assemble)
+site/*/*.html
+site/*/*_files/
