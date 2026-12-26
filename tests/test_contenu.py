@@ -112,3 +112,15 @@ def test_ancres_du_glossaire_connues_et_sourcees():
             for a in re.findall(r"\(#g-([a-z0-9-]+)\)", q.read_text(encoding="utf-8")):
                 assert a in entrees, (q.name, a)
                 assert entrees[a]["source_definition"]["ref"] in ids, (vol.name, a)
+
+
+def test_taux_2003_conformes_au_dispositif():
+    """Les taux de la Proclamation 345/2003 cités au chapitre suivent dispositifs/cotisations-retraite.yml."""
+    d = yaml.safe_load((RACINE / "dispositifs" / "cotisations-retraite.yml").read_text(encoding="utf-8"))
+    v = {p["id"]: p["valeurs"].get("2003-06-08") for p in d["parametres"]}
+    texte = " ".join((RACINE / "site" / "en" / "pension-contributions" / "_pensions.qmd").read_text(
+        encoding="utf-8").split())
+    assert (f"employer paid {v['taux_employeur_fonction_publique']:.0%} of the salary and the public servant "
+            f"{v['taux_salarie_fonction_publique']:.0%} [@et-proc-345-2003, art. 5]") in texte
+    assert (f"employer paid {v['taux_employeur_militaires_police']:.0%} and the member of the defence force or the "
+            f"police {v['taux_salarie_militaires_police']:.0%} [@et-proc-345-2003, art. 6]") in texte

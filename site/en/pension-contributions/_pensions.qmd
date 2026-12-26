@@ -5,7 +5,7 @@
 
 This chapter covers the contributions paid by employees and employers to Ethiopia's two federal pension
 schemes: the scheme for public servants, which has a separate fund for the military and the police, and
-the scheme for employees of private organisations. It gives the rates set by the two Proclamations of
+the scheme for employees of private organisations. It gives the rates set for public servants in 2003, those set by the two Proclamations of
 2011, which phased them in over four years, and by the two Proclamations of 2022, and ties each to its
 article.
 
@@ -23,6 +23,16 @@ split between the employer and the employee (@tbl-pen-rates).
 | Private organisation employees | 11% | 7% | 18% | 1268/2022, art. 10 |
 
 : Pension contribution rates since 18 March 2022 (share of salary) {#tbl-pen-rates}
+
+## 2003–2011: public servants under Proclamation 345/2003 {#sec-pen-2003}
+
+The Public Servants' Pensions Proclamation No. 345/2003 came into force on 8 June 2003, the day of its
+publication [@et-proc-345-2003, art. 56], and repealed the pension laws of 1963 [@et-proc-345-2003,
+art. 55]. It set up a Civil Service Fund and a Military and Police Service Fund. To the first, the
+employer paid 6% of the salary and the public servant 4% [@et-proc-345-2003, art. 5]; to the second, the
+employer paid 16% and the member of the defence force or the police 4% [@et-proc-345-2003, art. 6]. Its
+amendments of 2004 and 2009 left these rates unchanged, and it was repealed by Proclamation 714/2011
+[@et-proc-714-2011, art. 62].
 
 ## 2011–2022: Proclamations 714/2011 and 715/2011 {#sec-pen-2011}
 
@@ -104,7 +114,7 @@ income to which the schedule applies.
 
 ## Not covered {#sec-pen-limits}
 
-This chapter does not yet give the rates in force before 24 June 2011, nor how the steps of 2011 to 2014
+This chapter does not yet give the rates in force before 8 June 2003, nor how the steps of 2011 to 2014
 were applied in practice, by anniversary of the Proclamations as the texts read or by fiscal year. Nor
 does it settle how the 15% ceiling applies to the 33% employer rate of the military and police fund, to the excess only
 or to the whole contribution: the articles read for this guide do not say.

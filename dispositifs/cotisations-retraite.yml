@@ -8,12 +8,35 @@
 # (24/06/2012, 2013, 2014) CALCULÉES en années glissantes depuis le 24/06/2011. Secteur privé : paiement des
 # cotisations à compter du 08/07/2011 (715 art. 57(6)(a), PDF p. 25), d'où la première date des taux privés.
 # Les amendements 907/2015 et 908/2015 ne touchent pas les taux.
-# Avant le 24/06/2011 (Proclamation 345/2003, fonctionnaires) : non lu — série à fenêtre.
+# 2003-2011 : Proclamation 345/2003 (fonctionnaires ; art. 5-6, p. 3 lue à l'œil le 27/12/2026) ; amendements
+# 424/2004 (art. 13, 17, 30) et 633/2009 (art. 13) sans effet sur les taux. Avant le 08/06/2003 (Proclamations
+# 209/1963 et 199/1963) : non lu — série à fenêtre. Secteur privé avant 2011 : aucun taux saisi.
 # Recoupements avec des sources tierces (non citables) : docs/notes/sources-legislatives.md, § 3.
 
 id: cotisations-retraite
 titre: Cotisations de retraite (fonction publique, secteur privé, militaires et police)
 etapes:
+  - id: proc-345-2003
+    date_effet: "2003-06-08"
+    fin: "2011-06-23"
+    regime: fonction publique
+    nature: >
+      Public Servants' Pensions Proclamation No. 345/2003. Fonds civil : 6 % employeur, 4 % agent (art. 5) ;
+      fonds des militaires et de la police : 16 % employeur, 4 % agent (art. 6), sur le salaire (art. 2(12) :
+      sans déduction de l'impôt sur le revenu). Exonération fiscale des prestations, cotisations collectées et
+      produits du fonds (art. 51). En vigueur le 8 juin 2003 (art. 56) ; abroge les Proclamations 209/1963 et
+      199/1963 (art. 55). Amendée par 424/2004 et 633/2009 sans changement de taux ; abrogée par 714/2011
+      (art. 62).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Public Servants' Pensions Proclamation No. 345/2003"
+        article: "art. 5, 6, 51, 55 et 56"
+        jo: "Federal Negarit Gazeta, 9th Year No. 65, Addis Ababa, 8 June 2003, p. 2211 et 2221"
+        url: https://justice.gov.et/en/law/public-servants-pensions-proclamation/
+        lecture: PDF officiel du MoJ (scan), PDF p. 3 et 13 lues à l'œil le 27/12/2026.
+
   - id: proc-714-2011
     date_effet: "2011-06-24"
     regime: fonction publique
@@ -99,29 +122,29 @@ parametres:
     champ: salaire de l'agent
     unite: "%"
     regime: fonction publique
-    valeurs: {"2011-06-24": 0.07, "2012-06-24": 0.08, "2013-06-24": 0.09, "2014-06-24": 0.11, "2022-03-18": 0.11}
-    etapes: {"2011-06-24": proc-714-2011, "2012-06-24": proc-714-2011, "2013-06-24": proc-714-2011, "2014-06-24": proc-714-2011, "2022-03-18": proc-1267-2022}
+    valeurs: {"2003-06-08": 0.06, "2011-06-24": 0.07, "2012-06-24": 0.08, "2013-06-24": 0.09, "2014-06-24": 0.11, "2022-03-18": 0.11}
+    etapes: {"2003-06-08": proc-345-2003, "2011-06-24": proc-714-2011, "2012-06-24": proc-714-2011, "2013-06-24": proc-714-2011, "2014-06-24": proc-714-2011, "2022-03-18": proc-1267-2022}
   - id: taux_salarie_fonction_publique
     libelle: Cotisation salariale, fonction publique civile
     champ: salaire de l'agent
     unite: "%"
     regime: fonction publique
-    valeurs: {"2011-06-24": 0.05, "2012-06-24": 0.06, "2013-06-24": 0.07, "2022-03-18": 0.07}
-    etapes: {"2011-06-24": proc-714-2011, "2012-06-24": proc-714-2011, "2013-06-24": proc-714-2011, "2022-03-18": proc-1267-2022}
+    valeurs: {"2003-06-08": 0.04, "2011-06-24": 0.05, "2012-06-24": 0.06, "2013-06-24": 0.07, "2022-03-18": 0.07}
+    etapes: {"2003-06-08": proc-345-2003, "2011-06-24": proc-714-2011, "2012-06-24": proc-714-2011, "2013-06-24": proc-714-2011, "2022-03-18": proc-1267-2022}
   - id: taux_employeur_militaires_police
     libelle: Cotisation employeur, militaires et police
     champ: salaire de l'agent
     unite: "%"
     regime: fonction publique
-    valeurs: {"2011-06-24": 0.18, "2012-06-24": 0.2, "2013-06-24": 0.22, "2014-06-24": 0.25, "2022-03-18": 0.33}
-    etapes: {"2011-06-24": proc-714-2011, "2012-06-24": proc-714-2011, "2013-06-24": proc-714-2011, "2014-06-24": proc-714-2011, "2022-03-18": proc-1267-2022}
+    valeurs: {"2003-06-08": 0.16, "2011-06-24": 0.18, "2012-06-24": 0.2, "2013-06-24": 0.22, "2014-06-24": 0.25, "2022-03-18": 0.33}
+    etapes: {"2003-06-08": proc-345-2003, "2011-06-24": proc-714-2011, "2012-06-24": proc-714-2011, "2013-06-24": proc-714-2011, "2014-06-24": proc-714-2011, "2022-03-18": proc-1267-2022}
   - id: taux_salarie_militaires_police
     libelle: Cotisation salariale, militaires et police
     champ: salaire de l'agent
     unite: "%"
     regime: fonction publique
-    valeurs: {"2011-06-24": 0.05, "2012-06-24": 0.06, "2013-06-24": 0.07, "2022-03-18": 0.07}
-    etapes: {"2011-06-24": proc-714-2011, "2012-06-24": proc-714-2011, "2013-06-24": proc-714-2011, "2022-03-18": proc-1267-2022}
+    valeurs: {"2003-06-08": 0.04, "2011-06-24": 0.05, "2012-06-24": 0.06, "2013-06-24": 0.07, "2022-03-18": 0.07}
+    etapes: {"2003-06-08": proc-345-2003, "2011-06-24": proc-714-2011, "2012-06-24": proc-714-2011, "2013-06-24": proc-714-2011, "2022-03-18": proc-1267-2022}
   - id: taux_employeur_prive
     libelle: Cotisation employeur, secteur privé
     champ: salaire du salarié
