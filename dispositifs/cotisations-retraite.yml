@@ -57,17 +57,19 @@ etapes:
       Public Servants' Pension Proclamation No. 1267/2022. Fonds de pension de la fonction publique
       civile (art. 10) : 11 % à la charge de l'administration employeur, 7 % à la charge de l'agent.
       Fonds des militaires et de la police (art. 11) : 33 % à la charge de l'administration, 7 % à la
-      charge de l'agent. En vigueur à la publication au Negarit Gazeta (art. 64). Abroge les
+      charge de l'agent. Exonération fiscale des prestations, cotisations collectées et produits du fonds
+      (art. 58), qui ne vise pas le revenu d'emploi de l'agent. En vigueur à la publication au Negarit Gazeta
+      (art. 64). Abroge les
       Proclamations 714/2011 et 907/2015.
     rupture: true
     portee: rupture
     statut: verifie
     textes:
       - titre: "Public Servants' Pension Proclamation No. 1267/2022"
-        article: "art. 10, 11 et 64"
+        article: "art. 10, 11, 58 et 64"
         jo: "Federal Negarit Gazette, 28th Year No. 15, Addis Ababa, 18 March 2022"
         url: https://justice.gov.et/en/law/public-servants-pension-proclamation/
-        lecture: PDF officiel du MoJ (bilingue, couche texte), PDF p. 10 (art. 10-11) et dernière page (art. 64).
+        lecture: PDF officiel du MoJ (bilingue, couche texte), PDF p. 10 (art. 10-11), p. 44 (art. 58) et dernière page (art. 64).
 
   - id: proc-1268-2022
     date_effet: "2022-03-18"
@@ -75,17 +77,18 @@ etapes:
     nature: >
       Private Organization Employees' Pension Proclamation No. 1268/2022, art. 10 : cotisations au fonds
       de pension des salariés des organisations privées, assises sur le salaire — 11 % à la charge de
-      l'employeur, 7 % à la charge du salarié. En vigueur à la publication (art. 63). Abroge les
+      l'employeur, 7 % à la charge du salarié. Exonération fiscale des prestations, cotisations collectées et
+      produits du fonds (art. 57). En vigueur à la publication (art. 63). Abroge les
       Proclamations 715/2011 et 908/2015 (art. 62).
     rupture: true
     portee: rupture
     statut: verifie
     textes:
       - titre: "Private Organization Employees' Pension Proclamation No. 1268/2022"
-        article: "art. 10, 62 et 63"
+        article: "art. 10, 57, 62 et 63"
         jo: "Federal Negarit Gazette, 28th Year No. 16, Addis Ababa, 18 March 2022, p. 14067"
         url: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation/
-        lecture: PDF officiel du MoJ (bilingue, couche texte), PDF p. 7 (art. 10) et dernière page.
+        lecture: PDF officiel du MoJ (bilingue, couche texte), PDF p. 7 (art. 10), p. 35 (art. 57) et dernière page.
 
 parametres:
   - id: taux_employeur_fonction_publique

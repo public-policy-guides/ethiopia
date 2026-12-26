@@ -96,11 +96,24 @@ exempt allowance.
 
 : Monthly tax on employment income before and after 8 July 2025 (birr) {#tbl-eit-cases}
 
+## The employee's pension contribution and the tax base {#sec-eit-pension}
+
+Neither the 2002 nor the 2016 Proclamation provides for deducting the employee's own pension
+contribution from the income subject to the tax. The 2002 Proclamation counted as employment income "any
+payments or gains in cash or in kind received from employment" [@et-proc-286-2002, art. 12(1)] and
+exempted only the retirement contributions "contributed by employers", up to 15% of the monthly salary
+[@et-proc-286-2002, art. 13(b)]. The 2016 Proclamation applies the schedule to "the total employment
+income received by the employee for the month" [@et-proc-979-2016, art. 10(2)], allows the employee no
+deduction "for any expenditure incurred in deriving employment income" [@et-proc-979-2016, art. 10(3)],
+and its list of exempt income again names only the contributions "by an employer"
+[@et-proc-979-2016, art. 65(1)(c)]. The 2025 amendment adds three items to that list, none of them the
+employee's contribution [@et-proc-1395-2025, art. 2(27)]. On the texts read, the schedule therefore
+applies to the wage before the employee's contribution, as in @tbl-eit-cases. The pension
+Proclamations' own tax exemption is discussed in the pension contributions volume.
+
 ## Not covered {#sec-eit-limits}
 
 This chapter does not yet cover the schedule in force before 8 July 2002; the
-ceilings on exempt allowances set by directive of the Minister; the valuation of each fringe benefit
-under Regulation 410/2017; or whether the
-employee's pension contribution is deducted before the schedule is applied. The exemption of the
-employer's pension contribution, up to 15% of monthly employment income, is set out in the pension
-contributions volume.
+ceilings on exempt allowances set by directive of the Minister; or the valuation of each fringe benefit
+under Regulation 410/2017. The exemption of the employer's pension contribution, up to 15% of monthly
+employment income, is set out in the pension contributions volume.

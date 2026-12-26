@@ -87,9 +87,18 @@ exceed 15% of the monthly employment income of the employee" [@et-proc-979-2016,
 [@et-proc-1395-2025, art. 2(27)]. The 11% employer rate of the civil service and private funds lies within
 the ceiling; the 33% rate of the military and police fund exceeds it.
 
+The employee's contribution has no such exemption. The 2022 Proclamations, like those of 2011, provide
+that "no tax shall be payable on benefits received, pension contributions collected and profits earned
+from investment of pension funds" [@et-proc-1267-2022, art. 58; @et-proc-1268-2022, art. 57]: the
+provision concerns the funds' receipts and payments, and does not say that the employee's contribution is
+excluded from the employee's employment income. The income tax Proclamation lists only the employer's
+contribution among exempt income and allows the employee no deduction for expenditure
+[@et-proc-979-2016, art. 10(3), 65(1)(c)], so that, on the texts read, the employee's 7% is part of the
+income to which the schedule applies.
+
 ## Not covered {#sec-pen-limits}
 
 This chapter does not yet give the rates in force before 24 June 2011, nor establish whether the steps
-of 2011 to 2014 were applied by anniversary of the Proclamations or by fiscal year. Nor does it settle whether the employee's 7% is deducted from the
-income subject to the tax on employment income, or how the 15% ceiling applies to the 33% employer rate of
-the military and police fund: the articles read for this guide do not say.
+of 2011 to 2014 were applied by anniversary of the Proclamations or by fiscal year. Nor does it settle
+how the 15% ceiling applies to the 33% employer rate of the military and police fund, to the excess only
+or to the whole contribution: the articles read for this guide do not say.

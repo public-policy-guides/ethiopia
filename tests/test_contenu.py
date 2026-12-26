@@ -77,3 +77,14 @@ def test_calendrier_2011_conforme_au_dispositif():
                    taux("taux_employeur_militaires_police", date))
         assert taux("taux_employeur_fonction_publique", date) == e
         assert f"| {libelle} | {s:.0%} | {e:.0%} | {m:.0%} |" in texte, libelle
+
+
+def test_assiette_sans_deduction_de_la_cotisation_salariale():
+    """Le barème s'applique au salaire avant cotisation salariale (979 art. 10(2)-(3), 65(1)(c) ; 286 art. 13(b))."""
+    d = yaml.safe_load((RACINE / "dispositifs" / "impot-revenu-salaires.yml").read_text(encoding="utf-8"))
+    etape = next(e for e in d["etapes"] if e["id"] == "proc-979-2016")
+    assert "aucune déduction de la cotisation salariale" in " ".join(etape["nature"].split())
+    texte = (RACINE / "site" / "en" / "income-tax" / "_income_tax.qmd").read_text(encoding="utf-8")
+    for cle in ("@et-proc-286-2002, art. 13(b)", "@et-proc-979-2016, art. 10(2)", "@et-proc-979-2016, art. 65(1)(c)"):
+        assert cle in texte, cle
+    assert "{#sec-eit-pension}" in texte
