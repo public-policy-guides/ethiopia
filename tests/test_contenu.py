@@ -101,3 +101,14 @@ def test_indemnites_conformes_au_dispositif():
             in texte) and v["transport_mobile_part_salaire"] == 0.25
     assert f"| {v['transport_domicile_travail']} birr a month |" in texte
     assert f"| {v['per_diem_birr']} birr or {v['per_diem_part_salaire']:.0%} of salary, whichever is higher |" in texte
+
+
+def test_ancres_du_glossaire_connues_et_sourcees():
+    """Chaque [terme](#g-id) renvoie à une entrée de glossaire.yml dont la source est dans le volume."""
+    entrees = {e["id"]: e for e in yaml.safe_load((RACINE / "glossaire.yml").read_text(encoding="utf-8"))["entries"]}
+    for vol in sorted(p for p in (RACINE / "site" / "en").iterdir() if (p / "references.json").exists()):
+        ids = {r["id"] for r in json.loads((vol / "references.json").read_text(encoding="utf-8"))}
+        for q in [q for q in vol.glob("_*.qmd") if not q.name.startswith("_glossaire")]:
+            for a in re.findall(r"\(#g-([a-z0-9-]+)\)", q.read_text(encoding="utf-8")):
+                assert a in entrees, (q.name, a)
+                assert entrees[a]["source_definition"]["ref"] in ids, (vol.name, a)

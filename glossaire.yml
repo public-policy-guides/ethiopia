@@ -40,3 +40,44 @@ entries:
         The short thirteenth month of the Ethiopian calendar; for the tax on employment income, its
         income is added to that of Nehassie and taxed as a single month.
       synonymes: [Pagume]
+
+  - id: exempt-income
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-979-2016, locator: "art. 2(10) and 65"}
+    references: []
+    voir_aussi: [schedule-a]
+    en:
+      terme: Exempt income
+      definition: >-
+        Income exempt from tax under Schedule E of the Federal Income Tax Proclamation No. 979/2016; it is
+        not part of employment income. The list includes, within limits, employer pension contributions and
+        some allowances.
+      synonymes: []
+
+  - id: per-diem
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-dir-200-2013, locator: "art. 3(c)"}
+    references: []
+    voir_aussi: [exempt-income]
+    en:
+      terme: Per diem
+      definition: >-
+        An allowance paid for lodging, food, drink and related expenses to an employee who travels more than
+        25 km outside the town of the regular workplace to perform the work.
+      synonymes: []
+
+  - id: pension-fund
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-714-2011, locator: "art. 2(19)"}
+    references: []
+    voir_aussi: []
+    en:
+      terme: Pension fund
+      definition: >-
+        A fund established to collect pension contributions and pay benefits under the pension
+        Proclamations; the public servants' scheme has one fund for the civil service and one for the
+        military and the police.
+      synonymes: []

@@ -4,16 +4,16 @@
 Chaque valeur est reliée à un texte et à un statut : voir dispositifs/impot-revenu-salaires.yml. -->
 
 This chapter covers the federal tax on employment income, the first of the schedules of the Federal
-Income Tax Proclamation No. 979/2016 (Schedule A). It follows one parameter set, the monthly schedule of
+Income Tax Proclamation No. 979/2016 ([Schedule A](#g-schedule-a)). It follows one parameter set, the monthly schedule of
 rates and brackets, from the Income Tax Proclamation of 2002 through the Proclamation of 2016 to its
 amendment in 2025, and ties each value to the text that set it, with its date of publication in the
-Federal Negarit Gazette and its date of effect.
+[Federal Negarit Gazette](#g-negarit-gazeta) and its date of effect.
 
 ## Overview {#sec-eit-overview}
 
 Employment income is taxed month by month. The tax is computed on the total employment income of the
 month, without deduction of expenses [@et-proc-979-2016, art. 10(1)–(3)], and withheld by the employer.
-The income of the months of Nehassie and Pagumen, the latter being the short thirteenth month of the
+The income of the months of Nehassie and [Pagumen](#g-pagumen), the latter being the short thirteenth month of the
 Ethiopian calendar, is added together and taxed as the income of a single month
 [@et-proc-979-2016, art. 10(4)].
 
@@ -99,7 +99,7 @@ exempt allowance.
 ## Exempt allowances: Directive No. 200/2013 {#sec-eit-allowances}
 
 The 2016 Proclamation exempts several allowances "subject to the limits set forth in the directive to be
-issued by the Minister": the transport allowance, the hardship allowance, travel expenses and per diem
+issued by the Minister": the transport allowance, the hardship allowance, travel expenses and [per diem](#g-per-diem)
 payments, and free food in mining, manufacturing and agriculture [@et-proc-979-2016, art. 65(1)(a)]. The
 Minister of Finance set those limits in Directive No. 200/2013, signed on 29 March 2019 and in force from
 9 April 2019; it replaced two earlier directives of the Ethiopian Revenues and Customs Authority,
@@ -132,7 +132,7 @@ exempted only the retirement contributions "contributed by employers", up to 15%
 [@et-proc-286-2002, art. 13(b)]. The 2016 Proclamation applies the schedule to "the total employment
 income received by the employee for the month" [@et-proc-979-2016, art. 10(2)], allows the employee no
 deduction "for any expenditure incurred in deriving employment income" [@et-proc-979-2016, art. 10(3)],
-and its list of exempt income again names only the contributions "by an employer"
+and its list of [exempt income](#g-exempt-income) again names only the contributions "by an employer"
 [@et-proc-979-2016, art. 65(1)(c)]. The 2025 amendment adds three items to that list, none of them the
 employee's contribution [@et-proc-1395-2025, art. 2(27)]. On the texts read, the schedule therefore
 applies to the wage before the employee's contribution, as in @tbl-eit-cases. The pension
