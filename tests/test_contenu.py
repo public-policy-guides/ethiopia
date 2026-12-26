@@ -90,3 +90,14 @@ def test_assiette_sans_deduction_de_la_cotisation_salariale():
     for cle in ("@et-proc-286-2002, art. 13(b)", "@et-proc-979-2016, art. 10(2)", "@et-proc-979-2016, art. 65(1)(c)"):
         assert cle in texte, cle
     assert "{#sec-eit-pension}" in texte
+
+
+def test_indemnites_conformes_au_dispositif():
+    """Le tableau des indemnités exonérées suit dispositifs/indemnites-exonerees.yml (Directive 200/2013)."""
+    d = yaml.safe_load((RACINE / "dispositifs" / "indemnites-exonerees.yml").read_text(encoding="utf-8"))
+    v = {p["id"]: p["valeurs"]["2019-04-09"] for p in d["parametres"]}
+    texte = (RACINE / "site" / "en" / "income-tax" / "_income_tax.qmd").read_text(encoding="utf-8")
+    assert (f"a quarter of the monthly salary, at most {v['transport_mobile_plafond']:,} birr a month"
+            in texte) and v["transport_mobile_part_salaire"] == 0.25
+    assert f"| {v['transport_domicile_travail']} birr a month |" in texte
+    assert f"| {v['per_diem_birr']} birr or {v['per_diem_part_salaire']:.0%} of salary, whichever is higher |" in texte

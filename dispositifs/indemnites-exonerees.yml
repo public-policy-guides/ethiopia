@@ -1,0 +1,66 @@
+# Dispositif « indemnités exonérées de l'impôt sur les revenus d'emploi » (Éthiopie, fédéral).
+# Saisi le 27/12/2026 d'après la Directive du ministre des Finances n° 200/2013 (listée aussi sous le n° 1/2011),
+# PDF du ministère des Finances (amharique seul, couche texte) ; PDF hors git (sources/pdf/mof-directive-1-2011.pdf,
+# SHA-256 dans sources/provenance-pdf.csv). Lecture de l'amharique par l'agent : traduction à faire relire.
+# Dates : signée le 20 Megabit 2011 E.C., en vigueur le 1er Miyazia 2011 E.C. (art. 14) ; conversions CALCULÉES
+# (29/03/2019 et 09/04/2019). Avant le 09/04/2019 : directives 21/2001 et 102/2007 de l'ERCA (abrogées, art. 13),
+# non lues — série à fenêtre.
+# « Salaire » (art. 3(a)) : rémunération du poste, hors indemnités et avantages.
+
+id: indemnites-exonerees
+titre: Plafonds des indemnités exonérées de l'impôt sur les revenus d'emploi
+etapes:
+  - id: dir-200-2013
+    date_effet: "2019-04-09"
+    nature: >
+      Directive n° 200/2013 sur l'application des revenus exonérés, prise en vertu de la Proclamation 979/2016,
+      art. 65(1)(a) et 99(2). Indemnité de transport du salarié dont le travail exige des déplacements : exonérée
+      jusqu'au quart du salaire mensuel, au plus 2 200 birr (art. 5(1)-(2)) ; transport domicile-travail : 600 birr
+      (art. 5(3)-(4)) ; per diem dans le pays : 500 birr ou 4 % du salaire, le plus élevé (art. 6(1)(a)) ; repas
+      seuls si l'hébergement est remboursé sur facture : 300 birr ou 2,5 % (art. 6(1)(b)) ; directeur ou
+      directeur adjoint : 1 000 birr ou 5 %, repas 600 birr ou 3 % (art. 6(1)(c)-(d)) ; per diem des
+      administrations au-delà de 25 km : exonéré en totalité (art. 6(4)) ; pénibilité des conditions de travail :
+      25, 40 ou 60 % du salaire mensuel selon le degré de risque, 25 % à défaut de preuve (art. 8(3)-(4)) ;
+      pénibilité du lieu : montant fixé par la Commission de la fonction publique (art. 7). L'excédent est imposé
+      (art. 11). Abroge les directives 21/2001 et 102/2007 (art. 13).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Directive No. 200/2013 on the implementation of income exempt from income tax"
+        article: "art. 3, 5, 6, 7, 8, 11, 13 et 14"
+        jo: "Non publiée au Negarit Gazeta ; Ministry of Finance, Addis Ababa, 20 Megabit 2011 E.C."
+        url: https://www.mofed.gov.et/media/filer_public/ff/4f/ff4f4681-0fe3-4516-8410-59fcad523b7d/200_kagabi_gebere_natzaa_yatadaragu_gabiwoce_afatsaatsame_mamariyaa_quthere_1-2011.pdf
+        lecture: PDF du ministère des Finances (amharique, couche texte), p. 1-6, lu le 27/12/2026.
+
+parametres:
+  - id: transport_mobile_part_salaire
+    libelle: Indemnité de transport (travail itinérant), plafond en part du salaire mensuel
+    champ: salaire mensuel
+    unite: "%"
+    valeurs: {"2019-04-09": 0.25}
+    etapes: {"2019-04-09": dir-200-2013}
+  - id: transport_mobile_plafond
+    libelle: Indemnité de transport (travail itinérant), plafond absolu
+    champ: mois
+    unite: birr
+    valeurs: {"2019-04-09": 2200}
+    etapes: {"2019-04-09": dir-200-2013}
+  - id: transport_domicile_travail
+    libelle: Indemnité de transport domicile-travail, plafond
+    champ: mois
+    unite: birr
+    valeurs: {"2019-04-09": 600}
+    etapes: {"2019-04-09": dir-200-2013}
+  - id: per_diem_birr
+    libelle: Per diem journalier dans le pays, plafond en birr
+    champ: jour
+    unite: birr
+    valeurs: {"2019-04-09": 500}
+    etapes: {"2019-04-09": dir-200-2013}
+  - id: per_diem_part_salaire
+    libelle: Per diem journalier dans le pays, plafond en part du salaire
+    champ: salaire
+    unite: "%"
+    valeurs: {"2019-04-09": 0.04}
+    etapes: {"2019-04-09": dir-200-2013}

@@ -96,6 +96,33 @@ exempt allowance.
 
 : Monthly tax on employment income before and after 8 July 2025 (birr) {#tbl-eit-cases}
 
+## Exempt allowances: Directive No. 200/2013 {#sec-eit-allowances}
+
+The 2016 Proclamation exempts several allowances "subject to the limits set forth in the directive to be
+issued by the Minister": the transport allowance, the hardship allowance, travel expenses and per diem
+payments, and free food in mining, manufacturing and agriculture [@et-proc-979-2016, art. 65(1)(a)]. The
+Minister of Finance set those limits in Directive No. 200/2013, signed on 29 March 2019 and in force from
+9 April 2019; it replaced two earlier directives of the Ethiopian Revenues and Customs Authority,
+Nos. 21/2001 and 102/2007 [@et-dir-200-2013, art. 13–14]. The directive is published in Amharic only;
+the summary below is a reading of that text. Its "salary" is the pay of the job grade, excluding
+allowances and benefits [@et-dir-200-2013, art. 3(a)], and any amount paid above a limit is taxed
+[@et-dir-200-2013, art. 11] (@tbl-eit-allowances).
+
+| Allowance | Exempt up to | Directive 200/2013 |
+|---|---|---|
+| Transport allowance of an employee whose work requires travel from place to place | a quarter of the monthly salary, at most 2,200 birr a month | art. 5(1)–(2) |
+| Transport allowance between home and workplace | 600 birr a month | art. 5(3)–(4) |
+| Daily per diem, travel within the country | 500 birr or 4% of salary, whichever is higher | art. 6(1)(a) |
+| Daily per diem, manager or deputy manager | 1,000 birr or 5% of monthly salary, whichever is higher | art. 6(1)(c) |
+| Per diem paid by a government office for travel beyond 25 km | in full | art. 6(4) |
+| Allowance for hazardous working conditions | 25%, 40% or 60% of monthly salary, by degree of risk; 25% without evidence of the degree | art. 8(3)–(4) |
+| Allowance for a hardship location | the amount set by the Civil Service Commission for the area | art. 7 |
+
+: Limits on exempt allowances set by Directive No. 200/2013, in force from 9 April 2019 {#tbl-eit-allowances}
+
+When lodging is reimbursed on receipts, the per diem for meals is exempt up to 300 birr or 2.5% of
+salary, and 600 birr or 3% for a manager [@et-dir-200-2013, art. 6(1)(b), (d)].
+
 ## The employee's pension contribution and the tax base {#sec-eit-pension}
 
 Neither the 2002 nor the 2016 Proclamation provides for deducting the employee's own pension
@@ -114,6 +141,6 @@ Proclamations' own tax exemption is discussed in the pension contributions volum
 ## Not covered {#sec-eit-limits}
 
 This chapter does not yet cover the schedule in force before 8 July 2002; the
-ceilings on exempt allowances set by directive of the Minister; or the valuation of each fringe benefit
+ceilings on exempt allowances before 9 April 2019, set by Directives 21/2001 and 102/2007; or the valuation of each fringe benefit
 under Regulation 410/2017. The exemption of the employer's pension contribution, up to 15% of monthly
 employment income, is set out in the pension contributions volume.
