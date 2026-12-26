@@ -3,9 +3,11 @@
 # PDF hors git (sources/pdf/, SHA-256 dans sources/provenance-pdf.csv). Taux en part du salaire.
 # 2011-2022 : Proclamations 714/2011 et 715/2011 (scans sans couche texte, lus à l'œil sur les pages utiles,
 # 26/12/2026). Montée progressive des taux (714 art. 59(2), 715 art. 57(2)) : « first year … from the effective
-# date » ; les dates intermédiaires (24/06/2012, 2013, 2014) sont CALCULÉES en années glissantes depuis
-# l'entrée en vigueur (24/06/2011), lecture littérale ; une lecture en années budgétaires (8 juillet) reste
-# possible (report au backlog). Les amendements 907/2015 et 908/2015 ne touchent pas les taux.
+# date » ; la version amharique compte aussi « depuis le jour d'entrée en vigueur, pour un an » (lue à l'œil
+# le 27/12/2026, traduction à faire relire) ; aucun texte ne renvoie à l'année budgétaire. Dates intermédiaires
+# (24/06/2012, 2013, 2014) CALCULÉES en années glissantes depuis le 24/06/2011. Secteur privé : paiement des
+# cotisations à compter du 08/07/2011 (715 art. 57(6)(a), PDF p. 25), d'où la première date des taux privés.
+# Les amendements 907/2015 et 908/2015 ne touchent pas les taux.
 # Avant le 24/06/2011 (Proclamation 345/2003, fonctionnaires) : non lu — série à fenêtre.
 # Recoupements avec des sources tierces (non citables) : docs/notes/sources-legislatives.md, § 3.
 
@@ -38,14 +40,15 @@ etapes:
     nature: >
       Private Organization Employees' Pension Proclamation No. 715/2011, art. 10 : 11 % employeur, 7 % salarié.
       Montée progressive (art. 57(2)) : salarié 5 %, 6 %, puis 7 % dès la 3e année ; employeur 7 %, 8 %, 9 %,
-      puis 11 % dès la 4e année. Exonération fiscale (art. 56). En vigueur à la publication (art. 61). Amendée
+      puis 11 % dès la 4e année. Paiement des cotisations à compter du 8 juillet 2011, nonobstant l'art. 61
+      (art. 57(6)(a)). Exonération fiscale (art. 56). En vigueur à la publication (art. 61). Amendée
       par la 908/2015 (en vigueur le 08/07/2015), sans changement de taux.
     rupture: true
     portee: rupture
     statut: verifie
     textes:
       - titre: "Private Organization Employees' Pension Proclamation No. 715/2011"
-        article: "art. 10, 56, 57(2) et 61"
+        article: "art. 10, 56, 57(2), 57(6)(a) et 61"
         jo: "Federal Negarit Gazeta No. 79, Addis Ababa, 24 June 2011, p. 5974 et 5992-5994"
         url: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation-2/
         lecture: PDF officiel du MoJ (scan sans couche texte), PDF p. 6 et 24-26 lues à l'œil le 26/12/2026.
@@ -124,12 +127,12 @@ parametres:
     champ: salaire du salarié
     unite: "%"
     regime: secteur privé
-    valeurs: {"2011-06-24": 0.07, "2012-06-24": 0.08, "2013-06-24": 0.09, "2014-06-24": 0.11, "2022-03-18": 0.11}
-    etapes: {"2011-06-24": proc-715-2011, "2012-06-24": proc-715-2011, "2013-06-24": proc-715-2011, "2014-06-24": proc-715-2011, "2022-03-18": proc-1268-2022}
+    valeurs: {"2011-07-08": 0.07, "2012-06-24": 0.08, "2013-06-24": 0.09, "2014-06-24": 0.11, "2022-03-18": 0.11}
+    etapes: {"2011-07-08": proc-715-2011, "2012-06-24": proc-715-2011, "2013-06-24": proc-715-2011, "2014-06-24": proc-715-2011, "2022-03-18": proc-1268-2022}
   - id: taux_salarie_prive
     libelle: Cotisation salariale, secteur privé
     champ: salaire du salarié
     unite: "%"
     regime: secteur privé
-    valeurs: {"2011-06-24": 0.05, "2012-06-24": 0.06, "2013-06-24": 0.07, "2022-03-18": 0.07}
-    etapes: {"2011-06-24": proc-715-2011, "2012-06-24": proc-715-2011, "2013-06-24": proc-715-2011, "2022-03-18": proc-1268-2022}
+    valeurs: {"2011-07-08": 0.05, "2012-06-24": 0.06, "2013-06-24": 0.07, "2022-03-18": 0.07}
+    etapes: {"2011-07-08": proc-715-2011, "2012-06-24": proc-715-2011, "2013-06-24": proc-715-2011, "2022-03-18": proc-1268-2022}

@@ -37,19 +37,25 @@ The target rates were reached in steps. The employee paid "5% for the first year
 and 7% as of the beginning of the third year from the effective date"; the employer of a civil servant
 paid 7%, 8% and 9%, then 11% from the fourth year, and the public office 18%, 20% and 22%, then 25%, for
 the military and police fund [@et-proc-714-2011, art. 59(2)]. The private scheme followed the same steps
-for employees and employers [@et-proc-715-2011, art. 57(2)]. Read literally, the years run from
-24 June 2011 (@tbl-pen-2011).
+for employees and employers [@et-proc-715-2011, art. 57(2)]. Both texts count the years "from the
+effective date" of the Proclamations, 24 June 2011, and neither refers to the fiscal year; the dates of the
+steps in @tbl-pen-2011 follow from that count. For private organisations, however, "payment of pension
+contributions shall start as of the 8th day of July, 2011", the first day of the fiscal year
+[@et-proc-715-2011, art. 57(6)(a)]: the first private-sector year therefore ran from 8 July 2011.
+The public servants' Proclamation defines the salary on which contributions are levied as the monthly
+salary "without the deduction of any amounts in respect of income tax or any other matter"
+[@et-proc-714-2011, art. 2(15)].
 
 | Period | Employee (all funds) | Employer, civil service and private | Public office, military and police |
 |---|---|---|---|
-| 24 Jun 2011 – 23 Jun 2012 | 5% | 7% | 18% |
+| 24 Jun 2011 – 23 Jun 2012^a^ | 5% | 7% | 18% |
 | 24 Jun 2012 – 23 Jun 2013 | 6% | 8% | 20% |
 | 24 Jun 2013 – 23 Jun 2014 | 7% | 9% | 22% |
 | 24 Jun 2014 – 17 Mar 2022 | 7% | 11% | 25% |
 | from 18 Mar 2022 | 7% | 11% | 33% |
 
 : Contribution rates as a share of salary, 2011 to date; the step dates before 2022 count years from the
-effective date of the 2011 Proclamations {#tbl-pen-2011}
+effective date of the 2011 Proclamations. ^a^ Private organisations: from 8 July 2011 {#tbl-pen-2011}
 
 Both Proclamations exempted from tax the "pension contributions collected" by the funds, the benefits
 paid and the income of their investments [@et-proc-714-2011, art. 58; @et-proc-715-2011, art. 56]. They
@@ -98,7 +104,7 @@ income to which the schedule applies.
 
 ## Not covered {#sec-pen-limits}
 
-This chapter does not yet give the rates in force before 24 June 2011, nor establish whether the steps
-of 2011 to 2014 were applied by anniversary of the Proclamations or by fiscal year. Nor does it settle
-how the 15% ceiling applies to the 33% employer rate of the military and police fund, to the excess only
+This chapter does not yet give the rates in force before 24 June 2011, nor how the steps of 2011 to 2014
+were applied in practice, by anniversary of the Proclamations as the texts read or by fiscal year. Nor
+does it settle how the 15% ceiling applies to the 33% employer rate of the military and police fund, to the excess only
 or to the whole contribution: the articles read for this guide do not say.

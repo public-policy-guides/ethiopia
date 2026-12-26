@@ -70,12 +70,14 @@ def test_calendrier_2011_conforme_au_dispositif():
         dates = sorted(k for k in v[cle] if k <= date)
         return v[cle][dates[-1]]
 
-    for date, libelle in (("2011-06-24", "24 Jun 2011 – 23 Jun 2012"), ("2012-06-24", "24 Jun 2012 – 23 Jun 2013"),
+    for date, libelle in (("2011-06-24", "24 Jun 2011 – 23 Jun 2012^a^"), ("2012-06-24", "24 Jun 2012 – 23 Jun 2013"),
                           ("2013-06-24", "24 Jun 2013 – 23 Jun 2014"), ("2014-06-24", "24 Jun 2014 – 17 Mar 2022"),
                           ("2022-03-18", "from 18 Mar 2022")):
-        s, e, m = (taux("taux_salarie_prive", date), taux("taux_employeur_prive", date),
+        prive = max(date, "2011-07-08")  # 715 art. 57(6)(a) : paiement à compter du 08/07/2011
+        s, e, m = (taux("taux_salarie_prive", prive), taux("taux_employeur_prive", prive),
                    taux("taux_employeur_militaires_police", date))
         assert taux("taux_employeur_fonction_publique", date) == e
+        assert taux("taux_salarie_fonction_publique", date) == s
         assert f"| {libelle} | {s:.0%} | {e:.0%} | {m:.0%} |" in texte, libelle
 
 
