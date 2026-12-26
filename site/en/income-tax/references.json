@@ -17,6 +17,24 @@
     "URL": "https://justice.gov.et/en/law/income-tax-proclamation/"
   },
   {
+    "id": "et-reg-78-2002",
+    "type": "legislation",
+    "title": "Council of Ministers Income Tax Regulations No. 78/2002",
+    "publisher": "Federal Negarit Gazeta No. 37",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          7,
+          19
+        ]
+      ]
+    },
+    "URL": "https://www.icnl.org/wp-content/uploads/Ethiopia_15_EthiopiaIncomeTaxReg2002.pdf",
+    "note": "Issued under Article 117 of Proclamation 286/2002. Articles 3 and 4 (Schedule A) list the payments in cash or benefits in kind excluded from employment income. Read on a facsimile of the bilingual Gazette held by the International Center for Not-for-Profit Law; the Ministry of Justice copy was not found. Amended by Regulation 164/2009, not read."
+  },
+  {
     "id": "et-proc-979-2016",
     "type": "legislation",
     "title": "Federal Income Tax Proclamation No. 979/2016",

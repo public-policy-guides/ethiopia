@@ -123,6 +123,14 @@ allowances and benefits [@et-dir-200-2013, art. 3(a)], and any amount paid above
 When lodging is reimbursed on receipts, the per diem for meals is exempt up to 300 birr or 2.5% of
 salary, and 600 birr or 3% for a manager [@et-dir-200-2013, art. 6(1)(b), (d)].
 
+Under the 2002 Proclamation, the Council of Ministers' Regulations No. 78/2002 excluded from employment
+income, whether paid "in cash or benefits in kind", the actual cost of medical treatment paid by the
+employer, allowances in lieu of transport, the hardship allowance, reimbursed travel on duty, travel on
+joining and leaving a job away from home, allowances of board members of public enterprises, and the
+income of persons employed for domestic duties; the Tax Authority was to set the amounts of the transport
+and travel payments [@et-reg-78-2002, art. 3]. Tax borne by the employer instead of being withheld was
+added to the employee's taxable income [@et-reg-78-2002, art. 4].
+
 ## Fringe benefits: Regulation 410/2017 {#sec-eit-fringe}
 
 Since 2016, employment income includes "the value of fringe benefits received by an employee", and the
