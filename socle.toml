@@ -6,7 +6,7 @@ ecartes = ["modeliste", "analyste-openfisca"]   # pas de modèle OpenFisca du pa
 
 # Démarrage de session (lu par `ppg-session start`).
 [session]
-voisins = ["ghana", "uganda"]
+voisins = ["ghana", "uganda", "${POLICY_GUIDES_SOURCES}/ethiopia"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
