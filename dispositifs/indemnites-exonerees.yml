@@ -1,5 +1,5 @@
 # Dispositif « indemnités exonérées de l'impôt sur les revenus d'emploi » (Éthiopie, fédéral).
-# Saisi le 27/12/2026 d'après la Directive du ministre des Finances n° 200/2013 (listée aussi sous le n° 1/2011),
+# Saisi le 26/12/2026 d'après la Directive du ministre des Finances n° 200/2013 (listée aussi sous le n° 1/2011),
 # PDF du ministère des Finances (amharique seul, couche texte) ; PDF hors git (sources/pdf/mof-directive-1-2011.pdf,
 # SHA-256 dans sources/provenance-pdf.csv). Lecture de l'amharique par l'agent : traduction à faire relire.
 # Dates : signée le 20 Megabit 2011 E.C., en vigueur le 1er Miyazia 2011 E.C. (art. 14) ; conversions CALCULÉES
@@ -31,7 +31,7 @@ etapes:
         article: "art. 3, 5, 6, 7, 8, 11, 13 et 14"
         jo: "Non publiée au Negarit Gazeta ; Ministry of Finance, Addis Ababa, 20 Megabit 2011 E.C."
         url: https://www.mofed.gov.et/media/filer_public/ff/4f/ff4f4681-0fe3-4516-8410-59fcad523b7d/200_kagabi_gebere_natzaa_yatadaragu_gabiwoce_afatsaatsame_mamariyaa_quthere_1-2011.pdf
-        lecture: PDF du ministère des Finances (amharique, couche texte), p. 1-6, lu le 27/12/2026.
+        lecture: PDF du ministère des Finances (amharique, couche texte), p. 1-6, lu le 26/12/2026.
 
 parametres:
   - id: transport_mobile_part_salaire

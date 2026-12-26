@@ -4,11 +4,11 @@
 # 2011-2022 : Proclamations 714/2011 et 715/2011 (scans sans couche texte, lus à l'œil sur les pages utiles,
 # 26/12/2026). Montée progressive des taux (714 art. 59(2), 715 art. 57(2)) : « first year … from the effective
 # date » ; la version amharique compte aussi « depuis le jour d'entrée en vigueur, pour un an » (lue à l'œil
-# le 27/12/2026, traduction à faire relire) ; aucun texte ne renvoie à l'année budgétaire. Dates intermédiaires
+# le 26/12/2026, traduction à faire relire) ; aucun texte ne renvoie à l'année budgétaire. Dates intermédiaires
 # (24/06/2012, 2013, 2014) CALCULÉES en années glissantes depuis le 24/06/2011. Secteur privé : paiement des
 # cotisations à compter du 08/07/2011 (715 art. 57(6)(a), PDF p. 25), d'où la première date des taux privés.
 # Les amendements 907/2015 et 908/2015 ne touchent pas les taux.
-# 2003-2011 : Proclamation 345/2003 (fonctionnaires ; art. 5-6, p. 3 lue à l'œil le 27/12/2026) ; amendements
+# 2003-2011 : Proclamation 345/2003 (fonctionnaires ; art. 5-6, p. 3 lue à l'œil le 26/12/2026) ; amendements
 # 424/2004 (art. 13, 17, 30) et 633/2009 (art. 13) sans effet sur les taux. Avant le 08/06/2003 (Proclamations
 # 209/1963 et 199/1963) : non lu — série à fenêtre. Secteur privé avant 2011 : aucun taux saisi.
 # Recoupements avec des sources tierces (non citables) : docs/notes/sources-legislatives.md, § 3.
@@ -35,7 +35,7 @@ etapes:
         article: "art. 5, 6, 51, 55 et 56"
         jo: "Federal Negarit Gazeta, 9th Year No. 65, Addis Ababa, 8 June 2003, p. 2211 et 2221"
         url: https://justice.gov.et/en/law/public-servants-pensions-proclamation/
-        lecture: PDF officiel du MoJ (scan), PDF p. 3 et 13 lues à l'œil le 27/12/2026.
+        lecture: PDF officiel du MoJ (scan), PDF p. 3 et 13 lues à l'œil le 26/12/2026.
 
   - id: proc-714-2011
     date_effet: "2011-06-24"
