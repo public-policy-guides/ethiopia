@@ -5,8 +5,9 @@ Chaque valeur est reliée à un texte et à un statut : voir dispositifs/impot-r
 
 This chapter covers the federal tax on employment income, the first of the schedules of the Federal
 Income Tax Proclamation No. 979/2016 (Schedule A). It follows one parameter set, the monthly schedule of
-rates and brackets, from the Proclamation of 2016 to its amendment in 2025, and ties each value to the
-text that set it, with its date of publication in the Federal Negarit Gazette and its date of effect.
+rates and brackets, from the Income Tax Proclamation of 2002 through the Proclamation of 2016 to its
+amendment in 2025, and ties each value to the text that set it, with its date of publication in the
+Federal Negarit Gazette and its date of effect.
 
 ## Overview {#sec-eit-overview}
 
@@ -16,16 +17,30 @@ The income of the months of Nehassie and Pagumen, the latter being the short thi
 Ethiopian calendar, is added together and taxed as the income of a single month
 [@et-proc-979-2016, art. 10(4)].
 
-The schedule is set by article 11 of the Proclamation. Since 2016 it has changed once: the Income Tax
-(Amendment) Proclamation No. 1395/2025 replaced the whole article [@et-proc-1395-2025, art. 2(6)].
-Both texts were published in the Gazette after the date from which they apply (@tbl-eit-texts).
+The schedule is set by article 11 of the Proclamation. It has changed twice since 2002: the 2016
+Proclamation replaced the schedule of 2002, and the Income Tax (Amendment) Proclamation No. 1395/2025
+replaced the whole article [@et-proc-1395-2025, art. 2(6)]. All three texts apply from 8 July, the first
+day of the Ethiopian fiscal year; the last two were published after that date (@tbl-eit-texts).
 
 | Proclamation | Gazette | Applies to income derived from | Tax-free up to (birr a month) | Top rate | Top rate above (birr a month) |
 |---|---|---|---|---|---|
+| 286/2002 | 8th Year No. 34, 4 Jul 2002 | 8 Jul 2002 | 150 | 35% | 5,000 |
 | 979/2016 | 22nd Year No. 104, 18 Aug 2016 | 8 Jul 2016 | 600 | 35% | 10,900 |
 | 1395/2025 | 31st Year No. 64, 1 Sep 2025 | 8 Jul 2025 | 2,000 | 35% | 14,000 |
 
 : Successive schedules of the tax on employment income {#tbl-eit-texts}
+
+## 2002–2016: Proclamation 286/2002 {#sec-eit-2002}
+
+The Income Tax Proclamation No. 286/2002 was published in the Federal Negarit Gazeta on 4 July 2002. It
+came into force on that day and applied "to all income paid, received or earned from Hamle 1/1994 E.C.
+onward" [@et-proc-286-2002, art. 120], that is, from 8 July 2002. It excluded "the first Birr 150" of
+monthly employment income from taxable income [@et-proc-286-2002, art. 10(1)] and set seven brackets,
+from 10% above 150 birr to 35% above 5,000 birr [@et-proc-286-2002, art. 11]. Already, the income of
+Nehassie and Pagumen was aggregated and treated as that of one month [@et-proc-286-2002, art. 10(2)],
+and the employer's pension contributions were exempt up to 15% of the monthly salary
+[@et-proc-286-2002, art. 13(b)]. The two amendments found for the period, Proclamations 608/2008 and
+693/2010, did not touch articles 10 to 13: the schedule stayed unchanged for fourteen years.
 
 ## 2016–2025: Proclamation 979/2016 and its seven brackets {#sec-eit-2016}
 
@@ -36,8 +51,11 @@ fell under the new schedule. The schedule had seven brackets, from a tax-free fi
 top rate of 35% above 10,900 birr [@et-proc-979-2016, art. 11].
 
 The Ministry of Justice publishes this Proclamation in Amharic only; the English text quoted here was read
-on a facsimile of the bilingual Gazette held by a private mirror. The Federal Income Tax Regulation
-No. 410/2017 [@et-reg-410-2017], which implements the Proclamation, was not used for this chapter.
+on a facsimile of the bilingual Gazette held by a private mirror. The Council of Ministers Federal Income Tax Regulation
+No. 410/2017, which implements the Proclamation, also applies "on income derived as of 8th day of July,
+2016" [@et-reg-410-2017, art. 71]. It sets the fringe benefits included in employment income and how
+they are valued, and caps the tax on them: "the aggregate tax liability on fringe benefits shall under
+any circumstance not exceed 10% of the salary income of the employee" [@et-reg-410-2017, art. 19(1)].
 
 ## Since 2025: Proclamation 1395/2025 and a tax-free band of 2,000 birr {#sec-eit-2025}
 
@@ -49,15 +67,15 @@ and the number of brackets fell from seven to six; the top rate stayed at 35%, n
 (@tbl-eit-schedules). How employers settled the tax already withheld in July and August 2025 under the
 old schedule is not covered by the texts read for this chapter.
 
-| Rate | 979/2016, from 8 Jul 2016 | 1395/2025, from 8 Jul 2025 |
-|---|---|---|
-| 0% | 0–600 | 0–2,000 |
-| 10% | 601–1,650 | — |
-| 15% | 1,651–3,200 | 2,001–4,000 |
-| 20% | 3,201–5,250 | 4,001–7,000 |
-| 25% | 5,251–7,800 | 7,001–10,000 |
-| 30% | 7,801–10,900 | 10,001–14,000 |
-| 35% | above 10,900 | above 14,000 |
+| Rate | 286/2002, from 8 Jul 2002 | 979/2016, from 8 Jul 2016 | 1395/2025, from 8 Jul 2025 |
+|---|---|---|---|
+| 0% | 0–150 | 0–600 | 0–2,000 |
+| 10% | 151–650 | 601–1,650 | — |
+| 15% | 651–1,400 | 1,651–3,200 | 2,001–4,000 |
+| 20% | 1,401–2,350 | 3,201–5,250 | 4,001–7,000 |
+| 25% | 2,351–3,550 | 5,251–7,800 | 7,001–10,000 |
+| 30% | 3,551–5,000 | 7,801–10,900 | 10,001–14,000 |
+| 35% | above 5,000 | above 10,900 | above 14,000 |
 
 : Monthly schedules of the tax on employment income (birr a month; each rate applies to the part of
 income within the bracket) {#tbl-eit-schedules}
@@ -80,8 +98,9 @@ exempt allowance.
 
 ## Not covered {#sec-eit-limits}
 
-This chapter does not yet cover the schedule of Proclamation 286/2002, in force before 8 July 2016; the
-exempt allowances and benefits in kind defined by Regulation 410/2017 and its amendments; or whether the
+This chapter does not yet cover the schedule in force before 8 July 2002; the
+ceilings on exempt allowances set by directive of the Minister; the valuation of each fringe benefit
+under Regulation 410/2017; or whether the
 employee's pension contribution is deducted before the schedule is applied. The exemption of the
 employer's pension contribution, up to 15% of monthly employment income, is set out in the pension
 contributions volume.

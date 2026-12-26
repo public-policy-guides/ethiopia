@@ -58,3 +58,22 @@ def test_cotisations_conformes_au_dispositif():
                        ("Private organisation employees", "prive")):
         e, s = taux[f"taux_employeur_{cle}"], taux[f"taux_salarie_{cle}"]
         assert f"| {fonds} | {e:.0%} | {s:.0%} | {e + s:.0%} |" in texte, fonds
+
+
+def test_calendrier_2011_conforme_au_dispositif():
+    """Le tableau 2011-2022 du chapitre suit les taux datés de dispositifs/cotisations-retraite.yml."""
+    d = yaml.safe_load((RACINE / "dispositifs" / "cotisations-retraite.yml").read_text(encoding="utf-8"))
+    v = {p["id"]: p["valeurs"] for p in d["parametres"]}
+    texte = (RACINE / "site" / "en" / "pension-contributions" / "_pensions.qmd").read_text(encoding="utf-8")
+
+    def taux(cle, date):
+        dates = sorted(k for k in v[cle] if k <= date)
+        return v[cle][dates[-1]]
+
+    for date, libelle in (("2011-06-24", "24 Jun 2011 – 23 Jun 2012"), ("2012-06-24", "24 Jun 2012 – 23 Jun 2013"),
+                          ("2013-06-24", "24 Jun 2013 – 23 Jun 2014"), ("2014-06-24", "24 Jun 2014 – 17 Mar 2022"),
+                          ("2022-03-18", "from 18 Mar 2022")):
+        s, e, m = (taux("taux_salarie_prive", date), taux("taux_employeur_prive", date),
+                   taux("taux_employeur_militaires_police", date))
+        assert taux("taux_employeur_fonction_publique", date) == e
+        assert f"| {libelle} | {s:.0%} | {e:.0%} | {m:.0%} |" in texte, libelle
