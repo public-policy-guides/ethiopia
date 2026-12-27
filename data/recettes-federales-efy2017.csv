@@ -1,0 +1,8 @@
+poste,budget,estimation,ligne_source
+tax_revenue,783526,705222,የታክስ ገቢ ድምር
+vat_domestic_goods,69343,55474,የሀገር ውስጥ ዕቃዎች ተ.እ.ታ (1120-1160)
+vat_services,81627,72648,የአገልገሎት ተ.እ.ታ
+vat_imports,130570,169088,የገቢ ዕቃዎች ተ.እ.ታ (1350-1360)
+excise_domestic,36666,32286,የዕቃዎች ኤክሳይዝ ታክስ (1200-1210)
+excise_imports,31294,13675,የገቢ ዕቃዎች ኤክሣይዝ ታክስ (1330-1340)
+turnover_tax,208,163,ተርን ኦቨር ታክስ (1220-1270)

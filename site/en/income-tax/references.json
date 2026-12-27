@@ -195,5 +195,26 @@
     },
     "note": "Annex, pp. 11862-11863: civil servants salary scale (July 2011 E.C.); grade I base salary 1,100 birr a month, ceiling 2,079 birr; grade II from 1,338 birr, grade III from 1,624 birr. Issued under Article 6(3) of the Federal Civil Servants Proclamation No. 1064/2017. Read on the Ministry of Justice facsimile.",
     "URL": "https://justice.gov.et/am/?jet_download=cdd7fe9c0367731f086f5b2c7050700bd0faf77d"
+  },
+  {
+    "id": "et-nbe-ar-2023-24",
+    "type": "report",
+    "title": "Annual Report 2023/24",
+    "author": [
+      {
+        "literal": "National Bank of Ethiopia"
+      }
+    ],
+    "publisher": "National Bank of Ethiopia",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://nbe.gov.et/wp-content/uploads/2025/06/Annual-Report-2023-2024.pdf",
+    "note": "Table 6.2, Summary of General Government Revenue by Component (preliminary actuals); Statistical Annex, Table 3, GDP at current prices (source: Ministry of Planning and Development)."
   }
 ]

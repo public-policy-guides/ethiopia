@@ -348,5 +348,68 @@
         "literal": "Ministry of Revenues"
       }
     ]
+  },
+  {
+    "id": "et-nbe-ar-2023-24",
+    "type": "report",
+    "title": "Annual Report 2023/24",
+    "author": [
+      {
+        "literal": "National Bank of Ethiopia"
+      }
+    ],
+    "publisher": "National Bank of Ethiopia",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://nbe.gov.et/wp-content/uploads/2025/06/Annual-Report-2023-2024.pdf",
+    "note": "Table 6.2, Summary of General Government Revenue by Component (preliminary actuals); Statistical Annex, Table 3, GDP at current prices (source: Ministry of Planning and Development)."
+  },
+  {
+    "id": "et-mof-budget-efy2018",
+    "type": "report",
+    "title": "Budget summary for the 2018 E.C. (2025/26) budget year, Volume I",
+    "author": [
+      {
+        "literal": "Ministry of Finance"
+      }
+    ],
+    "publisher": "Ministry of Finance",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://www.mofed.gov.et/media/filer_public/1c/2a/1c2a6dc6-1155-4142-9530-3decca1d85a0/2018_fy_goe_budget_summary_volume_i-updated_merged_1.pdf",
+    "note": "In Amharic. Table 3, federal revenue plan for 2018 E.C. with the 2017 E.C. budget and estimate (million birr), p. 27."
+  },
+  {
+    "id": "et-mof-macrofiscal-2024",
+    "type": "report",
+    "title": "Macro-Fiscal Performance in Ethiopia 2024",
+    "author": [
+      {
+        "literal": "Ministry of Finance"
+      }
+    ],
+    "publisher": "Ministry of Finance",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://www.mofed.gov.et/media/filer_public/9f/70/9f702522-6150-4a70-98fa-d80b1c0eb3b4/macro_fiscal_performance_2024_mof.pdf",
+    "note": "Table 3.1, General Government Budget Financing 2013/14-2022/23, in percent of GDP, p. 40."
   }
 ]
