@@ -264,5 +264,89 @@
     "URL": "https://justice.gov.et/wp-content/uploads/2026/01/ደንብ-ቁጥር-570-2017.pdf",
     "page": "17945-18015",
     "note": "Issued under Article 72(1) of Proclamation 1341/2024; in force on publication (Article 66). Read on the Ministry of Justice copy, which ends at Article 66; Annex I (pp. 18014-18015) read on a complete copy of the Gazette issue."
+  },
+  {
+    "id": "et-reg-596-2026",
+    "type": "legislation",
+    "title": "Council of Ministers Value Added Tax (Amendment) Regulation No. 596/2026",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          27
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2026/12/ደንብ-ቁጥር-596-2019.pdf",
+    "note": "Amends Regulation 570/2025; repeals Directive 1104/2025 (Article 4); in force on publication (Article 5). Read on the Ministry of Justice copy.",
+    "publisher": "Federal Negarit Gazette, 33rd Year No. 2",
+    "page": "20308-20312"
+  },
+  {
+    "id": "et-dir-1006-2024",
+    "type": "legislation",
+    "title": "A Directive to Provide Goods Exempt from Value Added Tax, Directive No. 1006/2024",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          20
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2024/06/A-Directive-to-Provide-Goods-Exempt-From-Value-Added-Tax-No.10062016.pdf",
+    "note": "Issued by the Ministry of Finance under Proclamation 285/2002; in force on registration with the Ministry of Justice and posting on its website and that of the Ministry of Finance (Article 4).",
+    "author": [
+      {
+        "literal": "Ministry of Finance"
+      }
+    ]
+  },
+  {
+    "id": "et-dir-1021-2024",
+    "type": "legislation",
+    "title": "A Directive to Provide the Amount of Electricity and Water Consumption for Domestic Use Exempt from Value Added Tax, Directive No. 1021/2024",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          5
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/en/directives/a-directive-to-provide-the-amount-of-electrcity-and-water-consumption-for-domestic-use-exempt-from-value-added-tax-directive-no-1021-2024/",
+    "note": "Issued by the Ministry of Finance under Article 1(m) of Schedule 2 of Proclamation 1341/2024; cover dated 30 Nehasse 2016 E.C.; in force on registration with the Ministry of Justice and posting (Article 3).",
+    "author": [
+      {
+        "literal": "Ministry of Finance"
+      }
+    ]
+  },
+  {
+    "id": "et-dir-1132-2026",
+    "type": "legislation",
+    "title": "Value Added Tax Refund Determination Directive No. 1132/2026",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/en/directives/value-added-tax-refund-determination-directive-1132-2026/",
+    "note": "Issued by the Ministry of Revenues under Article 51 of Proclamation 1341/2024; repeals Directive 164/2021 (Article 16); in force on registration with the Ministry of Justice and posting on the Ministry of Revenues website. English version read.",
+    "author": [
+      {
+        "literal": "Ministry of Revenues"
+      }
+    ]
   }
 ]
