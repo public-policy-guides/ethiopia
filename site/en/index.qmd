@@ -30,6 +30,10 @@ Current taxes on income, social contributions paid by employees and employers, a
 
   The monthly schedule withheld by employers (Schedule A), Proclamation by Proclamation since 2016.
 
+- [Business profit tax](./business-profit-tax/)
+
+  The tax on the profits of companies and of individuals in business (Schedule C), its 30% rate for bodies and its schedule for individuals, the categories of taxpayers and the minimum alternative tax of 2025, Proclamation by Proclamation since 2002.
+
 - [Pension contributions](./pension-contributions/)
 
   Employee and employer contribution rates to the public servants' and private organisation employees' pension schemes since 2022.

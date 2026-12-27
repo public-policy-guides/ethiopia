@@ -58,6 +58,20 @@ parties:
     - _glossaire.qmd
     adjacent_topics:
     - {topic: Pension contributions, volume: pension-contributions}
+    - {topic: Business profit tax, volume: business-profit-tax}
+  - slug: business-profit-tax
+    titre: Business profit tax
+    resume: The tax on the profits of companies and of individuals in business (Schedule C), its 30% rate for
+      bodies and its schedule for individuals, the categories of taxpayers and the minimum alternative tax of
+      2025, Proclamation by Proclamation since 2002.
+    chapitres:
+    - index.qmd
+    - _business_profit_tax.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Income tax on employment income, volume: income-tax}
+    - {topic: Value added tax, volume: vat}
   - slug: pension-contributions
     titre: Pension contributions
     resume: Employee and employer contribution rates to the public servants' and private organisation employees'

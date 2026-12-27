@@ -1,0 +1,132 @@
+# Dispositif « impôt sur les bénéfices d'entreprise » (Éthiopie, Schedule C, fédéral).
+# Saisi le 27/12/2026 (GUI-35) d'après les fac-similés du Federal Negarit Gazeta ; PDF hors git
+# (~/data/policy-guides-sources/ethiopia/corpus/jo, liste et SHA-256 dans corpus/provenance.csv). Aucune valeur sans
+# lecture du texte.
+# Barème des personnes physiques : [[seuil inférieur, taux marginal]] en birr par AN (borne haute de la tranche
+# précédente, comme pour impot-revenu-salaires.yml). Constat calculé : dans les trois proclamations, les tranches
+# annuelles valent douze fois celles du barème mensuel des salaires (Schedule A).
+# Datation « revenus » : revenus de l'année fiscale commençant le 8 juillet (1er Hamle).
+# Série à fenêtre : commence le 08/07/2002 ; avant, non lu. La 608/2008 modifie l'art. 23 (amortissement), pas
+# l'art. 19 ; la 693/2010 ajoute l'impôt sur les windfall profits (art. 38), taux renvoyé à une directive.
+
+id: impot-benefices
+titre: Impôt sur les bénéfices d'entreprise (Schedule C)
+etapes:
+  - id: proc-286-2002
+    date_effet: "2002-07-08"
+    fin: "2016-07-07"
+    nature: >
+      Income Tax Proclamation No. 286/2002, art. 17-19 : impôt sur le revenu d'entreprise imposable, déterminé
+      d'après le compte de résultat ; personnes morales (« bodies ») 30 % ; autres contribuables, Schedule C annuel —
+      0–1 800 birr : exonéré ; 1 801–7 800 : 10 % ; 7 801–16 800 : 15 % ; 16 801–28 200 : 20 % ; 28 201–42 600 : 25 % ;
+      42 601–60 000 : 30 % ; au-delà de 60 000 : 35 %. Catégories renvoyées à un règlement (art. 2(16)) :
+      règl. 78/2002, art. 18 — A : sociétés et chiffre d'affaires annuel ≥ 500 000 birr ; B : > 100 000 birr ;
+      C : jusqu'à 100 000 birr (le texte anglais imprime « 1000,000 », en lettres « one hundred thousand ») ;
+      catégorie C imposée sur évaluation forfaitaire (art. 21).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Income Tax Proclamation No. 286/2002"
+        article: "art. 2(16), 17-19, 120"
+        jo: "Federal Negarit Gazeta, 8th Year No. 34, Addis Ababa, 4 July 2002, p. 1875-1876"
+        url: https://justice.gov.et/en/law/income-tax-proclamation/
+        lecture: PDF officiel du MoJ (scan) ; barème de l'art. 19 lu à l'œil sur l'image de la PDF p. 10 (p. 1876), le 27/12/2026.
+      - titre: "Council of Ministers Income Tax Regulations No. 78/2002"
+        article: "art. 18 et 21"
+        jo: "Federal Negarit Gazeta, 8th Year No. 37, Addis Ababa, 19 July 2002, p. 1916-1917"
+        url: https://www.icnl.org/wp-content/uploads/Ethiopia_15_EthiopiaIncomeTaxReg2002.pdf
+        lecture: fac-similé bilingue (miroir ICNL), PDF p. 6-7 lues à l'œil le 27/12/2026.
+
+  - id: proc-693-2010
+    date_effet: "2010-12-01"
+    nature: >
+      Income Tax (Amendment) Proclamation No. 693/2010 : nouvel art. 38, impôt sur les « windfall profits » ;
+      activités, montant et taux renvoyés à une directive du ministre (non identifiée). En vigueur à la publication.
+    rupture: false
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) Proclamation No. 693/2010"
+        article: "art. 2(1)-(2) et 3"
+        jo: "Federal Negarit Gazeta, 17th Year No. 3, Addis Ababa, 1 December 2010, p. 5670-5672"
+        url: https://justice.gov.et/wp-content/uploads/2010/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-693-2003.pdf
+        lecture: fac-similé MoJ (sans couche texte), trois pages lues à l'œil le 27/12/2026.
+
+  - id: proc-979-2016
+    date_effet: "2016-07-08"
+    fin: "2025-07-07"
+    nature: >
+      Federal Income Tax Proclamation No. 979/2016 : art. 19(1) personnes morales 30 % ; art. 19(2) personnes
+      physiques — 0–7 200 : 0 % ; 7 201–19 800 : 10 % ; 19 801–38 400 : 15 % ; 38 401–63 000 : 20 % ;
+      63 001–93 600 : 25 % ; 93 601–130 800 : 30 % ; au-delà de 130 800 : 35 % ; art. 19(3) micro-entreprises au
+      barème des personnes physiques ; art. 37(3) titulaires de permis miniers et contractants pétroliers 25 %.
+      Catégories (art. 3) — A : personnes morales et revenu brut annuel ≥ 1 000 000 birr ; B : 500 000 à
+      1 000 000 ; C : < 500 000. Catégorie B : comptabilité de caisse, amortissement à 100 % (art. 33) ;
+      catégorie C : impôt forfaitaire selon le barème annexé au règl. 410/2017 (art. 49 de la proclamation et
+      du règlement ; barème non lu).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Federal Income Tax Proclamation No. 979/2016"
+        article: "art. 3, 18-20, 33, 37(3), 49, 102"
+        jo: "Federal Negarit Gazette, 22nd Year No. 104, Addis Ababa, 18 August 2016"
+        url: https://justice.gov.et/en/law/federal-income-tax-proclamation/
+        lecture: texte anglais lu sur le fac-similé bilingue du miroir 2merkato (couche texte), le 27/12/2026.
+      - titre: "Council of Ministers Federal Income Tax Regulation No. 410/2017"
+        article: "art. 49"
+        url: https://justice.gov.et/
+        lecture: PDF MoJ bilingue, colonne anglaise extraite (pdftotext), le 27/12/2026.
+
+  - id: proc-1395-2025
+    date_effet: "2025-07-08"
+    nature: >
+      Income Tax (Amendment) Proclamation No. 1395/2025 : art. 2(10) nouvel art. 19(2) — 0–24 000 : 0 % ;
+      24 001–48 000 : 15 % ; 48 001–84 000 : 20 % ; 84 001–120 000 : 25 % ; 120 001–168 000 : 30 % ;
+      au-delà de 168 000 : 35 % ; art. 19(1) (30 %) inchangé. Art. 2(2) nouvel art. 3 : catégories A (personnes
+      morales et chiffre d'affaires ≥ 2 000 000 birr) et B (< 2 000 000) ; catégorie C supprimée ; art. 2(14) art. 33
+      abrogé ; art. 2(15) nouvel art. 50 : impôt sur les ventes brutes de la catégorie B — 0–100 000 : 2 % ;
+      100 001–500 000 : 3 % ; 500 001–1 000 000 : 5 % ; 1 000 001–1 500 000 : 7 % ; 1 500 001–< 2 000 000 : 9 %
+      (taux global ou marginal : non dit) ; hors professions libérales, assujettis à la TVA et option pour le
+      bénéfice net. Art. 2(11) nouvel art. 23 : impôt minimum alternatif de 2,5 % du chiffre d'affaires (banques :
+      produit net bancaire ; assurances : primes brutes ; prix réglementés : commission), diminué de l'impôt sur
+      les bénéfices payé, crédit sur 5 ans. Art. 2(39) : abrogation de la Turnover Tax Proclamation 308/2002.
+      Applicable aux revenus perçus à compter du 08/07/2025 (art. 4(1), (3)) ; publiée le 01/09/2025.
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) Proclamation No. 1395/2025"
+        article: "art. 2(2), (10), (11), (14), (15), (39) ; art. 3-4"
+        jo: "Federal Negarit Gazette, 31st Year No. 64, Addis Ababa, 1 September 2025, p. 19140, 19145-19157, 19179-19180"
+        url: https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1395-2017.pdf
+        lecture: PDF officiel du MoJ (bilingue, couche texte), colonne anglaise extraite (pdftotext -x 315), le 27/12/2026.
+
+parametres:
+  - id: taux_personnes_morales
+    type: valeur
+    libelle: Taux de l'impôt sur les bénéfices des personnes morales
+    champ: revenu d'entreprise imposable d'une personne morale
+    unite: taux
+    datation: revenus
+    valeurs:
+      "2002-07-08": 0.30
+  - id: bareme_personnes_physiques
+    type: bareme
+    libelle: Barème annuel de l'impôt sur les bénéfices des personnes physiques
+    champ: revenu d'entreprise imposable annuel, en birr
+    unite: birr
+    datation: revenus
+    valeurs:
+      "2002-07-08": [[0, 0.0], [1800, 0.10], [7800, 0.15], [16800, 0.20], [28200, 0.25], [42600, 0.30], [60000, 0.35]]
+      "2016-07-08": [[0, 0.0], [7200, 0.10], [19800, 0.15], [38400, 0.20], [63000, 0.25], [93600, 0.30], [130800, 0.35]]
+      "2025-07-08": [[0, 0.0], [24000, 0.15], [48000, 0.20], [84000, 0.25], [120000, 0.30], [168000, 0.35]]
+  - id: taux_impot_minimum
+    type: valeur
+    libelle: Impôt minimum alternatif (part du chiffre d'affaires)
+    champ: chiffre d'affaires annuel
+    unite: taux
+    datation: revenus
+    valeurs:
+      "2025-07-08": 0.025

@@ -1,0 +1,213 @@
+# Business profit tax {#sec-bpt}
+
+<!-- Un seul sujet : l'impôt fédéral sur les bénéfices d'entreprise (Schedule C) — taux des personnes morales,
+barème des personnes physiques, catégories de contribuables, régimes simplifiés et impôt minimum de 2025.
+Chaque valeur est reliée à un texte : voir dispositifs/impot-benefices.yml. Fac-similés et SHA-256 :
+~/data/policy-guides-sources/ethiopia/corpus/provenance.csv. -->
+
+This chapter covers the federal tax on the profits of businesses, the third schedule of the income tax
+([Schedule C](#g-schedule-c)). It applies to companies and other bodies at a single rate, and to individuals in
+business on a progressive schedule; how a business is taxed also depends on its
+[category](#g-category-of-taxpayer), set by its annual turnover. The chapter follows these rules from the Income
+Tax Proclamation No. 286/2002 through the Federal Income Tax Proclamation No. 979/2016 to the Income Tax
+(Amendment) Proclamation No. 1395/2025, which added a [minimum alternative tax](#g-minimum-alternative-tax) on
+turnover.
+
+::: {.callout-note appearance="simple"}
+## How dates are read in this chapter
+
+Each Proclamation is published in the Federal Negarit Gazeta, and its last article fixes from when it applies.
+The three income tax Proclamations apply to income derived from 8 July, the first day of the Ethiopian fiscal
+year (1 Hamle in the Ethiopian calendar); the last two were published after that day, in August 2016 and
+September 2025, and reached back over the first weeks of the year. "From" a date means the first day of the
+income to which a text applies; the date of publication is given as such.
+:::
+
+## Overview {#sec-bpt-overview}
+
+The tax is levied each year on taxable business income: the income of the business less the deductions allowed,
+determined from its profit and loss account [@et-proc-979-2016, art. 18, 20]. Three things set what a business
+pays. A body, that is a company or another legal person, pays a single rate, 30% since 2002. An individual pays
+on a progressive schedule, whose brackets are, in each of the three Proclamations, those of the monthly schedule
+of the tax on employment income multiplied by twelve. And the smaller businesses are taxed on a simplified basis:
+on a presumptive income or, since 2025, on their gross sales.
+
+Three texts broke the rules, and one amendment added a tax alongside them (@tbl-bpt-texts).
+
+| From | Text | Rate for bodies | Individuals: tax-free up to (birr a year), top rate | Smaller businesses |
+|---|---|---|---|---|
+| [8 July 2002](#r-bpt-2002) | Proclamation 286/2002, Regulations 78/2002 | 30% | 1,800; 35% above 60,000 | categories B and C by turnover; standard assessment of category C |
+| [8 July 2016](#r-bpt-2016) | Proclamation 979/2016, Regulation 410/2017 | 30% | 7,200; 35% above 130,800 | category B on a cash basis; presumptive tax of category C |
+| [8 July 2025](#r-bpt-2025) | Proclamation 1395/2025 | 30% | 24,000; 35% above 168,000 | category C abolished; tax on the gross sales of category B; minimum alternative tax of 2.5% of turnover |
+
+: Successive rules of the business profit tax {#tbl-bpt-texts}
+
+The chapter takes the three periods in turn (@sec-bpt-2002, @sec-bpt-2016, @sec-bpt-2025), then sets the schedules
+for individuals side by side (@sec-bpt-schedules) and closes with the yield of the tax (@sec-bpt-revenue).
+
+## 2002–2016: Proclamation 286/2002 {#sec-bpt-2002}
+
+The Income Tax Proclamation of 2002 imposed tax "on the taxable business income realized from entrepreneurial
+activity", determined each tax period from the profit and loss account drawn up under generally accepted
+accounting standards [@et-proc-286-2002, art. 17-18]. It applied, like the whole Proclamation, to income earned
+from [8 July 2002](#r-bpt-2002) [@et-proc-286-2002, art. 120]. The taxable business income of bodies was taxed at
+30%; that of other taxpayers on Schedule C, whose seven brackets ran from a tax-free first 1,800 birr a year to
+35% above 60,000 birr [@et-proc-286-2002, art. 19].
+
+The Proclamation left the categories of taxpayers to a regulation [@et-proc-286-2002, art. 2(16)]. The Council of
+Ministers' Regulations No. 78/2002 placed in category A every company and any other business with an annual
+turnover of 500,000 birr or more; in category B, any other business with an annual turnover above 100,000 birr;
+and in category C the rest, whose turnover the tax authority estimated at up to 100,000 birr (the English text
+prints "1000,000", with "one hundred thousand Birr" in words). The Minister of Finance could raise or lower these
+amounts by directive [@et-reg-78-2002, art. 18]. Category C taxpayers paid on a standard assessment rather than on
+accounts [@et-reg-78-2002, art. 21].
+
+The Income Tax (Amendment) Proclamation No. 693/2010, in force on its publication on 1 December 2010, added a tax on
+"windfall profit", profit obtained "as a result of a change occurred in local or international economic and
+political situations without its own efforts": the businesses concerned, the amount of profit and the rate were
+left to a directive of the Minister [@et-proc-693-2010, art. 2(1)-(2), 3].
+<!-- TODO (documentaliste) : directive du ministre sur les windfall profits (art. 38 de la 286/2002 tel que modifié)
+non identifiée ; montants de l'évaluation forfaitaire de la catégorie C sous l'art. 21 du règl. 78/2002 non lus ;
+règl. 164/2009 (modifiant le 78/2002) non lu. -->
+
+## 2016–2025: Proclamation 979/2016 {#sec-bpt-2016}
+
+The Federal Income Tax Proclamation of 2016 kept the structure and the rate for bodies. Business income tax is
+imposed for each tax year on a person conducting business who has taxable income, at the rates of article 19
+[@et-proc-979-2016, art. 18]: 30% for a body, and for an individual a schedule of seven brackets from a tax-free
+first 7,200 birr a year to 35% above 130,800 birr [@et-proc-979-2016, art. 19(1)-(2)]. Micro enterprises, even
+when organised as bodies, pay at the individual rates [@et-proc-979-2016, art. 19(3)]. A licensee under a mining
+right and a contractor under a petroleum agreement pay 25% [@et-proc-979-2016, art. 37(3)]. The Proclamation
+applies to income derived from [8 July 2016](#r-bpt-2016) [@et-proc-979-2016, art. 102].
+
+The categories moved into the Proclamation itself, with higher thresholds, 1,000,000 birr instead of 500,000
+between categories A and B and 500,000 instead of 100,000 between categories B and C: category A
+covers every body and any other person with an annual gross income of 1,000,000 birr or more; category B, persons
+other than bodies with between 500,000 and 1,000,000 birr; category C, those below 500,000 birr. The Minister is to
+review the thresholds at least every five years [@et-proc-979-2016, art. 3]. A category B taxpayer computes its
+taxable income on a cash basis and writes off its depreciable assets in full in the year [@et-proc-979-2016,
+art. 33]. A category C taxpayer pays in the manner set by the Council of Ministers [@et-proc-979-2016, art. 49]:
+under Regulation No. 410/2017, a presumptive tax read from a schedule attached to the Regulation, on the highest
+turnover of the bracket in which the taxpayer's gross income falls, the schedule to be revised at least every three
+years [@et-reg-410-2017, art. 49].
+<!-- TODO (documentaliste) : barème annexé au règl. 410/2017 (impôt forfaitaire de la catégorie C) non lu ; révisions
+triennales éventuelles par directive non recherchées. -->
+
+## Since 2025: Proclamation 1395/2025 and the minimum alternative tax {#sec-bpt-2025}
+
+The Income Tax (Amendment) Proclamation No. 1395/2025, signed and published on 1 September 2025, changed the
+business profit tax in four ways. Except for the tax on Schedule D income and certain withholdings, it applies to
+income derived from [8 July 2025](#r-bpt-2025); the former provisions, and the Turnover Tax Proclamation it
+repealed, continue to apply to the preceding tax year [@et-proc-1395-2025, art. 3-4].
+
+First, it replaced the schedule for individuals. The tax-free band rose from 7,200 to 24,000 birr a year, the first
+positive rate from 10% to 15%, and the brackets fell from seven to six, with 35% above 168,000 birr
+[@et-proc-1395-2025, art. 2(10)] (@tbl-bpt-schedules). The rate for bodies, in sub-article (1) of article 19, was
+not amended.
+
+Second, it reduced the categories to two. Category A covers every body and any other person with an annual turnover
+of 2,000,000 birr or more; category B, persons other than bodies with less [@et-proc-1395-2025, art. 2(2)].
+Category C disappears, and with it the simplified system of article 33, which is deleted [@et-proc-1395-2025,
+art. 2(14)].
+
+Third, a category B taxpayer now pays a tax on its annual gross sales, levied on the gross receipts from the sale
+of goods and services in the tax year (@tbl-bpt-gross-sales). This regime does not apply to professional services
+(accounting, architecture, consulting, construction, engineering, financial and investment services, health care,
+legal services), to businesses registered for value added tax, or to a category B taxpayer that elects to be taxed
+on its net income; professionals must keep the books required of category A [@et-proc-1395-2025, art. 2(15)]. The
+same Proclamation repealed the Turnover Tax Proclamation No. 308/2002 [@et-proc-1395-2025, art. 2(39)], the tax
+on traders not registered for value added tax set out in the value added tax volume.
+
+| Annual gross receipts (birr) | Rate |
+|---|---|
+| 0–100,000 | 2% |
+| 100,001–500,000 | 3% |
+| 500,001–1,000,000 | 5% |
+| 1,000,001–1,500,000 | 7% |
+| 1,500,001 to less than 2,000,000 | 9% |
+
+: Tax on the annual gross sales of category B taxpayers, from 8 July 2025. Source: [@et-proc-1395-2025, art. 2(15)]. {#tbl-bpt-gross-sales}
+
+The Proclamation gives a rate for each band of gross receipts; it does not say whether the rate of a band applies
+to the whole of the receipts or only to the part within the band. Payment is left to a regulation of the Council of
+Ministers [@et-proc-1395-2025, art. 2(15)].
+<!-- TODO (documentaliste) : règlement du Conseil des ministres sur le paiement de la catégorie B (art. 50(6)
+nouveau) et lecture du barème (taux global ou marginal) à trouver. -->
+
+Fourth, it added a minimum alternative tax. Where the tax computed on the profits of a body or a person is below
+2.5% of its turnover in the same year, it pays a minimum tax of 2.5% of turnover; for banks the base is net banking
+income, for insurers gross premiums, and for price-regulated businesses their commission. The minimum tax is reduced
+by the business income tax paid for the year; the minimum tax paid gives a credit that may be used for up to five
+years against business income tax, without bringing the tax payable below the minimum tax. It does not apply to taxpayers under the gross sales regime, to entities in liquidation or to bodies
+under debt restructuring, and it is computed after tax incentives [@et-proc-1395-2025, art. 2(11), new art. 23].
+In symbols, for a taxpayer with taxable profit $B$ taxed at rate $t$ and turnover $T$, the tax for the year is
+$\max(tB,\ 0.025\,T)$. For a body taxed at 30%, the minimum tax bites when profit falls below about 8.3% of
+turnover ($0.025 / 0.30$), a figure computed here, not given by the text.
+
+## Schedules for individuals {#sec-bpt-schedules}
+
+In each of the three Proclamations, the brackets of the annual schedule for individuals are twelve times those of
+the monthly schedule of the tax on employment income: 150 and 5,000 birr a month in 2002 against 1,800 and 60,000
+birr a year; 600 and 10,900 against 7,200 and 130,800 in 2016; 2,000 and 14,000 against 24,000 and 168,000 in 2025.
+The rates are the same in both schedules. A business owner and an employee with the same income over the year
+therefore face the same brackets, the one annually, the other month by month.
+
+| Rate | 286/2002, from 8 Jul 2002 | 979/2016, from 8 Jul 2016 | 1395/2025, from 8 Jul 2025 |
+|---|---|---|---|
+| 0% | 0–1,800 | 0–7,200 | 0–24,000 |
+| 10% | 1,801–7,800 | 7,201–19,800 | — |
+| 15% | 7,801–16,800 | 19,801–38,400 | 24,001–48,000 |
+| 20% | 16,801–28,200 | 38,401–63,000 | 48,001–84,000 |
+| 25% | 28,201–42,600 | 63,001–93,600 | 84,001–120,000 |
+| 30% | 42,601–60,000 | 93,601–130,800 | 120,001–168,000 |
+| 35% | above 60,000 | above 130,800 | above 168,000 |
+
+: Schedules of the business income tax for individuals (birr a year; each rate applies to the part of taxable
+business income within the bracket). Sources: [@et-proc-286-2002, art. 19; @et-proc-979-2016, art. 19(2);
+@et-proc-1395-2025, art. 2(10)]. {#tbl-bpt-schedules}
+
+## What the tax brings {#sec-bpt-revenue}
+
+The National Bank of Ethiopia's table of general government revenue (federal and regional) gives, among income and
+profit taxes, a line for business profit tax: 156.5 billion birr in 2023/24 against 123.4 billion in 2022/23
+[@et-nbe-ar-2023-24, Table 6.2, p. 78]. It brought more than the personal income tax in both years
+(@tbl-bpt-revenue). These are preliminary actuals, before the reform of 2025; the table does not say
+which schedules or which minor taxes the line covers.
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from ppg_core.quarto import racine
+rows = list(csv.DictReader(open(racine() / "data" / "recettes-administrations.csv", encoding="utf-8")))
+def b(x): return f"{float(x) / 1000:.1f}"
+def pc(x, y): return f"{100 * float(x) / float(y):.1f}"
+print("| Year | Business profit tax | Direct taxes | Tax revenue | Business, % of tax revenue | Business, % of GDP |")
+print("|---|--:|--:|--:|--:|--:|")
+for r in rows:
+    print(f"| {r['annee']} | {b(r['business'])} | {b(r['direct_tax'])} | {b(r['tax_revenue'])} "
+          f"| {pc(r['business'], r['tax_revenue'])} | {pc(r['business'], r['gdp'])} |")
+print()
+print(": Business profit tax of general government, billion birr, preliminary actuals. "
+      "Sources: [@et-nbe-ar-2023-24, Table 6.2 and Statistical Annex, Table 3]. {#tbl-bpt-revenue}")
+```
+
+<!-- TODO (documentaliste) : ligne fédérale de l'impôt sur les bénéfices dans le budget de 2025/26 (Table 3 du
+volume 1, déjà lue pour la TVA) ; série longue des recettes (rapports annuels NBE antérieurs). -->
+
+## Not covered {#sec-bpt-limits}
+
+This chapter does not yet cover the rules for determining taxable business income (deductions, depreciation, loss
+carry-forward), the taxes on dividends, interest and other Schedule D income, the withholding of tax on payments to
+businesses, or tax incentives under the investment laws. The tax on employment income is set out in its own volume.
+
+::: {.chronologie-repliable titre="Business profit tax: texts date by date, 2002-2025"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:--|:--|:--|:--|
+| [8 July 2002]{.insecable} []{#r-bpt-2002} | break | Income Tax Proclamation No. 286/2002, art. 17-19, 120; Regulations No. 78/2002, art. 18, 21 [@et-proc-286-2002; @et-reg-78-2002] | Bodies 30%; Schedule C for individuals, 0–35%; categories A, B, C by turnover (500,000 and 100,000 birr) |
+| [1 December 2010]{.insecable} []{#r-bpt-2010} | adjustment | Income Tax (Amendment) Proclamation No. 693/2010, art. 2-3 [@et-proc-693-2010] | Tax on windfall profit, rate and scope left to a directive |
+| [8 July 2016]{.insecable} []{#r-bpt-2016} | break | Federal Income Tax Proclamation No. 979/2016, art. 3, 18-19, 33, 37, 49, 102 [@et-proc-979-2016] | Thresholds 500,000 and 100,000 → 1,000,000 and 500,000 birr; new schedule for individuals; mining and petroleum 25% |
+| [8 July 2025]{.insecable} []{#r-bpt-2025} | break | Income Tax (Amendment) Proclamation No. 1395/2025, art. 2(2), (10), (11), (14), (15), (39), 3-4 [@et-proc-1395-2025] | Two categories (2,000,000 birr); new schedule for individuals; gross sales tax of category B; minimum alternative tax of 2.5%; turnover tax repealed |
+
+:::
