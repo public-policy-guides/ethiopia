@@ -1,6 +1,6 @@
 # Dispositif « taxe sur la valeur ajoutée » (Éthiopie, fédéral).
 # Saisi le 27/12/2026 d'après docs/notes/note-vat.md (statuts V seulement) ; PDF hors git
-# (/tmp/ethiopia-collecte/vat/, provenance.csv ; 1341/2024 dans ~/data/policy-guides-sources/ethiopia/corpus/jo/).
+# (~/data/policy-guides-sources/ethiopia/corpus/jo/ et mof/, SHA-256 dans corpus/provenance.csv ; versés le 27/12, Q140 a).
 # Taux normal : 15 % de la 285/2002 (art. 7(1)) à la 1341/2024 (art. 8(2)(b)) ; aucun amendement lu ne le change.
 # Seuil d'immatriculation : 500 000 birr (285/2002 art. 16(1)) ; 2 000 000 birr (1341/2024 art. 12(2)).
 # LACUNE : palier intermédiaire (1 000 000 birr selon la presse, R) fixé par directive (art. 16(2)) non retrouvé
