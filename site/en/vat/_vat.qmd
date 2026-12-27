@@ -124,8 +124,16 @@ The Council of Ministers detailed these lists in the Value Added Tax Regulations
 [31 December 2002]{.insecable} and in force on the same day as the Proclamation [@et-reg-79-2002, art. 40,
 p. 2010]. The Regulations add no rate and no threshold; they set the evidence required for the zero rate on
 exports and the scope of the exemptions that the Proclamation grants "to the extent provided by regulation".
-<!-- TODO (documentaliste) : numéros d'articles du 79/2002 sur les exonérations (art. 19-33) et le taux zéro
-(art. 34-37) relevés sur une couche OCR bruitée (juriste, 27/12) : à contrôler sur le fac-similé avant de les citer. -->
+Articles 19 to 33 take the exemptions one by one, from dwellings and financial services to education,
+humanitarian aid, water "unless it is processed in a factory", transport, permits and books
+[@et-reg-79-2002, art. 19-33, pp. 1992-2003]. Two of them put a figure on the law: a workshop qualifies for
+the exemption of supplies by workshops of persons with disabilities only if "more than 60 per cent of the
+workshop's employees" are disabled, measured over the previous twelve months [@et-reg-79-2002, art. 32,
+p. 2003]; and the educational exemption covers tuition and related charges but not, for instance, the rental of
+facilities to an outside group [@et-reg-79-2002, art. 25, pp. 1999-2002]. Articles 34 to 37 govern the zero
+rate: to zero-rate an export, "the exporter, at the port of exit, must identify the goods and present
+documentary proof required by the Authority" [@et-reg-79-2002, art. 35(3), p. 2005].
+<!-- Art. 19-37 du 79/2002 contrôlés sur le fac-similé le 27/12 (intitulés et pages : p. PDF n = p. 1978 + n). -->
 
 A trader carrying on a taxable activity had to apply for registration when the taxable transactions of the past
 twelve months had exceeded 500,000 birr, or when there were reasonable grounds to expect that those of the coming
@@ -285,7 +293,13 @@ own Annex 1 when imported and supplied for trading in the country [@et-reg-570-2
 registered persons to use electronic fiscal devices (Part Six) within twelve months of a date to be fixed by
 directive of the Ministry of Revenue, extendable by six months at most [@et-reg-570-2025, art. 64(2)-(5),
 pp. 18013-18014].
-<!-- TODO (documentaliste) : annexe 1 du règlement 570/2025 (biens exonérés) et art. 53-62 non lus ; amendement 596/2026 ;
+Its Parts Eleven and Twelve specify the exemptions of the Proclamation's schedules: residential premises,
+financial, securities and Islamic financial services, religious services, medical facilities and services,
+education, persons employing the disabled, humanitarian aid and imports of gold by the National Bank of
+Ethiopia [@et-reg-570-2025, art. 52-62, pp. 17998-18012].
+<!-- TODO (documentaliste) : annexe 1 du règlement 570/2025 (biens exonérés, art. 51) absente de la copie MoJ
+(69 p., s'arrête à l'art. 66) : Negarit complet à trouver ; seuil de l'art. 60 (part de salariés handicapés) non lu ;
+amendement 596/2026 ;
 directives 1006/2016 (biens exonérés), 1021/2024 (électricité et eau), 1132/2026 (remboursements) : à lire avant
 de dater l'état du droit au-delà de septembre 2025. Règle de retenue par l'acheteur sous la 1341 non relevée. -->
 
