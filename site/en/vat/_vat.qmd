@@ -70,8 +70,8 @@ Three points stand out.
 <!-- TODO (statisticien) : poids de la TVA, de la TOT et des accises — part des recettes de l'État fédéral à
 périmètre dit, puis part du PIB par segments de base ; aucune série dans la note. -->
 
-The chapter follows the tax in time, from the sales tax it replaced (@sec-vat-before) to the law in force in
-September 2025 (@sec-vat-in-force), then turns to the turnover tax (@sec-vat-tot) and the excise tax
+The chapter follows the tax in time, from the sales tax it replaced (@sec-vat-before) to the law in force at
+the end of 2026 (@sec-vat-in-force), then turns to the turnover tax (@sec-vat-tot) and the excise tax
 (@sec-vat-excise).
 
 ## Before 2003: the sales and excise tax {#sec-vat-before}
@@ -262,31 +262,38 @@ le canal Telegram du ministère des Revenus (t.me/s/MoREthiopiaOfficial?before=4
 « approuvée le 27 Sene 2016 » = 04/07/2024, et deux vidéos de la Chambre sont titrées « 36e session ordinaire,
 27 Sene 2016 » ; lier l'ancre r-vat-2024 à cette date dès qu'un texte officiel (hopr.gov.et, procès-verbal) la donne. -->
 
-## The law in force in September 2025 {#sec-vat-in-force}
+## The law in force at the end of 2026 {#sec-vat-in-force}
 
-In September 2025, value added tax is charged at 15% on taxable supplies and imports, and at zero on the supplies
+At the end of 2026, value added tax is charged at 15% on taxable supplies and imports, and at zero on the supplies
 listed in Schedule 1 of the Proclamation of 2024; the supplies of Schedule 2 and the imports of Schedule 3 are
-exempt [@et-proc-1341-2024, art. 8-11]. On [2 September 2025](#r-vat-2025), the Ministry of Finance issued the
-Directive on Registration for Value Added Tax No. 1104/2025. It requires registration from "Category 'A'
-Taxpayers", from taxpayers who have the obligation to maintain books of account or who maintain them voluntarily,
-and from "Taxpayers whose aggregate turnover from taxable and exempt transactions exceeds Birr 2,000,000"
-[@et-dir-1104-2025, art. 2]. The Directive thus counts exempt transactions, as well as taxable ones, in the turnover tested against the
-threshold. Registration is
-due within thirty days [@et-dir-1104-2025, art. 3]. The preamble of the Directive aims in particular at providers of
-professional services whose turnover is below 2 million birr and who are not classified in category B
-[@et-dir-1104-2025, preamble].
+exempt [@et-proc-1341-2024, art. 8-11]. No text read here changes the rate after 2024. What changed after the
+Proclamation is set by a Regulation of the Council of Ministers, its amendment and directives of the two ministries.
 
-| Element | Rule in September 2025 | Text |
-|:--|:--|:--|
-| Standard rate | 15% | 1341/2024, art. 8(2)(b) |
-| Zero rate | supplies listed in Schedule 1 | 1341/2024, art. 8(2)(a) and 9(1) |
-| Exempt supplies and imports | listed in Schedules 2 and 3 | 1341/2024, art. 10-11 |
-| Registration threshold | 2,000,000 birr of taxable supplies over twelve months; by directive, 2,000,000 birr of taxable and exempt turnover | 1341/2024, art. 12; Directive 1104/2025, art. 2 |
-| Registration regardless of turnover | category A taxpayers; taxpayers keeping books of account | Directive 1104/2025, art. 2 |
+### Exemptions set by directive in 2024 {#sec-vat-dir-2024}
 
-: Value added tax in September 2025. Sources: [@et-proc-1341-2024; @et-dir-1104-2025]. {#tbl-vat-in-force}
+Two months before the new Proclamation was published, the Ministry of Finance used the old one to rewrite the list
+of exemptions granted by directive. Issued on [20 June 2024](#r-vat-dir-2024) while Proclamation 285/2002 was still in
+force, the Directive to Provide Goods Exempt from Value Added Tax No. 1006/2024 exempts, beyond the lists of the
+Proclamation and of the Regulations, cereals and pulses; agricultural inputs (fertilizer, pesticides, seeds,
+veterinary medicines and sprayers); injera, bread and milk; capital goods supplied under finance lease; and
+mosquito nets, condoms and water treatment products [@et-dir-1006-2024, art. 2(1) and Annex]. Every other exemption
+granted earlier by directive or decision of the Ministry of Finance is withdrawn and becomes taxable, except
+exemptions under international agreements [@et-dir-1006-2024, art. 2(2)-(3) and 3]. The Directive was issued under the law that the Proclamation of 2024 repealed; whether it survived through
+the transitional clause that keeps non-contradictory directives [@et-proc-1341-2024, art. 74(3)] is not settled by
+the texts read here. Most of its items reappear in the Annex of the Regulation of 2025 described below.
+
+Schedule 2 of the Proclamation of 2024 exempts electricity and water up to a monthly ceiling set by directive. The
+Directive No. 1021/2024 of the Ministry of Finance, dated on its cover [5 September 2024](#r-vat-dir-2024-water)
+(30 Nehasse 2016 E.C.), sets it for domestic use at "Monthly electricity consumption up to 200 kWh" and "Monthly
+water consumption up to 15 cubic meters (excluding bottled water)" [@et-dir-1021-2024, art. 2(1)]; producers and
+transmitters of electricity collect the tax on electricity supplied in bulk [@et-dir-1021-2024, art. 2(2)].
+<!-- Écart : fiche MoJ mise en ligne le 20/08/2024, couverture datée du 30 Nehasse 2016 (05/09/2024) ; corps
+« August, 2024 » sans jour. La date de couverture est retenue. -->
+
+### The Regulation of 2025 {#sec-vat-reg-2025}
+
 The Council of Ministers replaced the Regulations of 2002 by the Value Added Tax Regulation No. 570/2025, in
-force on its publication on [17 March 2025]{.insecable} [@et-reg-570-2025, art. 65(1) and 66, p. 18014]; the old
+force on its publication on [17 March 2025](#r-vat-reg-2025) [@et-reg-570-2025, art. 65(1) and 66, p. 18014]; the old
 Regulations still govern the accounting periods before that day [@et-reg-570-2025, art. 64(1), p. 18013]. The
 Regulation sets no rate and no threshold. It exempts, beyond the schedules of the Proclamation, the goods of its
 own Annex 1 when imported and supplied for trading in the country [@et-reg-570-2025, art. 51]. That Annex lists
@@ -306,10 +313,66 @@ financial, securities and Islamic financial services, religious services, medica
 education, persons employing the disabled, humanitarian aid and imports of gold by the National Bank of
 Ethiopia [@et-reg-570-2025, art. 52-62, pp. 17998-18012].
 <!-- Annexe I du 570/2025 : lue sur une copie complète de 73 p. (ethiodata.et, SHA256 cc2c475b…f588), identique à la
-copie MoJ sur les p. 1-69 (texte et métadonnées) ; usage décidé en Q159 a, PDF versé (sources PR 2, corpus/jo/reg-570-2025-complet-ethiodata.pdf). TODO : seuil de l'art. 60 (part de salariés handicapés) non lu ;
-amendement 596/2026 ;
-directives 1006/2016 (biens exonérés), 1021/2024 (électricité et eau), 1132/2026 (remboursements) : à lire avant
-de dater l'état du droit au-delà de septembre 2025. Règle de retenue par l'acheteur sous la 1341 non relevée. -->
+copie MoJ sur les p. 1-69 (texte et métadonnées) ; usage décidé en Q159 a, PDF versé (sources PR 2,
+corpus/jo/reg-570-2025-complet-ethiodata.pdf). TODO : seuil de l'art. 60 (part de salariés handicapés) non lu ;
+règle de retenue par l'acheteur sous la 1341 non relevée. -->
+
+### Registration: from the Directive of 2025 to the amendment of 2026 {#sec-vat-registration}
+
+On [2 September 2025](#r-vat-2025), the Ministry of Finance issued the Directive on Registration for Value Added Tax
+No. 1104/2025. It required registration from "Category 'A' Taxpayers", from taxpayers who have the obligation to
+maintain books of account or who maintain them voluntarily, and from "Taxpayers whose aggregate turnover from
+taxable and exempt transactions exceeds Birr 2,000,000" [@et-dir-1104-2025, art. 2], within thirty days
+[@et-dir-1104-2025, art. 3]. The Directive thus counted exempt transactions, as well as taxable ones, in the
+turnover tested against the threshold. Its preamble aimed in particular at providers of professional services
+whose turnover is below 2 million birr and who are not classified in category B [@et-dir-1104-2025, preamble].
+
+On [27 October 2026](#r-vat-2026), the Council of Ministers moved these rules into the Regulation and repealed the
+Directive [@et-reg-596-2026, art. 4, p. 20312]. The Value Added Tax (Amendment) Regulation No. 596/2026, in force on
+its publication [@et-reg-596-2026, art. 5], inserts a new Article 4 under which must register: category A
+taxpayers; taxpayers required to keep books of account under the Income Tax Proclamation "where the total value of
+their annual supplies exceeds Birr 100,000"; and "Any taxpayer whose total sum of taxable and tax-exempt supplies
+exceeds Birr 2,000,000" [@et-reg-596-2026, art. 2(1), pp. 20309-20310]. A person registered on this last ground
+collects the tax "only on taxable transactions" [@et-reg-596-2026, art. 2(1)]. Book-keeping taxpayers, who under
+the Directive had to register whatever their turnover, now register only above 100,000 birr of annual supplies.
+
+The same amendment denies any input tax credit or refund for a transaction paid in cash above the ceiling allowed
+by the Income Tax Proclamation [@et-reg-596-2026, art. 2(2), p. 20310], and adds six items to Annex 1: inputs for
+fertilizer, veterinary medicines, pesticides, herbicides, slaked lime and fungicides used in agriculture, on a list of the
+Ministry of Agriculture; fertilizer bags and their inputs; medicines sold by licensed retail pharmacies; water
+treatment products supplied in the country; excise stamps; the inputs for fertilizer and fertilizer bags being
+relieved through refund after payment of the tax [@et-reg-596-2026, art. 2(4), pp. 20310-20311]. It renumbers
+Articles 4 to 66 of the Regulation as Articles 5 to 68 [@et-reg-596-2026, art. 2(3)]; this chapter cites the
+Regulation of 2025 in its original numbering.
+
+### Refunds {#sec-vat-refunds}
+
+The rules for refunding excess input tax are set by the Value Added Tax Refund Determination Directive No.
+1132/2026, issued by the Ministry of Revenues in [April 2026](#r-vat-refund-2026) under Article 51 of the Proclamation
+[@et-dir-1132-2026, preamble]. A registered person whose zero-rated supplies (exports, goods loaded on
+departing aircraft, vehicles or trains, gold supplied to the National Bank) are at least 50% of taxable supplies is
+refunded within one month [@et-dir-1132-2026, art. 4(1)]; tax withheld by the buyer is credited over two months and
+the excess refunded within forty-five days [@et-dir-1132-2026, art. 4(2)]; input tax on mixed purchases is deducted
+in full when the share of taxable supplies is 0.95 or more, in proportion between 0.05 and 0.95, and not at all
+below 0.05 [@et-dir-1132-2026, art. 4(6)]. Exporters approved by the Ministry of Industry are refunded within seven
+days [@et-dir-1132-2026, art. 5(2)]. The Directive repeals the refund Directive of 2019 (No. 164/2021 at the Ministry
+of Justice) [@et-dir-1132-2026, art. 16(1)].
+
+| Element | Rule at the end of 2026 | Text |
+|:--|:--|:--|
+| Standard rate | 15% | 1341/2024, art. 8(2)(b) |
+| Zero rate | supplies listed in Schedule 1 | 1341/2024, art. 8(2)(a) and 9(1) |
+| Exempt supplies and imports | listed in Schedules 2 and 3 of the Proclamation and in Annex 1 of the Regulation (18 items) | 1341/2024, art. 10-11; 570/2025, art. 51 and Annex I; 596/2026, art. 2(4) |
+| Electricity and water | exempt up to 200 kWh and 15 m³ a month for domestic use | Directive 1021/2024, art. 2(1) |
+| Registration threshold | 2,000,000 birr of taxable and exempt supplies | 1341/2024, art. 12(2); 596/2026, art. 2(1) |
+| Registration regardless of that threshold | category A taxpayers; book-keeping taxpayers above 100,000 birr of annual supplies | 596/2026, art. 2(1) |
+
+: Value added tax at the end of 2026. Sources: [@et-proc-1341-2024; @et-reg-570-2025; @et-reg-596-2026; @et-dir-1021-2024]. {#tbl-vat-in-force}
+
+<!-- TODO (documentaliste) : directive 1099/2026 (factures fiscales, modifie la 165/2013) et proclamation 1434/2026
+(administration fiscale, amharique) non lues ; notes explicatives amhariques de la 1132 non lues ; jour d'avril
+2026 de la 1132 (fiche MoJ datée du 17/04/2026) ; art. 2 de la 596 écrit « Regulation No. 570/2026 » (coquille du
+texte, titre officiel 570/2025). -->
 
 ## The turnover tax {#sec-vat-tot}
 
@@ -393,10 +456,10 @@ en cas de discordance (Proclamation sur le Negarit, primauté de l'amharique ?) 
 ## Not covered {#sec-vat-limits}
 
 This chapter does not give the rates of the sales tax before 2003, nor the excise rates, nor the content of the
-schedules of the 2024 Proclamation. The VAT Regulations of 2002 and 2025, which set the detail of the zero rate and
-of the exemptions, are not summarised.
+schedules of the 2024 Proclamation, which is printed in Amharic only. The Regulations of 2002 and 2025 are summarised
+only for the points cited; the procedural directives (fiscal invoices, withholding) are not covered.
 
-::: {.chronologie-repliable titre="Value added tax, turnover tax and excise tax: texts date by date, 2002-2025"}
+::: {.chronologie-repliable titre="Value added tax, turnover tax and excise tax: texts date by date, 2002-2026"}
 
 | Effect | Scope | Text and articles | Before → after |
 |:--|:--|:--|:--|
@@ -409,7 +472,12 @@ of the exemptions, are not summarised.
 | [13 February 2020]{.insecable} []{#r-excise-2020} | break | Excise Tax Proclamation No. 1186/2020, art. 10, 43-45 [@et-proc-1186-2020] | Proclamation 307/2002 → new excise law; rates adjustable by directive |
 | [12 November 2020]{.insecable} []{#r-excise-2020-amend} | adjustment | Excise Tax (Amendment) Proclamation No. 1229/2020, art. 2 [@et-proc-1229-2020] | Manufacturing without licence allowed until 9 March 2021 |
 | [27 April 2023]{.insecable} (published [15 September 2023]{.insecable}) []{#r-excise-2023} | step | Excise Tax (Amendment) Proclamation No. 1287/2023, art. 2 [@et-proc-1287-2023] | Definitions of new and used vehicles; rate in force when liability arises; exemptions by Second Schedule only |
+| [20 June 2024]{.insecable} []{#r-vat-dir-2024} | adjustment | Directive No. 1006/2024, art. 2-3 and Annex [@et-dir-1006-2024] | Exemptions by directive rewritten: cereals, agricultural inputs, injera, bread, milk, leased capital goods, nets, condoms; others withdrawn |
 | 2024 (published [21 August 2024]{.insecable}) []{#r-vat-2024} | break | Value Added Tax Proclamation No. 1341/2024, art. 8-12, 73-75 [@et-proc-1341-2024] | Threshold 500,000 → 2,000,000 birr; schedules of zero-rated and exempt supplies; repeal of 285/2002 |
+| [5 September 2024]{.insecable} []{#r-vat-dir-2024-water} | adjustment | Directive No. 1021/2024, art. 2 [@et-dir-1021-2024] | Domestic electricity exempt up to 200 kWh and water up to 15 m³ a month |
+| [17 March 2025]{.insecable} []{#r-vat-reg-2025} | step | Regulation No. 570/2025, art. 51, 64-66 and Annex I [@et-reg-570-2025] | Regulations 79/2002 → 570/2025; twelve further exemptions; electronic fiscal devices |
 | [2 September 2025]{.insecable} []{#r-vat-2025} | adjustment | Directive No. 1104/2025, art. 2-3 [@et-dir-1104-2025] | Registration of category A taxpayers and of those keeping books; turnover counted with exempt transactions |
+| [April 2026]{.insecable} []{#r-vat-refund-2026} | adjustment | Directive No. 1132/2026, art. 4-5, 16 [@et-dir-1132-2026] | New refund rules: one month for exporters, 45 days for withheld tax, 7 days for approved exporters |
+| [27 October 2026]{.insecable} []{#r-vat-2026} | step | Regulation No. 596/2026, art. 2 and 4 [@et-reg-596-2026] | Directive 1104/2025 repealed; registration rules in the Regulation (book-keepers above 100,000 birr); no credit on large cash payments; six further exemptions |
 
 :::

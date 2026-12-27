@@ -102,6 +102,91 @@ etapes:
         cle: et-dir-1104-2025
         lecture: PDF du MoJ (dir1104.pdf).
 
+  - id: dir-1006-2024
+    date_effet: "2024-06-20"
+    nature: >
+      Directive No. 1006/2024 (ministère des Finances, sous la 285/2002) : exonère céréales et légumineuses,
+      intrants agricoles, injera, pain, lait, biens d'équipement en crédit-bail, moustiquaires, préservatifs et
+      produits de traitement de l'eau (art. 2(1) et annexe) ; retire toute autre exonération accordée par
+      directive ou décision, sauf accords internationaux (art. 2(2)-(3), 3). Survie sous la 1341 (art. 74(3)) non
+      tranchée.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "A Directive to Provide Goods Exempt from Value Added Tax No. 1006/2024"
+        article: "art. 2-4 et annexe"
+        jo: "Ministry of Finance, 20 June 2024 (13 Sene 2016 E.C.)"
+        url: https://justice.gov.et/wp-content/uploads/2024/06/A-Directive-to-Provide-Goods-Exempt-From-Value-Added-Tax-No.10062016.pdf
+        cle: et-dir-1006-2024
+        lecture: PDF du MoJ (corpus/mof/moj-dir-1006-2024.pdf).
+
+  - id: dir-1021-2024
+    date_effet: "2024-09-05"
+    nature: >
+      Directive No. 1021/2024 (ministère des Finances) : électricité exonérée jusqu'à 200 kWh et eau jusqu'à 15 m³
+      par mois pour l'usage domestique (art. 2(1)) ; TVA sur l'électricité vendue en gros (art. 2(2)). Date de
+      couverture (30 Nehasse 2016 E.C.) ; fiche MoJ mise en ligne le 20/08/2024.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Directive No. 1021/2024 (electricity and water for domestic use)"
+        article: "art. 2-3"
+        jo: "Ministry of Finance, 30 Nehasse 2016 E.C. (5 September 2024)"
+        url: https://justice.gov.et/en/directives/a-directive-to-provide-the-amount-of-electrcity-and-water-consumption-for-domestic-use-exempt-from-value-added-tax-directive-no-1021-2024/
+        cle: et-dir-1021-2024
+        lecture: PDF du MoJ (corpus/mof/moj-dir-1021-2024.pdf).
+
+  - id: reg-570-2025
+    date_effet: "2025-03-17"
+    nature: >
+      Regulation No. 570/2025 : remplace le règlement 79/2002 (art. 65) ; exonère les biens de son annexe I (12
+      postes, art. 51) ; caisses enregistreuses électroniques (art. 64). En vigueur à la publication (art. 66).
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: "Council of Ministers Value Added Tax Regulation No. 570/2025"
+        article: "art. 51-66 et annexe I"
+        jo: "Federal Negarit Gazette, 31st Year No. 31, 17 March 2025, p. 17945-18015"
+        url: https://justice.gov.et/wp-content/uploads/2026/01/ደንብ-ቁጥር-570-2017.pdf
+        cle: et-reg-570-2025
+        lecture: PDF du MoJ (69 p.) ; annexe I sur la copie complète (corpus/jo/reg-570-2025-complet-ethiodata.pdf, Q159 a).
+
+  - id: dir-1132-2026
+    date_effet: "2026-04-17"
+    periode: "avril 2026 (jour non porté au texte ; 17/04/2026 = date de la fiche MoJ)"
+    free_period: true
+    nature: >
+      Directive No. 1132/2026 (ministère des Revenus) : remboursements sous un mois (exportateurs, ≥ 50 % de
+      fournitures au taux zéro), 45 jours (retenue à la source), 7 jours (exportateurs agréés) ; prorata de
+      déduction 0,05 / 0,95 ; abroge la directive 164/2021.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax Refund Determination Directive No. 1132/2026"
+        article: "art. 4-8, 14, 16-18"
+        jo: "Ministry of Revenues, April 2026"
+        url: https://justice.gov.et/en/directives/value-added-tax-refund-determination-directive-1132-2026/
+        cle: et-dir-1132-2026
+        lecture: PDF anglais du MoJ (corpus/mor/moj-dir-1132-2026-en.pdf).
+
+  - id: reg-596-2026
+    date_effet: "2026-10-27"
+    nature: >
+      Regulation No. 596/2026 : nouvel art. 4 du 570/2025 — immatriculation des contribuables de catégorie A, des
+      tenus à comptabilité au-delà de 100 000 birr de fournitures annuelles, et de tout contribuable dont les
+      fournitures taxables et exonérées dépassent 2 000 000 birr (art. 2(1)) ; pas de crédit ni de remboursement
+      sur les paiements en espèces au-delà du plafond de l'impôt sur le revenu (art. 2(2)) ; six postes ajoutés à
+      l'annexe 1 (art. 2(4)) ; abroge la directive 1104/2025 (art. 4). En vigueur à la publication (art. 5).
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: "Council of Ministers Value Added Tax (Amendment) Regulation No. 596/2026"
+        article: "art. 2-5"
+        jo: "Federal Negarit Gazette, 33rd Year No. 2, 27 October 2026, p. 20308-20312"
+        url: https://justice.gov.et/en/law/federal-value-added-tax-amendment-regulation-596-2026/
+        cle: et-reg-596-2026
+        lecture: PDF du MoJ (corpus/jo/moj-reg-596-2026.pdf).
+
 parametres:
   - id: taux_normal
     libelle: Taux normal de la TVA
