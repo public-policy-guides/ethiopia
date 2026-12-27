@@ -1,19 +1,28 @@
 # Consignes pour les agents — repères socio-fiscaux : Ethiopia
 
-Dépôt de rédaction du recueil « repères » (Ethiopia) sur le socle `ppg-core`.
-Dépôts voisins : `ghana`, `uganda`.
+Renvois et particularités du pays seulement : les règles générales sont dans `~/.pi/agent/AGENTS.md` (tâches,
+questions à l'auteur via `roadmap/decisions.yml`, délégation, mémoire, `~/data`, mode autonome, reprise) et dans
+les conventions du socle (`../core/docs/conventions/`, notamment `rediger-un-chapitre-court.md`,
+`socle-et-surcharges.md`, `donnees.md`, `chiffrement.md`).
 
-## Invariants
+- **Démarrer une session** : `uv run ppg-session start .` (réglages : `[session]` de `socle.toml`).
+- **Backlog** : `docs/notes/backlog.md`. Relais : `.claude/reprise.md`.
+- **Voisins** : `ghana`, `uganda` (même gabarit anglais) ; dépôt de sources
+  `${POLICY_GUIDES_SOURCES}/ethiopia` (corpus `corpus/jo`, `corpus/mof`, catalogue `corpus/provenance.csv`).
+- **Fiche données** (enquêtes, catalogues, conditions d'accès) : dans le dépôt privé roadmap,
+  `docs/notes/donnees/ethiopia/` (décision Q134 a), pas ici.
+- **Agents** : déclarés dans `socle.toml`, configurés par `ppg-agents --configure .` ; ne jamais éditer les fichiers
+  générés (`.claude/agents/`, `opencode.json`, `.pi/settings.json`).
 
-- **Toujours `uv run`** pour Python.
-- **Aucune affirmation sans source vérifiée.** Un chiffre n'entre dans une page que si sa source
-  est vérifiée (page ou PDF ouvert) ; les sources et leurs statuts sont tenus dans le dépôt de
-  sources, pas ici.
-- **Le manifeste est la structure** : `structure-<langue>.yml` ; `ppg-structure` en tire les
-  `_quarto.yml` et l'accueil. Ne pas éditer les `_quarto.yml` à la main.
-- **Titres et vocabulaire non français** : propositions à relire par un locuteur du pays ; ne
-  rien inventer sans source (texte officiel dans la langue).
-- **Agents du socle** : déclarés dans `socle.toml`, configurés par `ppg-agents --configure .` ;
-  ne jamais éditer `.claude/agents/`, `opencode.json` ni `.pi/settings.json` à la main.
-- **Backlog** : `docs/notes/backlog.md`, à tenir à chaque point d'arrêt.
-- **Ne committe pas** sans relecture humaine, sauf consigne explicite.
+## Particularités du pays
+
+- **Édition anglaise seule** (`structure-en.yml` ; `ppg-structure` engendre les `_quarto.yml`). Termes amhariques :
+  propositions à faire relire par un locuteur, rien sans texte officiel.
+- **Dépôt GitHub privé, sans CI** : une PR se fusionne sur contrôles locaux (`uv run pytest -q`,
+  `uv run ppg-verify-all`). Pas d'entrée `carte.yml` tant que le guide n'est pas montrable.
+- **`docs/notes/` chiffré (git-crypt)** ; un worktree sans clé se crée avec
+  `git -c filter.git-crypt.smudge=cat -c filter.git-crypt.clean=cat worktree add …`.
+- **Pas de source secondaire dans le contenu public** (test `test_pas_de_source_secondaire_publique`) : on cite le
+  Proclamation, Regulation ou Directive (Federal Negarit Gazeta, Ministry of Justice, Ministry of Finance).
+- **Calendrier** : année budgétaire éthiopienne (8 juillet – 7 juillet) et dates du calendrier éthiopien (E.C.) à
+  convertir dans les intitulés de période.
