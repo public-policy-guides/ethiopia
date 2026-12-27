@@ -8,9 +8,7 @@ dispositifs/psnp.yml. Matière : docs/notes/note-psnp.md (passe du 27/12/2026). 
 The [Productive Safety Net Programme](#g-psnp) (PSNP) is Ethiopia's rural safety net. It pays food-insecure
 households in the districts ([woredas](#g-woreda)) that are chronically short of food a transfer in cash or in food for six months of the year, in exchange for work
 on community projects when the household has a member able to work, and without any condition for
-twelve months when it has none. The transfer is set in kilograms of food: under the fourth phase,
-from 2015, a client was entitled each month to 15 kilograms of cereals and 4 kilograms of pulses or
-their price; under the fifth, from 2021, to 15 kilograms of wheat or its price. This chapter follows
+twelve months when it has none. This chapter follows
 the programme from the drought of 2002/2003 that led to it, through its launch in 2005 and its
 successive phases, to the rules in force under the fifth phase.
 
@@ -20,9 +18,8 @@ the fourth phase, dated December 2014, presents itself as "Version 1.0" of a "Pr
 Manual" of the Ministry [@et-moa-pim-2014], and the Ministry describes the manual of the fifth phase,
 dated December 2020, as "the final source of guidance on programme concepts, objectives, principles
 and procedures" [@et-moa-psnp5-pim-page]. These manuals are government documents but not statutes;
-every value in this chapter is therefore given with the manual and the section that state it. Documents
-of the World Bank, which finances part of the programme, are cited as external reports, and figures
-taken from studies are attributed to their authors.
+every value in this chapter is therefore given with the manual and the section that state it; World Bank
+documents are cited as external reports.
 
 ::: {.callout-note title="How dates and phases are read in this chapter"}
 **Phases.** The chapter follows the numbering of the Government. The manual of 2014 groups the years
@@ -43,12 +40,7 @@ le 09/01/2007, ce qui ne suffit pas à dater la phase. -->
 
 ## Overview {#sec-psnp-overview}
 
-The programme has had four turning points, each marked by a new manual (@tbl-psnp-ruptures). It was
-launched in 2005 to replace the annual appeals for emergency food aid by a planned, multi-year
-transfer; it was extended in 2010 to the pastoral regions and moved towards cash; in 2015 it raised the
-food basket that sets the value of the transfer, capped the household's entitlement and gave the households
-without labour a transfer all year round; in 2021 it replaced that basket by wheat and organised the
-capacity to scale up in response to shocks.
+The programme has had four turning points, each marked by a new manual (@tbl-psnp-ruptures).
 
 | Date and document | What the programme seeks, in its own words | Before → after | What it introduces |
 |---|---|---|---|

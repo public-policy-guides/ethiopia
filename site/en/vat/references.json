@@ -226,5 +226,43 @@
         "literal": "Ministry of Finance"
       }
     ]
+  },
+  {
+    "id": "et-reg-79-2002",
+    "type": "legislation",
+    "title": "Council of Ministers Value Added Tax Regulations No. 79/2002",
+    "publisher": "Federal Negarit Gazeta, 9th Year No. 19",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/02/ደንብ-ቁጥር-79-1995.pdf",
+    "page": "1979-2010",
+    "note": "Issued under Article 64 of Proclamation 285/2002; in force on the day the Proclamation came into force (Article 40). Repealed by Regulation 570/2025. Read on the Ministry of Justice facsimile."
+  },
+  {
+    "id": "et-reg-570-2025",
+    "type": "legislation",
+    "title": "Council of Ministers Value Added Tax Regulation No. 570/2025",
+    "publisher": "Federal Negarit Gazette, 31st Year No. 31",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          17
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2026/01/ደንብ-ቁጥር-570-2017.pdf",
+    "page": "17945-18014",
+    "note": "Issued under Article 72(1) of Proclamation 1341/2024; in force on publication (Article 66). Read on the Ministry of Justice copy."
   }
 ]
