@@ -397,9 +397,16 @@ housing, financial services, health care, education, electricity, kerosene and w
 The Turnover Tax (Amendment) Proclamation No. 611/2008, published on [25 December 2008](#r-tot-2008), amends the
 procedure: the name of the tax authority, the filing of returns and payment, and the waiver of penalties
 [@et-proc-611-2008, art. 1-3, pp. 4386-4388].
+
+The Income Tax (Amendment) Proclamation No. 1395/2025 repealed the Turnover Tax Proclamation
+[@et-proc-1395-2025, art. 2(39), p. 19179]. The amendment applies to income derived from [8 July 2025](#r-tot-2025),
+and the repealed Proclamation continues to apply to the preceding tax year [@et-proc-1395-2025, art. 3-4,
+p. 19180]. In its place, businesses below the threshold of category A, an annual turnover of 2,000,000 birr, pay a
+tax on their gross sales under the income tax, unless they are registered for value added tax; that tax is set out
+in the business profit tax volume.
 <!-- TODO (documentaliste) : fin de la 611/2008 non lue (confirmer que les taux 2 %/10 % sont inchangés) ;
-articulation de la TOT avec l'impôt cédulaire de la 979/2016 et sort de la TOT sous la 1341/2024 (non établis) ;
-pages par article de la 308/2002 à contrôler. -->
+articulation de la TOT avec l'impôt cédulaire de la 979/2016 (non établie) ; pages par article de la 308/2002 à
+contrôler. -->
 
 ## The excise tax {#sec-vat-excise}
 
@@ -544,6 +551,7 @@ only for the points cited; the procedural directives (fiscal invoices, withholdi
 | 2024 (published [21 August 2024]{.insecable}) []{#r-vat-2024} | break | Value Added Tax Proclamation No. 1341/2024, art. 8-12, 73-75 [@et-proc-1341-2024] | Threshold 500,000 → 2,000,000 birr; schedules of zero-rated and exempt supplies; repeal of 285/2002 |
 | [5 September 2024]{.insecable} []{#r-vat-dir-2024-water} | adjustment | Directive No. 1021/2024, art. 2 [@et-dir-1021-2024] | Domestic electricity exempt up to 200 kWh and water up to 15 m³ a month |
 | [17 March 2025]{.insecable} []{#r-vat-reg-2025} | step | Regulation No. 570/2025, art. 51, 64-66 and Annex I [@et-reg-570-2025] | Regulations 79/2002 → 570/2025; twelve further exemptions; electronic fiscal devices |
+| [8 July 2025]{.insecable} (published [1 September 2025]{.insecable}) []{#r-tot-2025} | break | Income Tax (Amendment) Proclamation No. 1395/2025, art. 2(39), 3-4 [@et-proc-1395-2025] | Turnover Tax Proclamation 308/2002 repealed; gross sales tax of category B under the income tax |
 | [2 September 2025]{.insecable} []{#r-vat-2025} | adjustment | Directive No. 1104/2025, art. 2-3 [@et-dir-1104-2025] | Registration of category A taxpayers and of those keeping books; turnover counted with exempt transactions |
 | [April 2026]{.insecable} []{#r-vat-refund-2026} | adjustment | Directive No. 1132/2026, art. 4-5, 16 [@et-dir-1132-2026] | New refund rules: one month for exporters, 45 days for withheld tax, 7 days for approved exporters |
 | [27 October 2026]{.insecable} []{#r-vat-2026} | step | Regulation No. 596/2026, art. 2 and 4 [@et-reg-596-2026] | Directive 1104/2025 repealed; registration rules in the Regulation (book-keepers above 100,000 birr); no credit on large cash payments; six further exemptions |

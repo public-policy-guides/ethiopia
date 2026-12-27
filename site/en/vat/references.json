@@ -411,5 +411,23 @@
     },
     "URL": "https://www.mofed.gov.et/media/filer_public/9f/70/9f702522-6150-4a70-98fa-d80b1c0eb3b4/macro_fiscal_performance_2024_mof.pdf",
     "note": "Table 3.1, General Government Budget Financing 2013/14-2022/23, in percent of GDP, p. 40."
+  },
+  {
+    "id": "et-proc-1395-2025",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Proclamation No. 1395/2025",
+    "publisher": "Federal Negarit Gazette, 31st Year No. 64",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          1
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1395-2017.pdf",
+    "note": "Bilingual facsimile published by the Ministry of Justice. Art. 2(2) replaces art. 3 (categories, p. 19140); art. 2(10) replaces art. 19(2) (p. 19145-19146); art. 2(11) adds art. 23 (minimum alternative tax, pp. 19149-19151); art. 2(14)-(15) delete art. 33 and replace the article on category C by a tax on the gross sales of category B (pp. 19155-19157); art. 2(39) repeals Proclamation 308/2002; art. 3-4 (transition and dates of application, pp. 19179-19180)."
   }
 ]

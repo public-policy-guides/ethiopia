@@ -139,7 +139,7 @@ entries:
     en:
       terme: Turnover tax
       definition: >-
-        Tax on the goods supplied and the services rendered by persons not registered for value added tax, levied on gross receipts (Proclamation No. 308/2002, art. 3 and 5).
+        Tax on the goods supplied and the services rendered by persons not registered for value added tax, levied on gross receipts (Proclamation No. 308/2002, art. 3 and 5); its Proclamation was repealed by the Income Tax (Amendment) Proclamation No. 1395/2025, applicable from 8 July 2025.
       synonymes: [Equalization turnover tax]
 
   - id: excise-tax
@@ -357,3 +357,43 @@ entries:
       definition: >-
         The monthly salary of a grade on the federal civil service scale, rising by steps within the grade (Regulation No. 455/2019, annex).
       synonymes: []
+
+  - id: schedule-c
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-979-2016, locator: "art. 18 and 19"}
+    references: []
+    voir_aussi: [schedule-a, category-of-taxpayer, minimum-alternative-tax]
+    en:
+      terme: Schedule C
+      definition: >-
+        The schedule of the income tax that taxes business income each tax year: 30% of the taxable business
+        income of a body, and a progressive annual schedule for an individual.
+      synonymes: [Business income tax, Business profit tax]
+
+  - id: category-of-taxpayer
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1395-2025, locator: "art. 2(2)"}
+    references: []
+    voir_aussi: [schedule-c]
+    en:
+      terme: Category of taxpayer
+      definition: >-
+        The class, set by annual turnover, that decides how a business is taxed and what books it keeps: since
+        8 July 2025, category A for bodies and for persons with a turnover of 2,000,000 birr or more, category B
+        for the others; until then, also a category C of the smallest businesses.
+      synonymes: [Category A taxpayer, Category B taxpayer, Category C taxpayer]
+
+  - id: minimum-alternative-tax
+    acronyme: MAT
+    statut: valide
+    source_definition: {ref: et-proc-1395-2025, locator: "art. 2(11), new art. 23"}
+    references: []
+    voir_aussi: [schedule-c]
+    en:
+      terme: Minimum alternative tax
+      definition: >-
+        A minimum of 2.5% of turnover (of net banking income for banks, of gross premiums for insurers), due from
+        8 July 2025 when the tax on business profits is lower, and reduced by the business income tax paid.
+      synonymes: [Alternative minimum tax]
