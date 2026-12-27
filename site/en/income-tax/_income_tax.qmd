@@ -21,6 +21,8 @@ The schedule is set by article 11 of the Proclamation. It has changed twice sinc
 Proclamation replaced the schedule of 2002, and the Income Tax (Amendment) Proclamation No. 1395/2025
 replaced the whole article [@et-proc-1395-2025, art. 2(6)]. All three texts apply from 8 July, the first
 day of the Ethiopian fiscal year; the last two were published after that date (@tbl-eit-texts).
+The tax-free band has no counterpart in a general minimum wage, which the labour laws do not fix; the
+only floor fixed in birr is the lowest base salary on the federal civil service scale (@sec-eit-wage-floors).
 
 | Proclamation | Gazette | Applies to income derived from | Tax-free up to (birr a month) | Top rate | Top rate above (birr a month) |
 |---|---|---|---|---|---|
@@ -187,6 +189,51 @@ and its list of [exempt income](#g-exempt-income) again names only the contribut
 employee's contribution [@et-proc-1395-2025, art. 2(27)]. On the texts read, the schedule therefore
 applies to the wage before the employee's contribution, as in @tbl-eit-cases. The pension
 Proclamations' own tax exemption is discussed in the pension contributions volume.
+
+## Wage floors {#sec-eit-wage-floors}
+
+A tax-free band invites comparison with the lowest wage the law allows. Ethiopia has no general [minimum
+wage](#g-minimum-wage) for employees of private undertakings: no text fixes an amount below which a wage may not be set.
+The only floor fixed in birr is that of the salary scale of the federal civil service, which is a [scale
+of base salaries](#g-civil-service-salary-scale) by grade rather than a rule binding employers at large. The two are set by different
+laws and must be kept apart (@tbl-eit-wage-floors).
+
+| Gazette | Text | Rule on the lowest wage |
+|---|---|---|
+| [26 February 2004]{.insecable} | Labour Proclamation No. 377/2003 | wages defined and their payment regulated; no minimum wage, no body to fix one |
+| [5 September 2019]{.insecable} | Labour Proclamation No. 1156/2019 | a [Wage Board](#g-wage-board), whose powers are left to a Council of Ministers Regulation, is to revise minimum wages periodically; no amount |
+| [2 October 2019]{.insecable} | Council of Ministers Regulation No. 455/2019 | federal civil service: base salary of grade I, 1,100 birr a month |
+
+: Texts on wage floors, by date of publication in the Federal Negarit Gazette {#tbl-eit-wage-floors}
+
+The Labour Proclamation of 2003 devotes its Part Three to wages. It defines wages as "the regular
+payment to which the worker is entitled in return for the performance of the work that he performs under
+a contract of employment", lists the payments that are not wages, such as overtime, allowances and
+bonuses, and sets how wages are paid and how much may be deducted from them, but it fixes no minimum
+wage [@et-proc-377-2003, art. 53–59]. Its advisory board studies working conditions and the labour laws
+and gives opinions to the Minister, without any power over wages [@et-proc-377-2003, art. 171].
+
+The Labour Proclamation of 2019 provides for minimum wages without setting one: "A
+Regulation of the Council of Ministers shall determine the powers and responsibilities of a Wage Board
+which shall comprise representatives of the Government, employees and trade unions together with other
+stakeholders that will periodically revise minimum wages based on studies which take into account the
+country's economic development, labour market and other considerations" [@et-proc-1156-2019, art. 55(2)].
+The minimum wage of the private sector therefore depends on that Regulation and on the Board it is to
+establish; the Proclamation itself names no amount. Its field also stops short of the State:
+it does not apply to "employees of state administration, judges of courts of law, prosecutors and others
+whose employment relationship is governed by special laws" [@et-proc-1156-2019, art. 3(2)(e)].
+<!-- RECHERCHE MW-01 : règlement du Conseil des ministres instituant le Wage Board (art. 55(2) de la 1156/2019) ; non identifié au Negarit Gazeta, presse de fin 2026 : non adopté (voir docs/notes/note-minimum-wage.md, §7, et docs/notes/backlog.md) -->
+<!-- TODO (documentaliste) : statut du règlement du Wage Board (non adopté selon Capital, 29/11/2026, et The Reporter, 12/12/2026 : sources R, non citables comme état du droit) ; déclaration du Premier ministre du 26/11/2026 à lire au compte rendu officiel. -->
+
+The salary scale of the federal civil service is set by a Council of Ministers Regulation. The scale
+annexed to Regulation No. 455/2019, the civil servants salary scale of July 2011 E.C., starts grade I at a [base salary](#g-base-salary) of
+1,100 birr a month, rising by steps to 2,079 birr; grade II starts at 1,338 birr and grade III at
+1,624 birr [@et-reg-455-2019, annex, pp. 11862–11863]. When the scale was published, in October 2019,
+the schedule of Proclamation 979/2016 was in force (@sec-eit-2016): the lowest base salary exceeded the
+tax-free band of 600 birr by 500 birr and fell in the 10% bracket, from 601 to 1,650 birr
+(@tbl-eit-schedules). No text read for this chapter links the tax-free band to the civil service floor
+or to a minimum wage; the change of the band in 2025 is set out in @sec-eit-2025.
+<!-- TODO (documentaliste) : échelles de la fonction publique postérieures à 2019 (plancher de 4 760 birr en 2024 et de 6 000 birr à partir de septembre 2025, annoncés par la presse et l'ENA, statut R) : textes d'adoption à trouver (MW-04), puis série datée du salaire de base du grade I en birr courants et constants ; échelles antérieures à 2019 (MW-03) ; lois du travail 42/1993 et 64/1975 (MW-02) pour l'absence de salaire minimum avant 2003. -->
 
 ## Not covered {#sec-eit-limits}
 

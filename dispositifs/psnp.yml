@@ -1,0 +1,262 @@
+# Dispositif « Productive Safety Net Programme » (PSNP), Éthiopie : filet de sécurité rural (travaux
+# publics et soutien direct), et son pendant urbain (UPSNP, UPSNJP).
+# Saisi le 27/12/2026 d'après docs/notes/note-psnp.md (passe du 27/12/2026).
+# BASE : aucun texte juridique ne fonde le programme. Les règles sont celles des manuels du ministère de
+# l'Agriculture (Programme Implementation Manual, PIM) : PIM de la phase 4 (« Version 1.0 », décembre 2014,
+# lu, 344 p.) et manuels de la phase 5 (version de décembre 2020, fichiers datés février 2021, DOCX sans
+# pagination, lus). Faute de loi, le statut le plus fort retenu est « annonce » (document de programme
+# gouvernemental). Les documents de la Banque mondiale sont des rapports extérieurs ; Hobson (2009) est une
+# étude d'ONG (Save the Children UK).
+# NUMÉROTATION DES PHASES : celle du PIM 2014 — phases 1 et 2 = 2005-2009 (frontière non datée), phase 3 =
+# 2010-juin 2015, phase 4 = à compter de l'exercice éthiopien (EFY) 2008, phase 5 = 2021-2025.
+# DATES : 2015-07-08 = premier jour de l'EFY 2008 (conversion calendaire, R) ; les années seules (« 2021 »)
+# signalent un mois de démarrage non établi.
+# Non lus (AV) : PIM de décembre 2004, révisions 2006, PIM de mai 2010, PIM révisé de juin 2016, PAD du
+# projet SEASN (P172479), PIM de l'UPSNP. Taux journalier officiel en birr après 2008 : aucun document lu.
+
+id: psnp
+titre: Productive Safety Net Programme (PSNP)
+etapes:
+  - id: new-coalition-2003
+    periode: "2003 (après la sécheresse de 2002/2003)"
+    date_effet: "2003"
+    regime: rural
+    nature: >
+      Après la sécheresse de 2002/2003, le gouvernement forme la New Coalition for Food Security « to
+      identify key actions to break the cycle of emergency appeals—which saved lives but did little to
+      protect household assets—and comprehensively address food insecurity » (PIM 2014, § 2.1, p. 2-1).
+      Document fondateur de la Coalition non lu.
+    portee: etape
+    statut: annonce
+    textes:
+      - titre: "Ministry of Agriculture, PSNP Phase IV Programme Implementation Manual (déc. 2014)"
+        article: "§ 2.1, p. 2-1"
+        cle: et-moa-pim-2014
+
+  - id: lancement-2005
+    periode: "2005 (PIM original de décembre 2004 ; phases 1 et 2, 2005-2009)"
+    date_effet: "2005"
+    fin: "2009-12-31"
+    regime: rural
+    nature: >
+      Lancement du PSNP : « The Ethiopian government adapted its emergency food aid system in 2005 and
+      launched the Productive Safety Net Programme » (résumé PSNP 5). Transferts en nature et/ou en espèces
+      aux ménages en insécurité alimentaire des woredas chroniquement en insécurité alimentaire (« those
+      receiving food aid annually prior to 2005 ») (PIM 2014, § 2.1). PIM original de décembre 2004 ;
+      révisions de mars et juillet 2006, addendum d'octobre 2006 (page ESMF, non lus). Programme parallèle :
+      OFSP (paquets d'actifs productifs à crédit). Étude Hobson 2009 : taux de 6 birr par jour, transferts de
+      janvier à juin, ~85 % des ressources aux travaux publics, ~7,2 millions de personnes en 2007. Appui IDA
+      APL I (P087707) approuvé le 30/11/2004, APL II (P098093) le 09/01/2007 (rapport extérieur).
+    portee: rupture
+    statut: annonce
+    ce_que_cherche:
+      citation: "to break the cycle of emergency appeals"
+      texte: "[@et-moa-pim-2014, sec. 2.1, p. 2-1]"
+    textes:
+      - titre: "Ministry of Agriculture, PSNP Phase IV Programme Implementation Manual (déc. 2014)"
+        article: "§ 2.1, p. 2-1"
+        cle: et-moa-pim-2014
+      - titre: "Ministry of Agriculture, page « PSNP-5 PIM » (historique des versions du manuel)"
+        cle: et-moa-psnp5-pim-page
+      - titre: "Development Partners Group Ethiopia, PSNP 5 summary (mars 2021)"
+        article: "p. 1"
+        cle: et-dpg-psnp5-summary-2021
+      - titre: "Hobson, The food price crisis and its impact on the Ethiopian PSNP in 2008 (HPN 42, 2009)"
+        cle: hobson-psnp-food-price-2009
+        lecture: étude d'ONG (Save the Children UK), lue le 27/12/2026
+
+  - id: taux-8-birr-2008
+    periode: "début 2008 (crise des prix alimentaires)"
+    date_effet: "2008"
+    regime: rural
+    nature: >
+      Le gouvernement relève le taux journalier de 6 à 8 birr « in early 2008 », en réponse à la hausse des
+      prix alimentaires (Hobson 2009). Aucun document gouvernemental lu ne porte cette décision.
+    portee: ajustement
+    statut: a_reconstituer
+    textes:
+      - titre: "Hobson, The food price crisis and its impact on the Ethiopian PSNP in 2008 (HPN 42, 2009)"
+        cle: hobson-psnp-food-price-2009
+
+  - id: phase-3-2010
+    periode: "phase 3 (2010-juin 2015 ; PIM de mai 2010)"
+    date_effet: "2010"
+    fin: "2015-06-30"
+    regime: rural
+    nature: >
+      Phase 3 : extension aux régions Somali et Afar, « increasing shift from food to cash transfers » ;
+      l'OFSP est remplacé par le Household Asset Building Programme (HABP). Phase de cinq ans prolongée de
+      six mois, « due to end in June 2015 » (PIM 2014, p. 2-1 et 2-2). PIM de la phase 3 daté de mai 2010
+      (page ESMF ; non lu). Appui IDA APL III (P113220) approuvé le 22/10/2009 (rapport extérieur).
+    portee: rupture
+    statut: annonce
+    textes:
+      - titre: "Ministry of Agriculture, PSNP Phase IV Programme Implementation Manual (déc. 2014)"
+        article: "p. 2-1 et 2-2"
+        cle: et-moa-pim-2014
+      - titre: "Ministry of Agriculture, page « PSNP-5 PIM » (historique des versions du manuel)"
+        cle: et-moa-psnp5-pim-page
+
+  - id: phase-4-2015
+    periode: "phase 4, à compter de l'exercice éthiopien 2008 (juillet 2015) ; PIM de décembre 2014"
+    date_effet: "2015-07-08"
+    regime: rural
+    nature: >
+      Phase 4 (PIM « Version 1.0 », décembre 2014). Régions : Afar, Amhara, Dire Dawa, Harari, Oromiya, SNNP,
+      Somali, Tigray ; ménages en insécurité alimentaire chronique et transitoire ; plafond annuel de
+      10 millions de clients (8,3 M chroniques + 1,7 M transitoires) (§ 2.6, p. 2-6). Travaux publics : 6 mois
+      de transferts par an ; soutien direct permanent : 12 mois de transferts inconditionnels, nouveauté
+      « beginning in Ethiopian Financial Year (EFY) 2008 » (p. 2-1 ; § 4.2.1, p. 4-1 ; § 2.7, p. 2-7).
+      Étalon : 15 kg de céréales et 4 kg de légumineuses par personne et par mois ; taux journalier = coût de
+      3 kg de céréales et 0,8 kg de légumineuses ; 5 jours par personne et par mois ; transferts pour cinq
+      membres au plus ; 15 jours de travail au plus par adulte et par mois (§ 4.4.1-4.4.2, p. 4-5 et 4-6 ;
+      p. 3-8 et fig. 3.2, p. 3-9). Principe « cash first » (p. 4-1). Taux variant par woreda, révisé chaque
+      année (étude de septembre, décision en novembre, application en janvier, p. 4-6). PIM révisé de juin
+      2016 non lu. Appui IDA PSNP 4 (P146883) approuvé le 30/09/2014 (rapport extérieur).
+    portee: rupture
+    statut: annonce
+    ce_que_cherche:
+      citation: "transfers will only be provided for up to five household members"
+      texte: "[@et-moa-pim-2014, p. 3-8]"
+    textes:
+      - titre: "Ministry of Agriculture, PSNP Phase IV Programme Implementation Manual (déc. 2014)"
+        article: "ch. 2 (p. 2-1, 2-6, 2-7), § 3.5 (p. 3-7 à 3-9), § 4.2.1 et 4.4 (p. 4-1, 4-5, 4-6)"
+        cle: et-moa-pim-2014
+
+  - id: pim-2016
+    periode: "juin 2016 (PIM de la phase 4 révisé)"
+    date_effet: "2016-06"
+    regime: rural
+    nature: >
+      Version révisée du PIM de la phase 4, datée de juin 2016 (page ESMF). Contenu non lu.
+    portee: ajustement
+    statut: a_reconstituer
+    textes:
+      - titre: "Ministry of Agriculture, page « PSNP-5 PIM » (historique des versions du manuel)"
+        cle: et-moa-psnp5-pim-page
+
+  - id: phase-5-2021
+    periode: "phase 5 (2021-2025) ; manuels de décembre 2020"
+    date_effet: "2021"
+    regime: rural
+    nature: >
+      Phase 5 : 408 woredas, noyau de 7,9 millions de clients, extension possible d'en moyenne 3,8 millions de
+      personnes par an en réponse aux chocs (manuel général). Étalon : « equivalent to 15 kg of wheat per
+      month in GoE woredas or a 16.95 kg food basket in NGO woredas », taux révisé chaque année sur l'indice
+      des prix « before June each year » (annexe Paiements, § 2.2). Travaux publics : 5 jours par personne et
+      par mois, 15 jours au plus par ménage (manuel PW) ; soutien direct permanent : 5 jours au taux en
+      vigueur par client (manuel PDS) ; 6 mois (PW, TDS) et 12 mois (PDS) de soutien par an (annexe
+      Paiements). Ciblage complet tous les quatre ans (manuel PW). Budget 2,38 Md USD : 25 % gouvernement,
+      65 % partenaires, 10 % à financer (résumé DPG). Plafond de cinq personnes : non lu dans les manuels de
+      la phase 5. Appui IDA SEASN (P172479) approuvé le 25/11/2020 (rapport extérieur).
+    portee: rupture
+    statut: annonce
+    textes:
+      - titre: "Ministry of Agriculture, PSNP 5 Operations Manual, vol. 1, General PIM (déc. 2020)"
+        article: "« Scale and Scope »"
+        cle: et-moa-psnp5-pim-general-2020
+      - titre: "Ministry of Agriculture, PSNP 5 Operations Manual, vol. 2, Public Works (déc. 2020)"
+        article: "« Labour rules » ; entrée et sortie"
+        cle: et-moa-psnp5-pim-pw-2020
+      - titre: "Ministry of Agriculture, PSNP 5 Operations Manual, vol. 4, Permanent Direct Support (déc. 2020)"
+        article: "« Calculation of benefits »"
+        cle: et-moa-psnp5-pim-pds-2020
+      - titre: "Ministry of Agriculture, PSNP 5 Operational Annex 2, Payments (déc. 2020)"
+        article: "§ 2.2 ; « Timing and Duration of Support »"
+        cle: et-moa-psnp5-pim-payment-2020
+      - titre: "Development Partners Group Ethiopia, PSNP 5 summary (mars 2021)"
+        article: "p. 1"
+        cle: et-dpg-psnp5-summary-2021
+
+  - id: psnp-6-2026
+    periode: "2026 (projet de la Banque mondiale approuvé le 3 mars 2026)"
+    date_effet: "2026-03-03"
+    regime: rural
+    nature: >
+      Productive Safety Net Project 6 (P511478) approuvé par la Banque mondiale le 03/03/2026, clôture prévue
+      le 31/12/2031 (rapport extérieur). Manuel gouvernemental de la phase 6 non lu.
+    portee: etape
+    statut: a_reconstituer
+    textes:
+      - titre: "World Bank, Projects & Operations (P511478)"
+        cle: wb-projects-api-psnp-2026
+
+  - id: upsnp-2016
+    periode: "2016 (Urban PSNP ; projet IDA approuvé le 16 décembre 2015)"
+    date_effet: "2016"
+    regime: urbain
+    nature: >
+      Urban Productive Safety Net Program, « created in 2016 and is serving over 600,000 urban poor » (PAD3553,
+      § 9) ; projet IDA P151712 approuvé le 16/12/2015 (API). Rapports extérieurs ; PIM de l'UPSNP non lu.
+    portee: rupture
+    statut: a_reconstituer
+    textes:
+      - titre: "World Bank, PAD3553, Urban Productive Safety Net and Jobs Project (17/09/2020)"
+        article: "§ 9"
+        cle: wb-pad3553-upsnjp-2020
+      - titre: "World Bank, Projects & Operations (P151712)"
+        cle: wb-projects-api-psnp-2026
+
+  - id: upsnjp-2020
+    periode: "Urban Productive Safety Net and Jobs Project (projet IDA approuvé le 30 septembre 2020)"
+    date_effet: "2020-09-30"
+    regime: urbain
+    nature: >
+      UPSNJP (P169943, approuvé le 30/09/2020) : (a) cash-for-work, (b) livelihood grants, (c) soutien direct
+      permanent pour les ménages à main-d'œuvre limitée, (d) services pour les sans-abri (PAD3553, § 11) ;
+      soutien mensuel maximal d'environ 55 USD pour un ménage de quatre personnes ou plus, pour environ
+      20 heures de travail par semaine ; taux journalier fixé d'après le salaire de marché du travail non
+      qualifié (§ 38). Rapport extérieur.
+    portee: etape
+    statut: a_reconstituer
+    textes:
+      - titre: "World Bank, PAD3553, Urban Productive Safety Net and Jobs Project (17/09/2020)"
+        article: "§ 11 et 38"
+        cle: wb-pad3553-upsnjp-2020
+
+parametres:
+  - id: transfert_cereales_kg
+    libelle: Étalon du transfert, céréales (blé à partir de la phase 5)
+    champ: kilogrammes par client et par mois
+    unite: kg
+    regime: rural
+    valeurs: {"2015-07-08": 15, "2021": 15}
+    etapes: {"2015-07-08": phase-4-2015, "2021": phase-5-2021}
+  - id: transfert_legumineuses_kg
+    libelle: Étalon du transfert, légumineuses
+    champ: kilogrammes par client et par mois
+    unite: kg
+    regime: rural
+    valeurs: {"2015-07-08": 4, "2021": null}
+    etapes: {"2015-07-08": phase-4-2015, "2021": phase-5-2021}
+  - id: duree_travaux_publics_mois
+    libelle: Durée des transferts, travaux publics
+    champ: mois de transferts par an
+    unite: mois
+    regime: rural
+    # 2005 : transferts de janvier à juin (Hobson 2009 ; PIM 2014 § 4.2.2) — étude, non document de programme.
+    valeurs: {"2005": 6, "2015-07-08": 6, "2021": 6}
+    etapes: {"2005": lancement-2005, "2015-07-08": phase-4-2015, "2021": phase-5-2021}
+  - id: duree_soutien_direct_permanent_mois
+    libelle: Durée des transferts, soutien direct permanent
+    champ: mois de transferts par an
+    unite: mois
+    regime: rural
+    # 12 mois : nouveauté de la phase 4 (PIM 2014, § 4.2.1) ; avant : calendrier janvier-juin commun.
+    valeurs: {"2005": 6, "2015-07-08": 12, "2021": 12}
+    etapes: {"2005": lancement-2005, "2015-07-08": phase-4-2015, "2021": phase-5-2021}
+  - id: jours_par_client
+    libelle: Jours de transfert par client et par mois
+    champ: travaux publics et soutien direct permanent
+    unite: jours
+    regime: rural
+    valeurs: {"2015-07-08": 5, "2021": 5}
+    etapes: {"2015-07-08": phase-4-2015, "2021": phase-5-2021}
+  - id: taux_journalier_birr
+    libelle: Taux journalier du transfert en espèces (uniforme)
+    champ: birr par jour de travail
+    unite: birr
+    regime: rural
+    # Étude d'ONG (Hobson 2009), statut a_reconstituer ; taux par woreda à partir de la phase 4, non lus.
+    valeurs: {"2005": 6, "2008": 8}
+    etapes: {"2005": lancement-2005, "2008": taux-8-birr-2008}

@@ -1,0 +1,390 @@
+# Productive Safety Net Programme {#sec-psnp}
+
+<!-- Un dispositif : le Productive Safety Net Programme (PSNP), filet de sécurité rural (travaux publics et
+soutien direct), et son pendant urbain. Aucun texte juridique : chaque valeur est reliée à un manuel du
+ministère de l'Agriculture, à un rapport extérieur ou à une étude, avec son statut : voir
+dispositifs/psnp.yml. Matière : docs/notes/note-psnp.md (passe du 27/12/2026). -->
+
+The [Productive Safety Net Programme](#g-psnp) (PSNP) is Ethiopia's rural safety net. It pays food-insecure
+households in the districts ([woredas](#g-woreda)) that are chronically short of food a transfer in cash or in food for six months of the year, in exchange for work
+on community projects when the household has a member able to work, and without any condition for
+twelve months when it has none. The transfer is set in kilograms of food: under the fourth phase,
+from 2015, a client was entitled each month to 15 kilograms of cereals and 4 kilograms of pulses or
+their price; under the fifth, from 2021, to 15 kilograms of wheat or its price. This chapter follows
+the programme from the drought of 2002/2003 that led to it, through its launch in 2005 and its
+successive phases, to the rules in force under the fifth phase.
+
+No Act of Parliament, Proclamation or regulation establishes the programme. Its rules are set by the
+Ministry of Agriculture in a *Programme Implementation Manual*, rewritten at each phase: the manual of
+the fourth phase, dated December 2014, presents itself as "Version 1.0" of a "Programme Implementation
+Manual" of the Ministry [@et-moa-pim-2014], and the Ministry describes the manual of the fifth phase,
+dated December 2020, as "the final source of guidance on programme concepts, objectives, principles
+and procedures" [@et-moa-psnp5-pim-page]. These manuals are government documents but not statutes;
+every value in this chapter is therefore given with the manual and the section that state it. Documents
+of the World Bank, which finances part of the programme, are cited as external reports, and figures
+taken from studies are attributed to their authors.
+
+::: {.callout-note title="How dates and phases are read in this chapter"}
+**Phases.** The chapter follows the numbering of the Government. The manual of 2014 groups the years
+2005 to 2009 under "PSNP Phases 1 and 2", calls the period from 2010 to June 2015 the third phase, and
+is itself the manual of the fourth [@et-moa-pim-2014, p. 2-2]. The fifth phase covers 2021 to 2025
+[@et-dpg-psnp5-summary-2021, p. 1]. The manual does not date the boundary between the first and the
+second phase.
+
+**Years.** The Ethiopian financial year (EFY) opens on 8 July of the Gregorian calendar; EFY 2008, in
+which the fourth phase begins, opened in July 2015. The manuals of the fifth phase are dated December
+2020, although the files that carry them are dated February 2021; they are cited by section, as they
+have no page numbers.
+:::
+
+<!-- TODO (documentaliste) : date de passage de la phase 1 à la phase 2 (2005-2009) dans un document
+gouvernemental (PIM de décembre 2004, révisions de 2006) ; le projet IDA APL II (P098093) est approuvé
+le 09/01/2007, ce qui ne suffit pas à dater la phase. -->
+
+## Overview {#sec-psnp-overview}
+
+The programme has had four turning points, each marked by a new manual (@tbl-psnp-ruptures). It was
+launched in 2005 to replace the annual appeals for emergency food aid by a planned, multi-year
+transfer; it was extended in 2010 to the pastoral regions and moved towards cash; in 2015 it raised the
+food basket that sets the value of the transfer, capped the household's entitlement and gave the households
+without labour a transfer all year round; in 2021 it replaced that basket by wheat and organised the
+capacity to scale up in response to shocks.
+
+| Date and document | What the programme seeks, in its own words | Before → after | What it introduces |
+|---|---|---|---|
+| 2005; manual of December 2004 | "to break the cycle of emergency appeals" [@et-moa-pim-2014, sec. 2.1, p. 2-1] | annual emergency appeals → a multi-year safety net in the chronically food-insecure woredas | [public works](#g-public-works) and direct support; transfers from January to June |
+| 2010; manual of May 2010 (third phase) | an "increasing shift from food to cash transfers" [@et-moa-pim-2014, p. 2-2] | highland regions → Afar and Somali added | Household Asset Building Programme alongside the safety net |
+| July 2015 (EFY 2008); manual of December 2014 (fourth phase) | "transfers will only be provided for up to five household members" [@et-moa-pim-2014, p. 3-8] | basket raised to 15 kg of cereals and 4 kg of pulses a month [@et-moa-pim-2014, sec. 2.7, p. 2-7] | twelve months of transfers for permanent direct support; [household cap](#g-household-cap) of five |
+| 2021; manuals of December 2020 (fifth phase) | "equivalent to 15 kg of wheat per month" [@et-moa-psnp5-pim-payment-2020, sec. 2.2] | cereals and pulses → wheat; fixed caseload → a [core caseload](#g-core-caseload) and shock-responsive scale-up | wage rate revised each year on the consumer price index; full retargeting every four years |
+
+: The turning points of the Productive Safety Net Programme, 2005–2025 {#tbl-psnp-ruptures}
+
+Three points frame the chapter. **The programme rests on manuals, not on law**: its rules change when
+the Ministry of Agriculture issues a new version of its manual, and the Ministry counts six major
+versions since 2005 [@et-moa-psnp5-pim-page]. **The transfer is set in kilograms, not in birr**: the
+daily [wage rate](#g-wage-rate) in birr is the price of a fixed quantity of food, varies from woreda to woreda and is
+revised each year, so that, since the fourth phase, no single amount in birr applies to the whole
+programme.
+**Households are sorted by their labour**: a household with an adult able to work receives its
+transfer for public works; a household without one receives the same transfer as [permanent direct
+support](#g-permanent-direct-support).
+
+The programme serves about eight million people. Under the fifth phase, the core caseload is
+7.9 million clients in 408 woredas, with the capacity to reach on average 3.8 million more people a
+year in response to shocks [@et-moa-psnp5-pim-general-2020, sec. "Scale and Scope"]. According to the
+summary published by the development partners, the fifth phase was budgeted at 2.38 billion US
+dollars for 2021–2025, of which the Government was to finance 25%, the partners 65%, with 10% not yet
+financed [@et-dpg-psnp5-summary-2021, p. 1].
+
+<!-- TODO (rédacteur) : poids du programme — dépense annuelle du PSNP en part de la dépense de l'État
+fédéral, puis du PIB par segments de base ; aucune série budgétaire dans la note (lignes du budget
+fédéral et des transferts des partenaires à identifier). -->
+
+The emergency appeals that preceded the programme are described in @sec-psnp-before, its launch and
+first phases in @sec-psnp-launch, the third phase in @sec-psnp-phase3. The rules of the fourth phase,
+which set out how the transfer is computed, are given in @sec-psnp-phase4, those of the fifth phase in
+@sec-psnp-phase5, and the state of the programme at the end of 2026 in @sec-psnp-now. The programme's
+place in social protection policy is set out in @sec-psnp-policy, the urban programme in
+@sec-psnp-urban, and the figures on beneficiaries in @sec-psnp-figures.
+
+## Before the programme: drought and emergency appeals {#sec-psnp-before}
+
+Before 2005, the Government met food shortages in rural Ethiopia by appealing each year for emergency
+food aid. The households of some woredas received such aid every year: the manual of 2014 defines the
+chronically food-insecure woredas, where the programme began, as "those receiving food aid annually
+prior to 2005" [@et-moa-pim-2014, sec. 2.1, p. 2-1]. The drought of 2002/2003 brought that system into
+question. In the words of the manual, "the Government of Ethiopia formed the New Coalition for Food
+Security to identify key actions to break the cycle of emergency appeals—which saved lives but did
+little to protect household assets—and comprehensively address food insecurity" [@et-moa-pim-2014,
+sec. 2.1, p. 2-1].
+
+The development partners later summarised the change in the same terms: "the Ethiopian government adapted its emergency food aid
+system in 2005 and launched the Productive Safety Net Programme" [@et-dpg-psnp5-summary-2021, p. 1].
+The programme kept the population of the emergency system, the households of the woredas that had
+received food aid year after year, and replaced the annual appeal by a transfer planned over several
+years.
+
+<!-- TODO (documentaliste) : nombres de bénéficiaires et volumes des appels d'urgence avant 2005
+(DPPA/DPPC, Humanitarian Appeals) ; document fondateur de la New Coalition for Food Security (2003) ;
+Food Security Strategy de 2002. -->
+
+## 2005–2009: launch and first phases {#sec-psnp-launch}
+
+The Ministry of Agriculture issued the original manual of the programme in December 2004
+[@et-moa-psnp5-pim-page], and the World Bank approved the first project in its support, the Productive
+Safety Nets Project, on 30 November 2004 [@wb-projects-api-psnp-2026]. The programme "provided food
+and/or cash transfers to food insecure households in chronically food insecure woredas"
+[@et-moa-pim-2014, sec. 2.1, p. 2-1]. It ran alongside a second instrument, the Other Food Security
+Programme, which offered "productive asset packages on credit" to the same population
+[@et-moa-pim-2014, p. 2-1]. The manual was revised twice in 2006, in March and in July, and completed by
+an addendum in October 2006 [@et-moa-psnp5-pim-page].
+
+The first years are known chiefly from studies. According to Matt Hobson, of Save the Children UK, the
+programme "began in 2005" and reached "nearly 7.2 million people in 2007"; transfers were paid from
+January to June, and approximately 85% of the resources went to public works [@hobson-psnp-food-price-2009].
+The cash transfer was paid at a uniform daily rate, "the PSNP wage rate (6 Ethiopian birr or $0.42)"
+[@hobson-psnp-food-price-2009].
+
+<!-- TODO (rédacteur) : taux journalier de 6 et 8 birr en birr constants (aucun module de monnaie constante
+dans le dépôt : indice des prix à la consommation à choisir) ; série du taux après 2008 à construire. -->
+
+**Between 2005 and 2008**, the price of food rose, and with it the gap between the cash transfer and
+the food it was meant to buy. Hobson places the change in this context: "The Ethiopian government
+responded by increasing the PSNP wage rate from 6 to 8 birr ($0.56) per day in early 2008"
+[@hobson-psnp-food-price-2009]. The study places the decision in "the food price crisis" of 2008, the
+subject of the article; no government document read for this chapter records it. From the fourth
+phase, the rate is no longer a single sum in birr but the price of a quantity of food
+(@sec-psnp-phase4).
+
+<!-- TODO (documentaliste) : décision gouvernementale portant le taux de 6 à 8 birr (2008), et addendum
+au PIM de janvier 2010. -->
+
+## 2010–2015: the third phase {#sec-psnp-phase3}
+
+**Between the first phases and the third**, the Ministry issued an addendum to the manual in January
+2010 and a manual "for Phase III" dated May 2010 [@et-moa-psnp5-pim-page]. The third phase extended the
+programme to two new regions, Somali and Afar, and marked an "increasing
+shift from food to cash transfers" [@et-moa-pim-2014, pp. 2-1, 2-2]. The Other Food Security Programme
+was replaced by the Household Asset Building Programme [@et-moa-pim-2014, p. 2-2]. The World Bank's
+third project in support of the programme had been approved on 22 October 2009
+[@wb-projects-api-psnp-2026]. The phase was planned for five years; according to the manual of 2014,
+"this five-year phase was extended by six months and is due to end in June 2015" [@et-moa-pim-2014,
+p. 2-2].
+
+## From July 2015: the fourth phase and the computation of the transfer {#sec-psnp-phase4}
+
+The manual of the fourth phase, dated December 2014, is the first manual of the programme read for
+this chapter, and the one that sets out in full how the transfer is computed. It was revised in June
+2016 [@et-moa-psnp5-pim-page].
+
+<!-- TODO (documentaliste) : PIM de la phase 4 révisé (juin 2016) : modifications par rapport à la
+version de décembre 2014. -->
+
+### Who is covered {#sec-psnp-phase4-who}
+
+The fourth phase "covers households in Afar, Amhara, Dire Dawa, Harari, Oromiya, SNNP, Somali and
+Tigray, and targets households that are chronically and transitorily food insecure"
+[@et-moa-pim-2014, p. 2-1]; it was to extend in time to "all regions in the country except Gambella and
+Benishangul Gumuz" [@et-moa-pim-2014, p. 2-6]. Its caseload was capped at "10 million clients,
+consisting of 8.3 million chronic food insecure clients and the capacity to support an additional
+1.7 million transitory clients" a year [@et-moa-pim-2014, sec. 2.6, p. 2-6]. These are ceilings set by the
+manual, not counts of beneficiaries.
+
+A household is chronically food insecure, in the sense of the manual, when it has "faced continuous
+food shortages (3 months of food gap or more per year) in the last 3 years"; households that have
+become poor suddenly through the loss of their assets, and households without family support, are
+also eligible [@et-moa-pim-2014, sec. 3.5, p. 3-7].
+
+### Public works and permanent direct support {#sec-psnp-phase4-pw-pds}
+
+Once a household is selected, its labour decides how it is paid. A **client** is a member of a
+household in the programme; the household's transfer is the sum of the transfers of its clients.
+**Public works** (PW) are community projects on which the household's adults work in exchange for the
+transfer; to do so, "the household member should be above the age of 16". "If there are no members of
+the household who comply with the above criteria, then the household is considered eligible for
+permanent direct support" (PDS), an unconditional transfer [@et-moa-pim-2014, sec. 3.5, p. 3-7].
+Pregnant and breastfeeding women move from public works to **[temporary direct support](#g-temporary-direct-support)** (TDS) until
+their child is one year old [@et-moa-pim-2014, sec. 3.5, p. 3-7].
+
+The two components differ in duration. "Households that have able-bodied adult labour engage in public
+works and receive transfers for 6 months of the year", while "permanent direct support clients,
+receive 12 months of unconditional transfers" [@et-moa-pim-2014, p. 2-1]. Twelve months of permanent
+direct support is new in the fourth phase, "beginning in Ethiopian Financial Year (EFY) 2008"
+[@et-moa-pim-2014, sec. 4.2.1, p. 4-1]; until then, all transfers followed the "January to June public
+works and transfer schedule" [@et-moa-pim-2014, sec. 4.2.2]. The manual foresees that the Ministry of
+Labour and Social Affairs will "gradually assume responsibility for permanent direct support clients"
+[@et-moa-pim-2014, sec. 2.7, p. 2-7].
+
+### The transfer: a basket of food and its price in birr {#sec-psnp-phase4-transfer}
+
+The fourth phase defines the transfer as a quantity of food. "The monthly food transfer is 15 kg of
+cereal and 4 kg of pulses" per client [@et-moa-pim-2014, sec. 4.4.2, p. 4-6]. The cash transfer is the
+price of that basket: "the daily wage rate of the cash transfer is calculated on the basis of the cost
+of buying 3 kg of cereal and 0.8 kg of pulses per day", that is, 15 kg of cereal and 4 kg of pulses for
+five days of work a month [@et-moa-pim-2014, sec. 4.4.1, p. 4-5]. The same rate applies to public works
+and to permanent direct support [@et-moa-pim-2014, p. 4-6]. The manual gives priority to
+cash over food, under a "[cash first](#g-cash-first)" principle [@et-moa-pim-2014, p. 4-1].
+
+::: {.callout-note title="Monthly transfer of a household, fourth phase (manual of December 2014)"}
+Let $w$ be the daily wage rate of the woreda (birr per day), $p_c$ and $p_l$ the local prices of a
+kilogram of cereal and of pulses, and $n$ the number of members of the household. Then
+
+$$w = 3\,p_c + 0.8\,p_l, \qquad T_{\text{client}} = 5\,w, \qquad T_{\text{household}} = \min(n, 5) \times 5\,w .$$
+
+Each client is entitled to five days a month, that is, 15 kg of cereal and 4 kg of pulses or their
+price [@et-moa-pim-2014, sec. 4.4.1, 4.4.2, pp. 4-5, 4-6]; "transfers will only be provided for up to five
+household members" [@et-moa-pim-2014, p. 3-8]. In a household on public works, the days owed by the
+clients are worked by its able-bodied adults, each working at most 15 days a month
+[@et-moa-pim-2014, fig. 3.2, p. 3-9]. Several of these values have changed since: see @sec-psnp-phase5.
+:::
+
+The manual illustrates the computation at "the wage rate of 20 Birr per day": each client receives
+5 × 20 = 100 birr a month, so that a household of two receives 200 birr, a household of three
+300 birr, and a household of five or more the cap of 500 birr [@et-moa-pim-2014, p. 3-8]. The figure of
+20 birr is the basis of the example, not a rate in force: "actual wage rates vary from woreda to woreda
+and are adjusted annually for inflation" [@et-moa-pim-2014, p. 3-8]. The adjustment follows a yearly
+cycle: "an annual wage rate study, commissioned by the Food Security Coordination Directorate" of the
+Ministry is carried out in September, the rates are decided in November and applied from January
+[@et-moa-pim-2014, p. 4-6].
+
+<!-- TODO (documentaliste) : taux journaliers officiels en birr, par woreda ou par région, 2010-2025
+(études annuelles de la FSCD, aide-mémoires des revues conjointes) ; les chiffres d'études (14-18 birr
+en 2015 ; taux non révisé en 2018 ; ~225 birr par versement en 2021) restent à ouvrir. -->
+
+## Since 2021: the fifth phase {#sec-psnp-phase5}
+
+**Between the fourth phase and the fifth**, the Ministry rewrote its manual, in December 2020, as a set
+of operations manuals and annexes; the general manual describes itself as "the sixth major version of
+the PIM since the initiation of the PSNP in 2005" [@et-moa-psnp5-pim-page]. The fifth phase runs from
+2021 to 2025 [@et-dpg-psnp5-summary-2021, p. 1]. The World Bank approved its project in support of
+this phase, Strengthen Ethiopia's Adaptive Safety Net, on 25 November 2020 [@wb-projects-api-psnp-2026].
+
+The fifth phase changes the basket. The transfer is now "equivalent to 15 kg of wheat per month in GoE
+woredas or a 16.95 kg food basket in NGO woredas" [@et-moa-psnp5-pim-payment-2020, sec. 2.2]: wheat
+replaces the cereals and pulses of 2014, and the woredas where non-governmental organisations deliver
+the programme keep a basket of their own. The wage rate is revised each year on the consumer price
+index "before June each year" [@et-moa-psnp5-pim-payment-2020, sec. 2.2].
+
+The rules of work and of duration are largely carried over. On public works, "the public works
+conditionality is 5 days per person per month for a maximum of 15 days per month in all households",
+and each individual works at least five days; clients engaged in the livelihoods activities of the
+programme work four days instead of five from their second year
+[@et-moa-psnp5-pim-pw-2020, sec. "Labour rules"]. In permanent direct support, "each client receives
+the equivalent of 5 days at the existing daily wage rate"; the number of clients equals the size of the
+household, at the discretion of the Kebele Food Security Task Force [@et-moa-psnp5-pim-pds-2020, sec. "Calculation of benefits"]. "PW
+clients … and TDS clients … receive six months support per year. PDS clients … receive twelve months
+support" [@et-moa-psnp5-pim-payment-2020, sec. "Timing and Duration of Support"]. Households are
+retargeted in full every four years [@et-moa-psnp5-pim-pw-2020, sec. "Entry and exit"].
+
+<!-- TODO (documentaliste) : plafond de cinq membres par ménage sous la phase 5 — non lu dans les manuels
+général, PW et PDS ; à chercher dans les annexes Targeting et Payment. -->
+
+The fifth phase also distinguishes two caseloads. "The core caseload of PSNP beneficiaries is 7.9
+million", in 408 participating woredas; beyond it, the programme is "scalable" and can support "an
+average of 3.8 million people annually" in response to shocks
+[@et-moa-psnp5-pim-general-2020, sec. "Scale and Scope"]. According to the development partners, the
+budget of the phase is 2.38 billion US dollars, 51% of the clients are women, and the Government
+finances 25% of the cost [@et-dpg-psnp5-summary-2021, p. 1].
+
+## The programme at the end of 2026 {#sec-psnp-now}
+
+At the end of 2026, the latest manual read is that of the fifth phase, dated December 2020. Its manuals
+keep the two components described in @sec-psnp-phase4-pw-pds, each in a volume of its own, and their
+rules are summarised in @tbl-psnp-now.
+
+| Rule | Public works | Permanent direct support | Source |
+|---|---|---|---|
+| Standard of the transfer<br>(per client and per month) | 15 kg of wheat or its price | 15 kg of wheat or its price | [@et-moa-psnp5-pim-payment-2020, sec. 2.2] |
+| Days per client<br>(per month) | 5, worked; at most 15 per household | 5, unconditional | [@et-moa-psnp5-pim-pw-2020; @et-moa-psnp5-pim-pds-2020] |
+| Duration<br>(months a year) | 6 | 12 | [@et-moa-psnp5-pim-payment-2020] |
+| Revision of the wage rate | yearly, on the consumer price index, before June | same | [@et-moa-psnp5-pim-payment-2020, sec. 2.2] |
+
+: Rules of the rural programme under the manuals of December 2020 (fifth phase, 2021–2025). Temporary
+direct support (pregnant and breastfeeding women) follows the duration of public works {#tbl-psnp-now}
+
+The fifth phase was planned to end in 2025. The World Bank approved a Productive Safety Net Project 6
+on 3 March 2026, to close at the end of 2031 [@wb-projects-api-psnp-2026]; the manual of a sixth phase
+is not among the documents read, and the rules above are those of the last manual identified.
+
+<!-- TODO (documentaliste) : manuel de la phase 6 (PIM 2026 ?) et date de fin effective de la phase 5 ;
+document d'évaluation du projet P511478 (PAD) et du projet SEASN P172479. -->
+
+## The programme within social protection policy {#sec-psnp-policy}
+
+The safety net predates the national policy on social protection. The National Social Protection Policy
+of the Ministry of Labour and Social Affairs, which refers to the year 2013/14, makes the "productive
+safety net" its first focus area: "public work programs will be promoted to ensure food security and
+community asset building in order to strengthen and enhance the capacity of poor and vulnerable"; the
+Ministry of Labour and Social Affairs "is the government focal at national level to coordinate the
+implementation of the policy" [@et-molsa-nspp-2014, sec. 6.1.1]. The manual of 2014 places the programme
+under four policies: "the Social Protection Policy, the Disaster Risk Management (DRM) Policy, the
+National Nutrition Programme (NNP), and the Climate Resilient Green Economy Policy (CRGE)"
+[@et-moa-pim-2014, sec. 2.1, p. 2-2]. The programme itself remains under the Ministry of Agriculture,
+whose Food Security Coordination Directorate commissions the yearly study of wage rates
+[@et-moa-pim-2014, p. 4-6].
+
+<!-- TODO (documentaliste) : date d'approbation de la National Social Protection Policy par le Conseil des
+ministres (version « final draft » du 26/03/2012) ; politique de gestion des risques de catastrophe
+(juillet 2013) ; organe responsable du programme en 2026 (réorganisations ministérielles). -->
+
+## The urban programme {#sec-psnp-urban}
+
+Since the middle of the 2010s, a separate [urban programme](#g-upsnp) applies the same design to the cities. The World
+Bank approved its Urban Productive Safety Net Project on 16 December 2015 [@wb-projects-api-psnp-2026];
+its later appraisal report states that "the Urban Productive Safety Net Program (UPSNP) was created in
+2016 and is serving over 600,000 urban poor" [@wb-pad3553-upsnjp-2020, para. 9]. Its successor, the
+Urban Productive Safety Net and Jobs Project, was approved on 30 September 2020
+[@wb-projects-api-psnp-2026]. According to the World Bank's appraisal report, it combines cash for
+work, livelihood grants, permanent direct support for households with limited labour (older persons,
+persons with disabilities, pregnant and breastfeeding women) and services for the homeless
+[@wb-pad3553-upsnjp-2020, para. 11]. "The maximum monthly support for a household of four (or more)
+would be about US$55 for approximately 20 hours of work each week", at a daily rate "determined
+considering the market wage rate for similar or comparable unskilled labor"
+[@wb-pad3553-upsnjp-2020, para. 38]. Unlike the rural programme, the urban transfer is not stated in
+kilograms of food. These are the terms of an external report; the government manual of the urban
+programme is not among the documents read.
+
+<!-- TODO (documentaliste) : manuel du programme urbain (ministère du Développement urbain, Urban Food
+Security and Job Creation Agency) : stratégie urbaine de 2015, date de démarrage, villes couvertes,
+taux journalier en birr, nombre de jours de travail par année de participation. -->
+
+## Beneficiaries over time {#sec-psnp-figures}
+
+No series of the number of beneficiaries, counted the same way from 2005 to 2025, is available in the
+documents read. The figures that exist belong to three families, which do not connect
+(@tbl-psnp-figures): ceilings and caseloads set by the manuals, which are targets; statements of the
+World Bank, an external source; and a count reported by a study for 2007.
+
+| Year or phase | Figure | Nature | Source |
+|---|---|---|---|
+| 2007 | nearly 7.2 million people | study (count) | [@hobson-psnp-food-price-2009] |
+| Fourth phase (from 2015) | at most 10 million clients a year: 8.3 million chronic, 1.7 million transitory | manual (ceiling) | [@et-moa-pim-2014, sec. 2.6] |
+| 2020 | "upward of eight million people" | external report | [@wb-pad3553-upsnjp-2020, para. 9] |
+| Fifth phase (2021–2025) | core caseload of 7.9 million clients, plus 3.8 million a year on average in response to shocks | manual (caseload) | [@et-moa-psnp5-pim-general-2020] |
+
+: Number of people covered by the rural programme, by year or phase, 2007–2025 (persons or clients) {#tbl-psnp-figures}
+
+<!-- TODO (documentaliste) : nombres de bénéficiaires réalisés par année (rapports de suivi du programme,
+revues conjointes) ; dépense annuelle du programme (budget fédéral et partenaires) pour la part de la
+dépense de l'État et du PIB. -->
+
+::: {.chronologie-repliable titre="Versions of the Programme Implementation Manual, December 2004 to December 2020"}
+| Date | Version | Read for this chapter |
+|---|---|---|
+| December 2004 | original manual | no |
+| March 2006 | revision | no |
+| July 2006 | further revision | no |
+| October 2006 | addendum | no |
+| January 2010 | addendum | no |
+| May 2010 | manual of the third phase | no |
+| December 2014 | manual of the fourth phase, version 1.0 | yes |
+| June 2016 | revised manual of the fourth phase | no |
+| December 2020 | manuals of the fifth phase | yes |
+
+: Successive versions of the manual of the rural programme, as listed by the Ministry of Agriculture
+[@et-moa-psnp5-pim-page]
+:::
+
+::: {.chronologie-repliable titre="World Bank projects in support of the safety nets, approval and closing dates, 2004 to 2031 (external source)"}
+| Project | Approved | Closing |
+|---|---|---|
+| Productive Safety Nets Project (first phase) | 30 Nov 2004 | 31 Dec 2009 |
+| Productive Safety Nets APL II | 9 Jan 2007 | 30 Jun 2010 |
+| Productive Safety Net APL III (third phase) | 22 Oct 2009 | 30 Jun 2015 |
+| Productive Safety Nets Project 4 | 30 Sep 2014 | 30 Jun 2022 |
+| Urban Productive Safety Net Project | 16 Dec 2015 | 10 Oct 2022 |
+| Urban Productive Safety Net and Jobs Project | 30 Sep 2020 | 31 Mar 2029 |
+| Strengthen Ethiopia's Adaptive Safety Net (fifth phase) | 25 Nov 2020 | 30 Jun 2026 |
+| Productive Safety Net Project 6 | 3 Mar 2026 | 31 Dec 2031 |
+
+: International Development Association projects in support of the rural and urban safety nets
+[@wb-projects-api-psnp-2026]
+:::
+
+## Not covered {#sec-psnp-limits}
+
+This chapter does not yet give the daily wage rates in birr set for each woreda after 2008, the amounts
+spent on the programme each year and their share of federal spending, the number of beneficiaries
+actually reached in each year, the rules of the urban programme as set by its own manual, or the
+manual of the sixth phase. Nor does it report the findings of the evaluations of the programme's
+effects on households.

@@ -1,0 +1,117 @@
+# Dispositif « taxe sur la valeur ajoutée » (Éthiopie, fédéral).
+# Saisi le 27/12/2026 d'après docs/notes/note-vat.md (statuts V seulement) ; PDF hors git
+# (/tmp/ethiopia-collecte/vat/, provenance.csv ; 1341/2024 dans ~/data/policy-guides-sources/ethiopia/corpus/jo/).
+# Taux normal : 15 % de la 285/2002 (art. 7(1)) à la 1341/2024 (art. 8(2)(b)) ; aucun amendement lu ne le change.
+# Seuil d'immatriculation : 500 000 birr (285/2002 art. 16(1)) ; 2 000 000 birr (1341/2024 art. 12(2)).
+# LACUNE : palier intermédiaire (1 000 000 birr selon la presse, R) fixé par directive (art. 16(2)) non retrouvé
+# — fiche VAT-SEUIL-1M (note-vat.md §9) ; la série saisie ne le porte donc pas (500 000 jusqu'à la 1341).
+# DATE : la 1341/2024 entre en vigueur « up on the date of its approval by the House of Peoples’ Representatives »
+# (art. 75) ; jour non établi (≤ 05/07/2024 d'après la presse, R ; fiche VAT-APPROB-2024). La date saisie est celle
+# du Negarit (21/08/2024), postérieure à l'effet réel : à corriger dès que la date de vote est sourcée.
+# Hors de ce fichier : TOT 308/2002 et accises 307/2002, 1186/2020, 1229/2020, 1287/2023 (chapitre site/en/vat/_vat.qmd).
+
+id: tva
+titre: Taxe sur la valeur ajoutée (VAT)
+etapes:
+  - id: proc-285-2002
+    date_effet: "2003-01-15"
+    nature: >
+      Value Added Tax Proclamation No. 285/2002 : TVA de 15 % sur toute opération imposable d'une personne
+      immatriculée, toute importation de biens non exonérée et les importations de services (art. 7(1)) ;
+      taux zéro pour les exportations dans la mesure prévue par règlement, le transport international, l'or
+      fourni à la Banque nationale et la cession d'une activité entre immatriculés (art. 7(2)) ; exonérations
+      de l'art. 8(2) (logement, services financiers, médicaments sur ordonnance et soins, éducation,
+      électricité, kérosène et eau, transport, etc.). Immatriculation obligatoire au-delà de 500 000 birr
+      d'opérations imposables sur 12 mois (art. 16(1)), seuil modifiable par directive du ministre (art. 16(2)) ;
+      immatriculation volontaire si 75 % au moins des ventes vont à des immatriculés (art. 17). Publiée le
+      04/07/2002, en vigueur le 15/01/2003 (art. 66) ; abroge la Sales and Excise Tax Proclamation 68/1993
+      (art. 65(1)).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax Proclamation No. 285/2002"
+        article: "art. 7, 8, 16, 17, 65 et 66"
+        jo: "Federal Negarit Gazeta, 8th Year No. 33, Addis Ababa, 4 July 2002, p. 1832-1866"
+        url: https://justice.gov.et/en/law/value-added-tax-proclamation/
+        cle: et-proc-285-2002
+        lecture: PDF officiel du MoJ (35 p., OCR) ; « 15 » de l'art. 66 à contrôler à l'œil (PDF p. 35).
+
+  - id: proc-609-2008
+    date_effet: "2008-12-25"
+    nature: >
+      Value Added Tax (Amendment) Proclamation No. 609/2008 : retenue de la TVA par l'acheteur selon directive
+      du ministère (nouvel art. 7(5)) ; exonération limitée à la vente d'un logement utilisé deux ans au moins
+      ou à la location d'un logement (art. 8(2)(a)) ; délai d'immatriculation, déclaration et paiement,
+      pénalités, caisses enregistreuses (art. 16(3), 26(1), 42, 53). Taux et seuil inchangés. En vigueur
+      à la publication (art. 3).
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Proclamation No. 609/2008"
+        article: "art. 7(5), 8(2)(a), 16(3), 26(1), 42, 53 et art. 3"
+        jo: "Federal Negarit Gazeta, 15th Year No. 6, Addis Ababa, 25 December 2008"
+        url: https://justice.gov.et/en/law/value-added-tax-amendment-proclamation-2/
+        cle: et-proc-609-2008
+        lecture: PDF officiel du MoJ ; pagination de début non contrôlée.
+
+  - id: proc-1157-2019
+    date_effet: "2019-08-13"
+    nature: >
+      Value Added Tax (Amendment) Proclamation No. 1157/2019 : période comptable mensuelle au-delà de
+      70 000 000 birr de chiffre d'affaires, trimestrielle sinon (art. 2(1)) ; la retenue par l'acheteur
+      porte sur 50 % de la taxe, le solde étant payé au vendeur (art. 7(5)) ; crédit de TVA sur les biens
+      d'équipement au-delà de 100 000 000 birr de chiffre d'affaires (art. 21(6)). Taux et seuil inchangés.
+      En vigueur à la publication (art. 3).
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Proclamation No. 1157/2019"
+        article: "art. 2 (art. 7(5), 21(6) nouveaux) et art. 3"
+        jo: "Federal Negarit Gazette, 25th Year No. 81, Addis Ababa, 13 August 2019, p. 11534-11537"
+        url: https://justice.gov.et/en/law/value-added-tax-amendment-proclamation/
+        cle: et-proc-1157-2019
+        lecture: PDF officiel du MoJ.
+
+  - id: proc-1341-2024
+    date_effet: "2024-08-21"
+    periode: "publiée le 21 août 2024 ; en vigueur à son approbation par la Chambre des représentants (jour non établi)"
+    free_period: true
+    nature: >
+      Value Added Tax Proclamation No. 1341/2024 : taux de 15 % (art. 8(2)(b)) et taux zéro (art. 8(2)(a)) ;
+      fournitures au taux zéro en annexe 1 (art. 9(1)), exonérées en annexe 2 (art. 10), importations
+      exonérées en annexe 3 (art. 11) ; seuil d'immatriculation de 2 000 000 birr ou du montant fixé par
+      directive du ministère (art. 12(2)). Aucune exonération, taux zéro ou taux réduit hors de la
+      Proclamation (art. 73(1)-(2)) ; abroge la 285/2002 (art. 73(3)) ; dispositions transitoires (art. 74).
+      En vigueur à son approbation par la Chambre des représentants des peuples (art. 75). Annexes en
+      amharique seul (traduction à faire relire).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax Proclamation No. 1341/2024"
+        article: "art. 8, 9, 10, 11, 12, 73, 74 et 75"
+        jo: "Federal Negarit Gazette, 30th Year No. 61, Addis Ababa, 21 August 2024, p. 15979-16094"
+        url: https://justice.gov.et/en/law/value-added-tax-proclamation-2/
+        cle: et-proc-1341-2024
+        lecture: PDF du MoF avec annexes (116 p.), texte lu dans corpus/jo/mof-1341-2024.txt.
+      - titre: "Directive on Registration for Value Added Tax No. 1104/2025"
+        article: "art. 2-4"
+        jo: "Ministry of Finance, 2 September 2025"
+        url: https://justice.gov.et/en/directives/directive-on-registration-for-value-added-tax-directive-no-1104-202/
+        cle: et-dir-1104-2025
+        lecture: PDF du MoJ (dir1104.pdf).
+
+parametres:
+  - id: taux_normal
+    libelle: Taux normal de la TVA
+    champ: valeur des opérations imposables et des importations
+    unite: "%"
+    valeurs: {"2003-01-15": 0.15, "2024-08-21": 0.15}
+    etapes: {"2003-01-15": proc-285-2002, "2024-08-21": proc-1341-2024}
+  - id: seuil_immatriculation
+    libelle: Seuil d'immatriculation obligatoire à la TVA
+    champ: opérations imposables sur douze mois, en birr
+    unite: birr
+    valeurs: {"2003-01-15": 500000, "2024-08-21": 2000000}
+    etapes: {"2003-01-15": proc-285-2002, "2024-08-21": proc-1341-2024}

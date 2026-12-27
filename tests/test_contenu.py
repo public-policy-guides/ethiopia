@@ -139,3 +139,24 @@ def test_taux_2003_conformes_au_dispositif():
             f"{v['taux_salarie_fonction_publique']:.0%} [@et-proc-345-2003, art. 5]") in texte
     assert (f"employer paid {v['taux_employeur_militaires_police']:.0%} and the member of the defence force or the "
             f"police {v['taux_salarie_militaires_police']:.0%} [@et-proc-345-2003, art. 6]") in texte
+
+
+def test_seuil_tva_conforme_au_dispositif():
+    d = yaml.safe_load((RACINE / "dispositifs" / "tva.yml").read_text(encoding="utf-8"))
+    par = {p["id"]: p["valeurs"] for p in d["parametres"]}
+    texte = (RACINE / "site" / "en" / "vat" / "_vat.qmd").read_text(encoding="utf-8")
+    for texte_loi, date in (("Proclamation 285/2002, art. 16(1)-(2)", "2003-01-15"),
+                            ("Proclamation 1341/2024, art. 12(2)", "2024-08-21")):
+        assert f"| {texte_loi} | {par['seuil_immatriculation'][date]:,} |" in texte, texte_loi
+    assert {f"{v:.0%}" for v in par["taux_normal"].values()} == {"15%"}
+    assert "is 15% in that of 2024" in texte
+
+
+def test_regles_psnp5_conformes_au_dispositif():
+    d = yaml.safe_load((RACINE / "dispositifs" / "psnp.yml").read_text(encoding="utf-8"))
+    par = {p["id"]: p["valeurs"] for p in d["parametres"]}
+    texte = (RACINE / "site" / "en" / "psnp" / "_psnp.qmd").read_text(encoding="utf-8")
+    kg = par["transfert_cereales_kg"]["2021"]
+    assert f"| {kg} kg of wheat or its price | {kg} kg of wheat or its price |" in texte
+    pw, pds = par["duree_travaux_publics_mois"]["2021"], par["duree_soutien_direct_permanent_mois"]["2021"]
+    assert f"| {pw} | {pds} | [@et-moa-psnp5-pim-payment-2020] |" in texte

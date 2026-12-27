@@ -1,0 +1,375 @@
+# Value added tax {#sec-vat}
+
+<!-- Un dispositif principal, la taxe sur la valeur ajoutée fédérale (taux normal, taux zéro et exonérations,
+seuil d'immatriculation, retenue par l'acheteur), et ses deux compagnons de la réforme de 2002 : la turnover tax
+des petits contribuables et l'accise. Chaque valeur est reliée à un texte : voir dispositifs/tva.yml et la note
+documentaire docs/notes/note-vat.md (statuts V seulement ; ce qui est R reste en TODO). -->
+
+This chapter covers the federal [value added tax](#g-value-added-tax) of Ethiopia, a tax on the consumption of goods and services
+collected at each stage of production and distribution, from the Value Added Tax Proclamation No. 285/2002,
+which created it [@et-proc-285-2002], to the Value Added Tax Proclamation No. 1341/2024, which replaced it
+[@et-proc-1341-2024]. It follows four elements of the tax: its standard rate, the supplies charged at a rate of
+zero, the supplies left outside the tax, and the turnover above which a trader must register. It also covers the
+two taxes that the State introduced alongside the value added tax at the turn of 2003: the [turnover tax](#g-turnover-tax), levied on
+traders too small to register, and the [excise tax](#g-excise-tax) on selected goods. Each value is tied to the article that sets it
+and to its date of effect.
+
+::: {.callout-note appearance="simple"}
+## How dates are read in this chapter
+
+Every Proclamation is published in the Federal Negarit Gazeta, and its last article fixes
+the day on which it comes into force; the two dates often differ. The Proclamation of 2002 was published on
+[4 July 2002]{.insecable} and came into force on [15 January 2003]{.insecable} [@et-proc-285-2002, art. 66,
+p. 1866]. The Excise Tax Proclamation of 2020 was published on [17 March 2020]{.insecable} but applies from its
+ratification by the House of Peoples' Representatives on [13 February 2020]{.insecable} [@et-proc-1186-2020,
+art. 45]. The Proclamation of 2024 was published on [21 August 2024]{.insecable} and came into force on its
+approval by the House, an earlier day [@et-proc-1341-2024, art. 75, p. 16085]. In this chapter, "from" a date
+means the date of entry into force; the date of publication is given as such. The Ministry of Justice also lists
+each text under its year in the Ethiopian calendar (No. 285/1994 for No. 285/2002); the Gregorian numbering of the
+English text is used here.
+:::
+
+## Overview {#sec-vat-overview}
+
+Value added tax is charged on three kinds of transaction: a taxable transaction by a registered person, an import
+of goods other than an exempt import, and an import of services [@et-proc-285-2002, art. 7(1), p. 1838]. Its
+purpose, as the preamble of the 2002 Proclamation puts it, is to correct the main defect of the sales tax it
+replaced, which did "not allow collection of the tax on the added value created wherever a sales transaction is
+conducted" [@et-proc-285-2002, preamble, pp. 1832-1833]. Two lists draw the edge of the tax. A [zero-rated supply](#g-zero-rated-supply)
+remains a taxable supply, charged "at a rate of zero percent"; an [exempt supply](#g-exempt-supply) is outside the tax altogether, and
+the law keeps the two apart, a supply that qualifies for both being treated as zero-rated
+[@et-proc-285-2002, art. 7(2) and 8(3); @et-proc-1341-2024, art. 8(2) and 10(2)]. Finally, only a trader whose
+taxable transactions exceed the [registration threshold](#g-registration-threshold) over twelve months must register and charge the tax
+[@et-proc-285-2002, art. 16(1), p. 1845].
+<!-- TODO (documentaliste) : sourcer l'article de la 285/2002 (et de la 1341/2024) qui ouvre le droit au crédit de
+la taxe d'amont (input tax), pour pouvoir dire dans le texte que le taux zéro conserve ce crédit et que
+l'exonération le retire ; la note ne cite que l'art. 21(6) issu de la 1157/2019 (biens d'équipement). -->
+
+The history of the tax has two breaks and two steps between them (@tbl-vat-breaks).
+
+| Date and text | What the law seeks, in its own words | Before → after | What it creates |
+|:--|:--|:--|:--|
+| [15 January 2003]{.insecable}, Value Added Tax Proclamation No. 285/2002 | "the value added tax minimizes the damage that may be caused by attempts to avoid and evade the tax and helps to ascertain the profit obtained by the taxpayers" | Sales and excise tax of Proclamation 68/1993 → value added tax at 15% | The value added tax, the zero rate, the list of exemptions, registration above 500,000 birr |
+| [25 December 2008]{.insecable}, Amendment Proclamation No. 609/2008 | — | Tax paid by the seller → tax withheld by the buyer in the cases set by directive | Withholding by the buyer; sales register machines |
+| [13 August 2019]{.insecable}, Amendment Proclamation No. 1157/2019 | — | Withholding of the whole tax → withholding of 50% | Monthly or quarterly accounting periods; credit for capital goods |
+| 2024 (published [21 August 2024]{.insecable}), Value Added Tax Proclamation No. 1341/2024 | "to reformulate the Proclamation by incorporating basic rules and moving detailed provisions to the Regulations and Directives" | Threshold of 500,000 birr → 2,000,000 birr; exemptions in the Proclamation and regulations → in its schedules only | Schedules of zero-rated, exempt supplies and exempt imports; no exemption outside the Proclamation |
+
+: The value added tax: the two founding Proclamations and the main steps between them. "—": the amending
+Proclamations are quoted for their operative provisions only. Sources: [@et-proc-285-2002, preamble and art. 7,
+8, 16, 65, 66; @et-proc-609-2008, art. 7(5); @et-proc-1157-2019, art. 2; @et-proc-1341-2024, preamble and
+art. 8-12, 73, 75]. {#tbl-vat-breaks}
+
+Three points stand out.
+
+- **The rate has never changed.** It was 15% in the Proclamation of 2002 and is 15% in that of 2024
+  [@et-proc-285-2002, art. 7(1); @et-proc-1341-2024, art. 8(2)(b)]; neither amending Proclamation touches it.
+- **The threshold has moved, and not only by law.** The Proclamation of 2002 wrote it at 500,000 birr and let the
+  Minister raise or lower it by directive [@et-proc-285-2002, art. 16]; the Proclamation of 2024 writes it at
+  2,000,000 birr, again open to change by directive [@et-proc-1341-2024, art. 12(2)].
+- **The tax came as part of a package.** The State created the value added tax together with an "equalization
+  turnover tax" on traders below the threshold and a separate excise tax, all three replacing the sales and excise
+  tax of 1993 [@et-proc-308-2002, preamble, p. 2024; @et-proc-307-2002, art. 37; @et-proc-285-2002, art. 65(1)].
+
+<!-- TODO (statisticien) : poids de la TVA, de la TOT et des accises — part des recettes de l'État fédéral à
+périmètre dit, puis part du PIB par segments de base ; aucune série dans la note. -->
+
+The chapter first describes the sales tax that the reform replaced (@sec-vat-before) and the reform of 2002-2003
+(@sec-vat-2002). It then follows the two amending Proclamations of 2008 and 2019 (@sec-vat-amend), the
+Proclamation of 2024 (@sec-vat-1341) and the law in force in September 2025 (@sec-vat-in-force), before turning to
+the turnover tax (@sec-vat-tot) and the excise tax (@sec-vat-excise).
+
+## Before 2003: the sales and excise tax {#sec-vat-before}
+
+Until the reform, goods and services were taxed under the Sales and Excise Tax Proclamation No. 68/1993, as
+amended. The value added tax took its place: the Proclamation of 2002 provides that the 1993 Proclamation "shall
+be rescinded as from the day on which this Proclamation becomes of full force and effect", and that tax due under
+it but unpaid continues to be collected under the old law [@et-proc-285-2002, art. 65, p. 1866]. The preamble of the
+new law states the case against the old tax in three steps: "the current sales tax does not allow collection of the
+tax on the added value created wherever a sales transaction is conducted"; the value added tax "minimizes the damage
+that may be caused by attempts to avoid and evade the tax and helps to ascertain the profit obtained by the
+taxpayers"; and it "enhances saving and investment" [@et-proc-285-2002, preamble, pp. 1832-1833]. A tax on each
+sale, without credit for the tax borne on purchases, gave way to a tax on the value added at each stage.
+<!-- TODO (documentaliste) : texte de la 68/1993 et de ses amendements (77/1997, 149/1998, 228/2001, 237/2001
+d'après les fiches MoJ, non lus) : taux et assiette de la taxe sur les ventes ; taxe sur les ventes antérieure à
+1993 (années 1960). Rien de cela n'est lu : le paragraphe ne peut dire ni les taux ni ce que la TVA reprend. -->
+
+## 2002-2003: the reform {#sec-vat-2002}
+
+The reform came in two Gazettes. The Value Added Tax Proclamation was signed and published on 4 July 2002
+[@et-proc-285-2002], on the same day as the Income Tax Proclamation No. 286/2002 [@et-proc-286-2002], which the
+income tax volume covers. The Excise Tax Proclamation No. 307/2002 and the Turnover Tax Proclamation No. 308/2002
+followed on 31 December 2002, each in force that day [@et-proc-307-2002; @et-proc-308-2002, art. 41]. The turnover
+tax shares the aims of the value added tax and adds one: "to enhance saving and investment, minimize the damage…,
+stimulate economic growth, and improve the relationship between Gross Domestic Product and Government Revenue"
+[@et-proc-308-2002, preamble, p. 2024].
+
+### The Value Added Tax Proclamation No. 285/2002 {#sec-vat-285}
+
+From [15 January 2003](#r-vat-2003), value added tax was levied "at the rate of 15 percent of the value of— (a)
+every taxable transaction by a registered person; and (b) every import of goods, other than an exempt import; and
+(c) an import of services" [@et-proc-285-2002, art. 7(1), p. 1838; art. 66, p. 1866]. There was no other positive
+rate.
+
+Four kinds of transaction were charged at zero: the export of goods or services "to the extent provided in
+regulations"; transport and other services directly connected with the international transport of goods or
+passengers; the supply of gold to the National Bank of Ethiopia; and the supply of a business as a going concern
+between registered persons [@et-proc-285-2002, art. 7(2), p. 1838].
+
+The list of exempt supplies and imports was longer, each item applying "to the extent provided by regulation":
+the sale of a used dwelling or the lease of a dwelling; "the rendering of financial services"; money and
+securities; gold imported for the National Bank; religious services; "the import or supply of prescription drugs…
+and the rendering of medical services"; education and pre-school child care; humanitarian aid; "the supply of
+electricity, kerosene, and water"; imports by the State and bodies exempt from customs duty; postal services; "the
+provision of transport"; permits and licences; imports listed in Schedule 2 of the Customs Tariffs Regulations;
+the supplies of workshops employing more than 60% of persons with disabilities; and books and printed matter as
+provided by regulation [@et-proc-285-2002, art. 8(2), pp. 1839-1841]. The Minister of Finance and Economic
+Development could exempt other goods and services by directive [@et-proc-285-2002, art. 8(4)].
+<!-- TODO (documentaliste) : lire le Council of Ministers Value Added Tax Regulations No. 79/2002 (PDF téléchargé,
+non lu) pour la portée du taux zéro à l'export et des exonérations « to the extent provided by regulation ». -->
+
+A trader carrying on a taxable activity had to apply for registration when the taxable transactions of the past
+twelve months had exceeded 500,000 birr, or when there were reasonable grounds to expect that those of the coming
+twelve months would [@et-proc-285-2002, art. 16(1), p. 1845]. The Minister could "by directive increase or
+decrease the threshold" [@et-proc-285-2002, art. 16(2), p. 1845]. A trader below the threshold could register
+voluntarily if at least 75% of the goods and services supplied went to registered persons
+[@et-proc-285-2002, art. 17, p. 1846], and a registered person could ask to be deregistered after three years if
+the activity was not expected to exceed 500,000 birr [@et-proc-285-2002, art. 19(2), p. 1847].
+<!-- TODO (documentaliste) : contrôler à l'œil le « 15 » de l'art. 66 (OCR « 15tday ») sur le fac-similé, PDF p. 35. -->
+<!-- TODO (statisticien) : seuil de 500 000 birr (2003) et de 2 000 000 birr (2024) en birr constants (indice des
+prix, année = dernier indice publié) ; aucun module de monnaie constante dans le dépôt. -->
+
+### From one tax to three {#sec-vat-transition}
+
+The turnover tax and the excise tax came into force on [31 December 2002](#r-tot-2002), the value added tax a
+fortnight later. Both the Excise Tax Proclamation and the VAT Proclamation rescind the Sales and Excise Tax
+Proclamation No. 68/1993 "from the day on which this Proclamation becomes… effective"
+[@et-proc-307-2002, art. 37; @et-proc-285-2002, art. 65(1)]. Which of the old and new taxes applied to a sale of
+goods between 31 December 2002 and 15 January 2003 is not settled by these texts.
+<!-- TODO (documentaliste) : régime des ventes entre le 31/12/2002 et le 15/01/2003 (68/1993, 307 art. 37) ;
+note-vat §1.1 et lacune 8. -->
+
+## Between 2003 and 2024: two amending Proclamations {#sec-vat-amend}
+
+**Between 2003 and 2008**, the Proclamation of 2002 applied as enacted. Its two amendments changed neither the
+rate nor the threshold written in the law; they changed who pays the tax to the Authority and how it is accounted
+for.
+
+### 2008: withholding by the buyer (Proclamation 609/2008) {#sec-vat-609}
+
+The Value Added Tax (Amendment) Proclamation No. 609/2008, in force on its publication on
+[25 December 2008](#r-vat-2008) [@et-proc-609-2008, art. 3], introduced the [withholding of the tax](#g-vat-withholding) by the buyer. A new
+Article 7(5) provides that, for taxable transactions, "the tax shall be withheld and be paid to the Authority by the
+buyer in accordance with directives issued… by the Ministry of Finance and Economic Development"
+[@et-proc-609-2008, art. 7(5)]. The same Proclamation narrowed the exemption of housing to "the sale of a dwelling
+used for a minimum of two years, or the lease of a dwelling" [@et-proc-609-2008, art. 8(2)(a)], and amended the time
+limit for registration, the filing of returns and payment, the administrative penalties, and introduced sales
+register machines [@et-proc-609-2008, art. 2(25)-(26), 16(3), 26(1), 42 and 53]. The registration threshold of
+Article 16(1) is not among the provisions amended.
+<!-- TODO (documentaliste) : directives d'application de la retenue (Directive 245/2013 « VAT withheld and paid by
+the buyer », fiche MoJ, non lue) ; amendes de l'art. 53 non dépouillées ; pagination de la 609/2008. -->
+
+**Between 2008 and 2019**, the Proclamation of 2002 applied as amended in 2008, with the buyer withholding the
+whole tax in the cases set by directive.
+
+### 2019: accounting periods, half withholding and capital goods (Proclamation 1157/2019) {#sec-vat-1157}
+
+The Value Added Tax (Amendment) Proclamation No. 1157/2019, in force on its publication on
+[13 August 2019](#r-vat-2019) [@et-proc-1157-2019, art. 3], made three changes. The [accounting period](#g-accounting-period) becomes
+monthly for a registered person whose turnover reaches 70,000,000 birr, and quarterly otherwise
+[@et-proc-1157-2019, art. 2(1)]. The withholding by the buyer is cut back: Article 7(5) now provides that the buyer
+withholds "50 percent of the tax payable by the buyer and the balance shall be paid to the seller"
+[@et-proc-1157-2019, art. 2]. Registered persons whose turnover exceeds 100,000,000 birr obtain a credit of the tax
+paid on capital goods, with the refund of the balance within a month and refunds based on risk
+[@et-proc-1157-2019, art. 2 (new art. 21(6)), pp. 11534-11537]. The Proclamation does not change the rate or the
+threshold.
+
+### The threshold between 2003 and 2024 {#sec-vat-threshold}
+
+The threshold written in the law was 500,000 birr until 2024, and the Minister could change it by directive
+[@et-proc-285-2002, art. 16]. A directive that changed the threshold between 2003 and 2024 is not identified here.
+The threshold actually applied in those years is therefore, on the texts identified, the 500,000 birr of the
+Proclamation (@tbl-vat-threshold).
+<!-- RECHERCHE VAT-SEUIL-1M : acte fixant un seuil de 1 000 000 birr entre 2003 et 2024 (voir docs/notes/note-vat.md, §9) -->
+<!-- TODO (documentaliste) : la presse (R) écrit que la 1341 relève le seuil « from ETB 1 million » ; piste
+Directive 123/2013 (ERCA, scan, OCR à relancer). Ne rien publier sans le texte. -->
+
+| From | Text | Registration threshold (birr over twelve months) | Can be changed by |
+|:--|:--|--:|:--|
+| [15 January 2003]{.insecable} | Proclamation 285/2002, art. 16(1)-(2) | 500,000 | directive of the Minister |
+| 2024 (published [21 August 2024]{.insecable}) | Proclamation 1341/2024, art. 12(2) | 2,000,000 | directive of the Ministry |
+
+: Registration threshold for value added tax, 2003-2025 (birr, current value). Sources: [@et-proc-285-2002, art. 16,
+p. 1845; @et-proc-1341-2024, art. 12(2), p. 15998]. {#tbl-vat-threshold}
+
+## 2024: the Value Added Tax Proclamation No. 1341/2024 {#sec-vat-1341}
+
+**Between 2019 and 2024**, the law of 2002 remained in force as amended. In [2024](#r-vat-2024) the State replaced it with a
+new Proclamation. Its preamble gives three reasons: "to enrich the legal framework that imposed a Value Added Tax on the
+consumption of goods and services other than capital, with an objective of encouraging saving and investment;
+taking into consideration the changes that have been made in economic activities particularly electronic
+transactions"; "to reformulate the Proclamation by incorporating basic rules and moving detailed provisions to the
+Regulations and Directives"; and to ensure that "the tax exemption shall be centered to the section of the
+population to which it was targeted" [@et-proc-1341-2024, preamble].
+<!-- TODO (documentaliste) : contexte du projet (dépôt au Parlement, débat sur la TVA de l'électricité, de l'eau,
+des télécoms et du transport) relevé dans la presse (The Reporter, BBC Amharic, R) : à sourcer sur un document
+officiel (exposé des motifs, compte rendu de la Chambre) avant publication. -->
+
+The rate is "a) for a taxable supply that is a Zero-rated supply, Zero percent, or … b) in any other case 15
+percent" [@et-proc-1341-2024, art. 8(2), pp. 15995-15996]. The scope of the tax is now set out in three schedules
+attached to the Proclamation: the zero-rated supplies (Schedule 1), the exempt supplies (Schedule 2) and the exempt
+imports (Schedule 3) [@et-proc-1341-2024, art. 9(1), 10 and 11, p. 15997]. The Proclamation also closes the list:
+any provision of another law that grants an exemption, a zero rate, a reduced rate or an exemption of a person has
+no effect unless the Proclamation provides for it [@et-proc-1341-2024, art. 73(1)-(2), p. 16083]. The three schedules
+are printed in Amharic only.
+<!-- TODO (documentaliste) : contenu des annexes 1 et 2 de la 1341/2024 lu en amharique (note-vat §3.3) —
+translation to be checked par un second lecteur avant toute publication : annexe 1 (exportations, transport
+international, cession d'activité, or à la Banque nationale) ; annexe 2 (logement, services financiers, éducation,
+santé, médicaments sur ordonnance, transport collectif, intrants agricoles, électricité et eau sous plafond mensuel,
+etc.) ; comparaison avec 2002 (transport, électricité et eau, kérosène). Annexe 3 non lue. -->
+
+The registration threshold is raised to "2,000,000 Birr or such other amount as specified in the Directive to be
+issued by the Ministry" [@et-proc-1341-2024, art. 12(2), p. 15998]. A person must register at the beginning of a
+period of twelve months if there are reasonable grounds to expect that taxable supplies will exceed the threshold,
+or at the end of any period of twelve months, or shorter, in which they have exceeded it
+[@et-proc-1341-2024, art. 12(1)].
+
+The Proclamation repeals the Value Added Tax Proclamation No. 285/2002 [@et-proc-1341-2024, art. 73(3), p. 16083].
+Its transitional provisions keep the old law for accounting periods that began before it, keep in force the
+regulations and directives that do not contradict it, apply the old law for six months to imports under letters of
+credit opened before it, and allow inbound tour operators to pay the tax on their margin for three years
+[@et-proc-1341-2024, art. 74, pp. 16084-16085]. It "shall enter into force up on the date of its approval by the
+House of Peoples' Representatives" [@et-proc-1341-2024, art. 75, p. 16085]; it was signed on 21 August 2024 and
+published in the Gazette the same day [@et-proc-1341-2024, p. 16085]. The day of that approval is not identified here; the Proclamation therefore
+dates, on the texts identified, from a day in 2024 earlier than its publication.
+<!-- RECHERCHE VAT-APPROB-2024 : jour de l'approbation de la 1341/2024 par la Chambre (voir docs/notes/note-vat.md, §9) -->
+<!-- TODO (documentaliste) : la presse (R) place le vote à la 36e session ordinaire, au plus tard le 05/07/2024 ;
+lier l'ancre r-vat-2024 à une date dès qu'un texte officiel la donne. -->
+
+## The law in force in September 2025 {#sec-vat-in-force}
+
+In September 2025, value added tax is charged at 15% on taxable supplies and imports, and at zero on the supplies
+listed in Schedule 1 of the Proclamation of 2024; the supplies of Schedule 2 and the imports of Schedule 3 are
+exempt [@et-proc-1341-2024, art. 8-11]. On [2 September 2025](#r-vat-2025), the Ministry of Finance issued the
+Directive on Registration for Value Added Tax No. 1104/2025. It requires registration from "Category 'A'
+Taxpayers", from taxpayers who have the obligation to maintain books of account or who maintain them voluntarily,
+and from "Taxpayers whose aggregate turnover from taxable and exempt transactions exceeds Birr 2,000,000"
+[@et-dir-1104-2025, art. 2]. The Directive thus counts exempt transactions, as well as taxable ones, in the turnover tested against the
+threshold. Registration is
+due within thirty days [@et-dir-1104-2025, art. 3]. The preamble of the Directive aims in particular at providers of
+professional services whose turnover is below 2 million birr and who are not classified in category B
+[@et-dir-1104-2025, preamble].
+
+| Element | Rule in September 2025 | Text |
+|:--|:--|:--|
+| Standard rate | 15% | 1341/2024, art. 8(2)(b) |
+| Zero rate | supplies listed in Schedule 1 | 1341/2024, art. 8(2)(a) and 9(1) |
+| Exempt supplies and imports | listed in Schedules 2 and 3 | 1341/2024, art. 10-11 |
+| Registration threshold | 2,000,000 birr of taxable supplies over twelve months; by directive, 2,000,000 birr of taxable and exempt turnover | 1341/2024, art. 12; Directive 1104/2025, art. 2 |
+| Registration regardless of turnover | category A taxpayers; taxpayers keeping books of account | Directive 1104/2025, art. 2 |
+
+: Value added tax in September 2025. Sources: [@et-proc-1341-2024; @et-dir-1104-2025]. {#tbl-vat-in-force}
+<!-- TODO (documentaliste) : Regulation 570/2025 (fiche MoJ, PDF téléchargé, non lu) et son amendement 596/2026 ;
+directives 1006/2016 (biens exonérés), 1021/2024 (électricité et eau), 1132/2026 (remboursements) : à lire avant
+de dater l'état du droit au-delà de septembre 2025. Règle de retenue par l'acheteur sous la 1341 non relevée. -->
+
+## The turnover tax {#sec-vat-tot}
+
+The turnover tax is the counterpart of the registration threshold. Its preamble explains that "administrative
+feasibility considerations limit the registration of persons under the value-added tax to those with annual taxable
+transactions the total value of which exceeds 500,000 Birr", and that "an equalization turnover tax imposed on
+persons not registered for value-added tax" is needed [@et-proc-308-2002, preamble, p. 2024]. From
+[31 December 2002](#r-tot-2002), the tax is due on the goods supplied and the services rendered by persons not
+registered for value added tax [@et-proc-308-2002, art. 3, 41]. It is levied on gross receipts
+[@et-proc-308-2002, art. 5] at the rates of @tbl-vat-tot, and its exemptions follow those of the value added tax:
+housing, financial services, health care, education, electricity, kerosene and water, transport, among others
+[@et-proc-308-2002, art. 7].
+
+| Supply | Rate (share of gross receipts) |
+|:--|--:|
+| Goods sold locally | 2% |
+| Services rendered locally by contractors, grain mills, tractors and combine-harvesters | 2% |
+| Other services rendered locally | 10% |
+
+: Rates of the turnover tax from 31 December 2002. Source: [@et-proc-308-2002, art. 4]. {#tbl-vat-tot}
+
+The Turnover Tax (Amendment) Proclamation No. 611/2008, published on [25 December 2008](#r-tot-2008), amends the
+procedure: the name of the tax authority, the filing of returns and payment, and the waiver of penalties
+[@et-proc-611-2008, art. 1-3, pp. 4386-4388].
+<!-- TODO (documentaliste) : fin de la 611/2008 non lue (confirmer que les taux 2 %/10 % sont inchangés) ;
+articulation de la TOT avec l'impôt cédulaire de la 979/2016 et sort de la TOT sous la 1341/2024 (non établis) ;
+pages par article de la 308/2002 à contrôler. -->
+
+## The excise tax {#sec-vat-excise}
+
+The excise tax is levied on selected goods, alongside the value added tax. The Excise Tax Proclamation
+No. 307/2002 came into force on [31 December 2002](#r-excise-2002) and rescinded the Sales and Excise Tax
+Proclamation No. 68/1993 [@et-proc-307-2002, art. 37].
+<!-- TODO (documentaliste) : taux de la 307/2002 (Schedule) et amendements 570/2008, 610/2008, 767/2012 (khat)
+non lus ; rien ne peut être dit des taux 2002-2020. -->
+
+### 2020: the Excise Tax Proclamation No. 1186/2020 {#sec-vat-1186}
+
+The Excise Tax Proclamation No. 1186/2020, published on 17 March 2020, applies from its ratification by the House of
+Peoples' Representatives on [13 February 2020](#r-excise-2020) [@et-proc-1186-2020, art. 45, pp. 12278-12311]. It
+repeals and replaces the Proclamation of 2002 [@et-proc-1186-2020, art. 44(1)]. The rates are those of its First
+Schedule, and they can move without a new Proclamation in two ways: the Minister may by directive change them by
+up to 10%, and the Authority adjusts the specific rates at least once a year to take account of inflation
+[@et-proc-1186-2020, art. 10(1)-(2)]. Imports under letters of credit opened before the Proclamation remain under
+the old law for six months [@et-proc-1186-2020, art. 43(3)-(4)]. The First Schedule, which sets the rates, and the
+Second, which sets the exemptions, are not identified here in an official copy; this chapter therefore gives no
+excise rate.
+<!-- RECHERCHE ACCISE-TAUX-1186 : First Schedule (taux) de la 1186/2020 (voir docs/notes/note-vat.md, §9) -->
+<!-- TODO (documentaliste) : taux lus sur une copie tierce en OCR (R) — boissons, bières, spiritueux, tabac,
+véhicules : à confirmer sur un fac-similé complet du Negarit 26th Year No. 25 ; directive 1007/2024 (ajustement
+des taux spécifiques), non lue. -->
+
+The Excise Tax (Amendment) Proclamation No. 1229/2020, published on 2 December 2020 and effective from its
+ratification on [12 November 2020](#r-excise-2020-amend), allowed manufacturing without a licence "until March 9th,
+2021" [@et-proc-1229-2020, art. 2, pp. 12911-12913].
+
+### 2023: vehicles, telecommunications and privileged imports (Proclamation 1287/2023) {#sec-vat-1287}
+
+The Excise Tax (Amendment) Proclamation No. 1287/2023 was published on
+[15 September 2023](#r-excise-2023). Its preamble gives three
+reasons: "it has become necessary to lower the exaggerated excise tax rate imposed on imported new vehicles and some
+other items"; "it is found not proper to grant persons and organizations with special tax and duty privileges to
+also import goods on which excise tax is imposed because of the damage they inflict on the environment free of
+excise tax"; and "imposing excise tax on telecommunication services will help generate more revenue"
+[@et-proc-1287-2023, preamble, pp. 15106-15110]. It defines ethyl alcohol, new vehicles (built-up vehicles of
+headings 87.02 to 87.05 and 87.11 arriving at customs within three calendar years and with no more than 4,000 km,
+four years otherwise) and used vehicles [@et-proc-1287-2023, art. 2(1)]; provides that the rate is that of the First
+Schedule "in force at the time the liability arises" [@et-proc-1287-2023, art. 2(2)]; leaves the start of the excise
+tax on edible fats and oils to a decision of the Ministry of Finance on the advice of the Ministry of Health; and
+grants exemptions only through the Second Schedule [@et-proc-1287-2023, art. 2(3)-(4)].
+
+The English and Amharic versions give different dates of entry into force. The English text applies from "the
+date of its adoption by the House of Peoples Representatives on the 29 day of April 2023"; the Amharic text from
+9 Miyazya 2015 E.C., which corresponds to [17 April 2023]{.insecable} [@et-proc-1287-2023]. The new rates for
+vehicles and telecommunications are not identified here in an official copy.
+<!-- TODO (documentaliste) : trancher la date d'effet de la 1287/2023 (29 avril / 9 Miyazya 2015 = 17 avril 2023 ;
+une alerte de cabinet, R, donne le 27 avril) ; nouveaux taux (véhicules, télécoms) à sourcer sur le Negarit
+29th Year No. 39 complet. Lien de registre : r-excise-2023 pointe sur la date de publication. -->
+
+## Not covered {#sec-vat-limits}
+
+This chapter does not give the rates of the sales tax before 2003, nor the excise rates, nor the content of the
+schedules of the 2024 Proclamation. The VAT Regulations of 2002 and 2025, which set the detail of the zero rate and
+of the exemptions, are not summarised.
+
+::: {.chronologie-repliable titre="Value added tax, turnover tax and excise tax: texts date by date, 2002-2025"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:--|:--|:--|:--|
+| [31 December 2002]{.insecable} []{#r-tot-2002} | break | Turnover Tax Proclamation No. 308/2002, art. 3-5, 7, 41 [@et-proc-308-2002] | Sales tax → turnover tax on persons not registered for VAT: 2% on goods; 2% or 10% on services |
+| [31 December 2002]{.insecable} []{#r-excise-2002} | break | Excise Tax Proclamation No. 307/2002, art. 37 [@et-proc-307-2002] | Sales and Excise Tax Proclamation 68/1993 → excise tax |
+| [15 January 2003]{.insecable} []{#r-vat-2003} | break | Value Added Tax Proclamation No. 285/2002, art. 7, 8, 16, 65, 66 [@et-proc-285-2002] | Sales tax → VAT at 15%; zero rate; exemptions; registration above 500,000 birr |
+| [25 December 2008]{.insecable} []{#r-vat-2008} | step | VAT (Amendment) Proclamation No. 609/2008, art. 7(5), 8(2)(a) [@et-proc-609-2008] | Withholding by the buyer; housing exemption limited to dwellings used for two years |
+| [25 December 2008]{.insecable} []{#r-tot-2008} | adjustment | Turnover Tax (Amendment) Proclamation No. 611/2008 [@et-proc-611-2008] | Procedure: authority, returns and payment, waiver of penalties |
+| [13 August 2019]{.insecable} []{#r-vat-2019} | step | VAT (Amendment) Proclamation No. 1157/2019, art. 2 [@et-proc-1157-2019] | Withholding of the whole tax → 50%; monthly or quarterly periods; credit for capital goods |
+| [13 February 2020]{.insecable} []{#r-excise-2020} | break | Excise Tax Proclamation No. 1186/2020, art. 10, 43-45 [@et-proc-1186-2020] | Proclamation 307/2002 → new excise law; rates adjustable by directive |
+| [12 November 2020]{.insecable} []{#r-excise-2020-amend} | adjustment | Excise Tax (Amendment) Proclamation No. 1229/2020, art. 2 [@et-proc-1229-2020] | Manufacturing without licence allowed until 9 March 2021 |
+| 2023 (published [15 September 2023]{.insecable}) []{#r-excise-2023} | step | Excise Tax (Amendment) Proclamation No. 1287/2023, art. 2 [@et-proc-1287-2023] | Definitions of new and used vehicles; rate in force when liability arises; exemptions by Second Schedule only |
+| 2024 (published [21 August 2024]{.insecable}) []{#r-vat-2024} | break | Value Added Tax Proclamation No. 1341/2024, art. 8-12, 73-75 [@et-proc-1341-2024] | Threshold 500,000 → 2,000,000 birr; schedules of zero-rated and exempt supplies; repeal of 285/2002 |
+| [2 September 2025]{.insecable} []{#r-vat-2025} | adjustment | Directive No. 1104/2025, art. 2-3 [@et-dir-1104-2025] | Registration of category A taxpayers and of those keeping books; turnover counted with exempt transactions |
+
+:::

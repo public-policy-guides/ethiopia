@@ -81,3 +81,279 @@ entries:
         Proclamations; the public servants' scheme has one fund for the civil service and one for the
         military and the police.
       synonymes: []
+
+  - id: value-added-tax
+    acronyme: VAT
+    statut: valide
+    source_definition: {ref: et-proc-285-2002, locator: "art. 7(1)"}
+    references: []
+    voir_aussi: [zero-rated-supply, exempt-supply, input-tax]
+    en:
+      terme: Value added tax
+      definition: >-
+        Federal tax on consumption, charged at 15% of the value of each taxable transaction by a registered person, each import of goods other than an exempt import and each import of services (Proclamation No. 285/2002, art. 7(1)).
+      synonymes: [VAT]
+
+  - id: zero-rated-supply
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1341-2024, locator: "art. 8(2)(a)"}
+    references: []
+    voir_aussi: [exempt-supply, value-added-tax]
+    en:
+      terme: Zero-rated supply
+      definition: >-
+        A taxable supply charged at a rate of zero percent; it remains taxable, and a supply that is both zero-rated and exempt is treated as zero-rated only (Proclamation No. 1341/2024, art. 8(2)(a) and 9).
+      synonymes: [Zero-rated]
+
+  - id: exempt-supply
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1341-2024, locator: "art. 10"}
+    references: []
+    voir_aussi: [zero-rated-supply, value-added-tax]
+    en:
+      terme: Exempt supply
+      definition: >-
+        A supply listed in Schedule 2 of Proclamation No. 1341/2024 that is outside the value added tax (art. 10).
+      synonymes: [Exempt supplies]
+
+  - id: registration-threshold
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1341-2024, locator: "art. 12"}
+    references: []
+    voir_aussi: [value-added-tax, turnover-tax]
+    en:
+      terme: Registration threshold
+      definition: >-
+        The amount of taxable supplies over twelve months, 2,000,000 birr or another amount set by directive, above which a person must register for value added tax (Proclamation No. 1341/2024, art. 12).
+      synonymes: [Threshold]
+
+  - id: turnover-tax
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-308-2002, locator: "art. 3"}
+    references: []
+    voir_aussi: [value-added-tax, registration-threshold]
+    en:
+      terme: Turnover tax
+      definition: >-
+        Tax on the goods supplied and the services rendered by persons not registered for value added tax, levied on gross receipts (Proclamation No. 308/2002, art. 3 and 5).
+      synonymes: [Equalization turnover tax]
+
+  - id: excise-tax
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1186-2020, locator: "art. 5(1)"}
+    references: []
+    voir_aussi: [value-added-tax]
+    en:
+      terme: Excise tax
+      definition: >-
+        Tax charged on excisable goods manufactured in or imported into Ethiopia and on excisable services supplied by a licensed person, at the rates of the First Schedule (Proclamation No. 1186/2020, art. 5).
+      synonymes: []
+
+  - id: vat-withholding
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-609-2008, locator: "art. 7(5)"}
+    references: []
+    voir_aussi: [value-added-tax]
+    en:
+      terme: Withholding of value added tax
+      definition: >-
+        Payment of the tax to the Authority by the buyer instead of the seller, in the cases set by directive; since 2019 the buyer withholds 50% of the tax payable (Proclamation No. 609/2008, art. 7(5); No. 1157/2019, art. 2).
+      synonymes: [Withholding by the buyer]
+
+  - id: accounting-period
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1157-2019, locator: "art. 2(1)"}
+    references: []
+    voir_aussi: [value-added-tax]
+    en:
+      terme: Accounting period
+      definition: >-
+        The period for which a registered person accounts for value added tax: one month if its turnover reaches 70,000,000 birr, one quarter otherwise (Proclamation No. 1157/2019, art. 2(1)).
+      synonymes: []
+
+  - id: input-tax
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1341-2024, locator: "art. 2(26)"}
+    references: []
+    voir_aussi: [value-added-tax, zero-rated-supply]
+    en:
+      terme: Input tax
+      definition: >-
+        For a registered person, the value added tax payable on a creditable acquisition it makes, excluding penalties and interest (Proclamation No. 1341/2024, art. 2(26)); it gives rise to an input tax credit under art. 29.
+      synonymes: [Input VAT]
+
+  - id: psnp
+    acronyme: PSNP
+    statut: valide
+    source_definition: {ref: et-moa-pim-2014, locator: "sec. 2.1, p. 2-1"}
+    references: []
+    voir_aussi: [public-works, permanent-direct-support, woreda]
+    en:
+      terme: Productive Safety Net Programme
+      definition: >-
+        Ethiopia's rural safety net, launched in 2005, which gives food and/or cash transfers to food-insecure households in chronically food-insecure woredas (Programme Implementation Manual 2014, sec. 2.1).
+      synonymes: [PSNP]
+
+  - id: public-works
+    acronyme: PW
+    statut: valide
+    source_definition: {ref: et-moa-pim-2014, locator: "sec. 3.5, p. 3-7"}
+    references: []
+    voir_aussi: [psnp, permanent-direct-support]
+    en:
+      terme: Public works
+      definition: >-
+        Community projects on which the able-bodied adults of a household work, in exchange for the transfer, six months of the year; the member must be above 16 (Programme Implementation Manual 2014, sec. 3.5 and p. 2-1).
+      synonymes: [PW]
+
+  - id: permanent-direct-support
+    acronyme: PDS
+    statut: valide
+    source_definition: {ref: et-moa-pim-2014, locator: "sec. 3.5, p. 3-7"}
+    references: []
+    voir_aussi: [public-works, temporary-direct-support]
+    en:
+      terme: Permanent direct support
+      definition: >-
+        Unconditional transfer, paid twelve months a year, to a household with no member able to do public works (Programme Implementation Manual 2014, sec. 3.5 and p. 2-1).
+      synonymes: [PDS]
+
+  - id: temporary-direct-support
+    acronyme: TDS
+    statut: valide
+    source_definition: {ref: et-moa-pim-2014, locator: "sec. 3.5, p. 3-7"}
+    references: []
+    voir_aussi: [public-works, permanent-direct-support]
+    en:
+      terme: Temporary direct support
+      definition: >-
+        Unconditional transfer to pregnant and breastfeeding women, who move from public works until their child is one year old (Programme Implementation Manual 2014, sec. 3.5).
+      synonymes: [TDS]
+
+  - id: woreda
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-moa-pim-2014, locator: "sec. 2.1, p. 2-1"}
+    references: []
+    voir_aussi: [psnp]
+    en:
+      terme: Woreda
+      definition: >-
+        The district in which the programme operates; the chronically food-insecure woredas, where it began, are those that received food aid annually before 2005 (Programme Implementation Manual 2014, sec. 2.1).
+      synonymes: [District]
+
+  - id: wage-rate
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-moa-pim-2014, locator: "sec. 4.4.1, p. 4-5"}
+    references: []
+    voir_aussi: [psnp, cash-first]
+    en:
+      terme: Wage rate
+      definition: >-
+        The daily rate of the cash transfer, calculated from the cost of buying 3 kg of cereal and 0.8 kg of pulses a day; it varies by woreda and is adjusted annually (Programme Implementation Manual 2014, sec. 4.4.1 and p. 3-8).
+      synonymes: [Daily wage rate]
+
+  - id: household-cap
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-moa-pim-2014, locator: "p. 3-8"}
+    references: []
+    voir_aussi: [psnp, wage-rate]
+    en:
+      terme: Household cap
+      definition: >-
+        The limit on the transfer of a household: "transfers will only be provided for up to five household members" (Programme Implementation Manual 2014, p. 3-8).
+      synonymes: []
+
+  - id: cash-first
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-moa-pim-2014, locator: "sec. 4.2.1, p. 4-1"}
+    references: []
+    voir_aussi: [psnp, wage-rate]
+    en:
+      terme: Cash first
+      definition: >-
+        The principle by which the programme gives priority to cash over food as the form of the transfer (Programme Implementation Manual 2014, p. 4-1).
+      synonymes: []
+
+  - id: core-caseload
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-moa-psnp5-pim-general-2020, locator: "sec. \"Scale and Scope\""}
+    references: []
+    voir_aussi: [psnp]
+    en:
+      terme: Core caseload
+      definition: >-
+        Under the fifth phase, the 7.9 million clients of the programme in 408 woredas, as distinct from the scalable support of 3.8 million more people a year on average in response to shocks (general manual 2020, "Scale and Scope").
+      synonymes: []
+
+  - id: upsnp
+    acronyme: UPSNP
+    statut: valide
+    source_definition: {ref: wb-pad3553-upsnjp-2020, locator: "para. 9"}
+    references: []
+    voir_aussi: [psnp]
+    en:
+      terme: Urban Productive Safety Net Programme
+      definition: >-
+        The urban programme created in 2016 on the design of the rural safety net, serving over 600,000 urban poor (World Bank appraisal report, para. 9).
+      synonymes: [UPSNP]
+
+  - id: wage-board
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1156-2019, locator: "art. 55(2)"}
+    references: []
+    voir_aussi: [minimum-wage]
+    en:
+      terme: Wage Board
+      definition: >-
+        Body of representatives of the Government, employees, trade unions and other stakeholders that is to revise minimum wages periodically; its powers are left to a Council of Ministers Regulation (Labour Proclamation No. 1156/2019, art. 55(2)).
+      synonymes: []
+
+  - id: minimum-wage
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1156-2019, locator: "art. 55(2)"}
+    references: []
+    voir_aussi: [wage-board, civil-service-salary-scale]
+    en:
+      terme: Minimum wage
+      definition: >-
+        The lowest wage that may be paid to an employee; the Labour Proclamation No. 1156/2019 provides that a Wage Board revises minimum wages periodically but sets no amount (art. 55(2)).
+      synonymes: []
+
+  - id: civil-service-salary-scale
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-reg-455-2019, locator: "annex"}
+    references: []
+    voir_aussi: [base-salary, minimum-wage]
+    en:
+      terme: Civil service salary scale
+      definition: >-
+        The scale of base salaries by grade for the federal civil service, annexed to Council of Ministers Regulation No. 455/2019; grade I starts at 1,100 birr a month.
+      synonymes: [Civil servants salary scale]
+
+  - id: base-salary
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-reg-455-2019, locator: "annex"}
+    references: []
+    voir_aussi: [civil-service-salary-scale]
+    en:
+      terme: Base salary
+      definition: >-
+        The monthly salary of a grade on the federal civil service scale, rising by steps within the grade (Regulation No. 455/2019, annex).
+      synonymes: []
