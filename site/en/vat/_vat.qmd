@@ -289,7 +289,15 @@ The Council of Ministers replaced the Regulations of 2002 by the Value Added Tax
 force on its publication on [17 March 2025]{.insecable} [@et-reg-570-2025, art. 65(1) and 66, p. 18014]; the old
 Regulations still govern the accounting periods before that day [@et-reg-570-2025, art. 64(1), p. 18013]. The
 Regulation sets no rate and no threshold. It exempts, beyond the schedules of the Proclamation, the goods of its
-own Annex 1 when imported and supplied for trading in the country [@et-reg-570-2025, art. 51], and it requires
+own Annex 1 when imported and supplied for trading in the country [@et-reg-570-2025, art. 51]. That Annex lists
+twelve items: veterinary medicines; medicine sprinklers; inputs for the manufacture of medical devices and
+prescription medicines; anti-malarial vaccines, condoms and oxygen supplied to medical institutions; purchases by
+diplomatic missions, consular offices, international organizations with diplomatic status and diplomats; goods
+and equipment for defence and public safety bought by the defence, police and security institutions, subject to a
+directive of the Ministry of Finance; teff, wheat, barley, maize, sorghum, oats, rice, pulses and similar grains
+and their flours; injera, bread and milk; payments to government bodies for business licences and permits;
+agricultural mechanization goods eligible for duty exemption in the customs tariff; unprepared onions, potatoes
+and vegetables; and vitamins used to fortify food [@et-reg-570-2025, Annex I, pp. 18014-18015]. It also requires
 registered persons to use electronic fiscal devices (Part Six) within twelve months of a date to be fixed by
 directive of the Ministry of Revenue, extendable by six months at most [@et-reg-570-2025, art. 64(2)-(5),
 pp. 18013-18014].
@@ -297,8 +305,8 @@ Its Parts Eleven and Twelve specify the exemptions of the Proclamation's schedul
 financial, securities and Islamic financial services, religious services, medical facilities and services,
 education, persons employing the disabled, humanitarian aid and imports of gold by the National Bank of
 Ethiopia [@et-reg-570-2025, art. 52-62, pp. 17998-18012].
-<!-- TODO (documentaliste) : annexe 1 du règlement 570/2025 (biens exonérés, art. 51) absente de la copie MoJ
-(69 p., s'arrête à l'art. 66) : Negarit complet à trouver ; seuil de l'art. 60 (part de salariés handicapés) non lu ;
+<!-- Annexe I du 570/2025 : lue sur une copie complète de 73 p. (ethiodata.et, SHA256 cc2c475b…f588), identique à la
+copie MoJ sur les p. 1-69 (texte et métadonnées) ; usage décidé en Q159 a, PDF versé (sources PR 2, corpus/jo/reg-570-2025-complet-ethiodata.pdf). TODO : seuil de l'art. 60 (part de salariés handicapés) non lu ;
 amendement 596/2026 ;
 directives 1006/2016 (biens exonérés), 1021/2024 (électricité et eau), 1132/2026 (remboursements) : à lire avant
 de dater l'état du droit au-delà de septembre 2025. Règle de retenue par l'acheteur sous la 1341 non relevée. -->
