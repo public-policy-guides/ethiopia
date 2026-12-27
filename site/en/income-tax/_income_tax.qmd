@@ -235,6 +235,34 @@ tax-free band of 600 birr by 500 birr and fell in the 10% bracket, from 601 to 1
 or to a minimum wage; the change of the band in 2025 is set out in @sec-eit-2025.
 <!-- TODO (documentaliste) : échelles de la fonction publique postérieures à 2019 (plancher de 4 760 birr en 2024 et de 6 000 birr à partir de septembre 2025, annoncés par la presse et l'ENA, statut R) : textes d'adoption à trouver (MW-04), puis série datée du salaire de base du grade I en birr courants et constants ; échelles antérieures à 2019 (MW-03) ; lois du travail 42/1993 et 64/1975 (MW-02) pour l'absence de salaire minimum avant 2003. -->
 
+## What the tax brings {#sec-eit-revenue}
+
+The National Bank of Ethiopia does not publish the yield of the tax on employment income alone. Its table of
+general government revenue (federal and regional) gives, among income and profit taxes, a line "Personal":
+142.5 billion birr in 2023/24, against 108.2 billion in 2022/23, when business profit tax brought 156.5 billion
+and 123.4 billion [@et-nbe-ar-2023-24, Table 6.2, p. 78]. The personal line was 19.9% of tax revenue in
+2023/24 (18.2% in 2022/23) and, against GDP at current market prices [@et-nbe-ar-2023-24, Statistical Annex,
+Table 3], 1.2% of GDP in both years. These are preliminary actuals; the table does not say which schedules of the
+Income Tax Proclamation the personal line covers.
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from ppg_core.quarto import racine
+rows = list(csv.DictReader(open(racine() / "data" / "recettes-administrations.csv", encoding="utf-8")))
+def b(x): return f"{float(x) / 1000:.1f}"
+def pc(x, y): return f"{100 * float(x) / float(y):.1f}"
+print("| Year | Personal income tax | Business profit tax | Tax revenue | Personal, % of tax revenue | Personal, % of GDP |")
+print("|---|--:|--:|--:|--:|--:|")
+for r in rows:
+    print(f"| {r['annee']} | {b(r['personal'])} | {b(r['business'])} | {b(r['tax_revenue'])} "
+          f"| {pc(r['personal'], r['tax_revenue'])} | {pc(r['personal'], r['gdp'])} |")
+print()
+print(": Income taxes of general government, billion birr, preliminary actuals. "
+      "Sources: [@et-nbe-ar-2023-24, Table 6.2 and Statistical Annex, Table 3]. {#tbl-eit-revenue}")
+```
+
 ## Not covered {#sec-eit-limits}
 
 This chapter does not yet cover the schedule in force before 8 July 2002; the

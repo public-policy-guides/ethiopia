@@ -67,8 +67,8 @@ Three points stand out.
   turnover tax" on traders below the threshold and a separate excise tax, all three replacing the sales and excise
   tax of 1993 [@et-proc-308-2002, preamble, p. 2024; @et-proc-307-2002, art. 37; @et-proc-285-2002, art. 65(1)].
 
-<!-- TODO (statisticien) : poids de la TVA, de la TOT et des accises — part des recettes de l'État fédéral à
-périmètre dit, puis part du PIB par segments de base ; aucune série dans la note. -->
+- **Indirect taxes bring half of a small tax take.** In 2023/24 all levels of government collected 716 billion
+  birr of taxes, 6.1% of GDP; indirect taxes, VAT foremost, made up 52% of it (@sec-vat-revenue).
 
 The chapter follows the tax in time, from the sales tax it replaced (@sec-vat-before) to the law in force at
 the end of 2026 (@sec-vat-in-force), then turns to the turnover tax (@sec-vat-tot) and the excise tax
@@ -452,6 +452,74 @@ The new rates for vehicles and telecommunications are not identified here in an 
 en cas de discordance (Proclamation sur le Negarit, primauté de l'amharique ?) non vérifiée. -->
 <!-- TODO (documentaliste) : nouveaux taux (véhicules, télécoms) à sourcer sur le Negarit
 29th Year No. 39 complet.  -->
+
+## What the taxes bring {#sec-vat-revenue}
+
+The National Bank of Ethiopia publishes the revenue of general government (federal and regional) by broad
+component. In 2023/24 taxes brought 716.2 billion birr, against 593.2 billion in 2022/23; indirect taxes brought
+375.6 billion, 197.0 billion collected at home and 178.5 billion on imports
+[@et-nbe-ar-2023-24, Table 6.2, p. 78]. Set against GDP at current market prices
+[@et-nbe-ar-2023-24, Statistical Annex, Table 3], taxes came to 6.8% of GDP in 2022/23 and 6.1% in 2023/24, and
+indirect taxes to 3.8% and 3.2%. The Ministry of Finance prints the same 6.8% for 2022/23, and a fall from 12.7% of
+GDP in 2013/14 [@et-mof-macrofiscal-2024, Table 3.1, p. 40]. The Bank's table does not separate VAT, excise and
+turnover tax.
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from ppg_core.quarto import racine
+rows = list(csv.DictReader(open(racine() / "data" / "recettes-administrations.csv", encoding="utf-8")))
+def b(x): return f"{float(x) / 1000:.1f}"
+def pc(x, y): return f"{100 * float(x) / float(y):.1f}"
+print("| Year | Tax revenue | Indirect taxes | of which domestic | of which foreign trade "
+      "| Indirect, % of tax revenue | Tax revenue, % of GDP | Indirect, % of GDP |")
+print("|---|--:|--:|--:|--:|--:|--:|--:|")
+for r in rows:
+    print(f"| {r['annee']} | {b(r['tax_revenue'])} | {b(r['indirect_tax'])} | {b(r['domestic_indirect'])} "
+          f"| {b(r['foreign_trade'])} | {pc(r['indirect_tax'], r['tax_revenue'])} "
+          f"| {pc(r['tax_revenue'], r['gdp'])} | {pc(r['indirect_tax'], r['gdp'])} |")
+print()
+print(": Tax revenue of general government, billion birr, preliminary actuals. "
+      "Sources: [@et-nbe-ar-2023-24, Table 6.2 and Statistical Annex, Table 3]. {#tbl-vat-revenue-gg}")
+```
+
+The detail by tax comes from the federal budget. For 2024/25 (2017 E.C.), the Ministry of Finance estimated
+federal tax revenue at 705.2 billion birr, of which value added tax 297.2 billion: 55.5 billion on domestic goods,
+72.6 billion on services and 169.1 billion on imports. Excise tax brought 46.0 billion (32.3 billion on domestic
+goods, 13.7 billion on imports) and the turnover tax 0.2 billion [@et-mof-budget-efy2018, Table 3, p. 27]. VAT
+was thus 42% of federal tax revenue, more than half of it levied at the border, and excise 7%.
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from ppg_core.quarto import racine
+rows = {r["poste"]: r for r in csv.DictReader(open(racine() / "data" / "recettes-federales-efy2017.csv", encoding="utf-8"))}
+lab = {"vat_domestic_goods": "VAT on domestic goods", "vat_services": "VAT on services",
+       "vat_imports": "VAT on imports", "excise_domestic": "Excise on domestic goods",
+       "excise_imports": "Excise on imports", "turnover_tax": "Turnover tax"}
+tot = float(rows["tax_revenue"]["estimation"])
+print("| Tax | Budget | Estimate | Estimate, % of federal tax revenue |")
+print("|---|--:|--:|--:|")
+for k, l in lab.items():
+    r = rows[k]
+    print(f"| {l} | {float(r['budget']) / 1000:.1f} | {float(r['estimation']) / 1000:.1f} "
+          f"| {100 * float(r['estimation']) / tot:.1f} |")
+print(f"| Federal tax revenue | {float(rows['tax_revenue']['budget']) / 1000:.1f} | {tot / 1000:.1f} | 100.0 |")
+print()
+print(": Federal revenue from VAT, excise and turnover tax in 2024/25 (2017 E.C.), billion birr: "
+      "budget and estimate printed in the budget for 2025/26. Source: [@et-mof-budget-efy2018, Table 3, p. 27]. {#tbl-vat-revenue-fed}")
+```
+
+::: {.callout-note title="Limits of these figures"}
+- The two tables do not cover the same field: the National Bank's covers federal and regional governments, the
+  budget table the federal government only.
+- The federal figures for 2024/25 are the Ministry's estimate made for the budget of the following year, not
+  audited outturn; the budget document is in Amharic, and the labels of the table are translated here.
+- The Bank's figures are preliminary actuals ("Pre. Act"). Its report gives GDP for 2022/23 as 8,723,117
+  million birr in the Statistical Annex and 8,722,308 million in its table of indicators; the Annex is used.
+:::
 
 ## Not covered {#sec-vat-limits}
 
