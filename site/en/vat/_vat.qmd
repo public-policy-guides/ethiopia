@@ -306,7 +306,7 @@ financial, securities and Islamic financial services, religious services, medica
 education, persons employing the disabled, humanitarian aid and imports of gold by the National Bank of
 Ethiopia [@et-reg-570-2025, art. 52-62, pp. 17998-18012].
 <!-- Annexe I du 570/2025 : lue sur une copie complète de 73 p. (ethiodata.et, SHA256 cc2c475b…f588), identique à la
-copie MoJ sur les p. 1-69 (texte et métadonnées) ; usage soumis à Q159 (roadmap/decisions.yml). TODO : seuil de l'art. 60 (part de salariés handicapés) non lu ;
+copie MoJ sur les p. 1-69 (texte et métadonnées) ; usage décidé en Q159 a, PDF versé (sources PR 2, corpus/jo/reg-570-2025-complet-ethiodata.pdf). TODO : seuil de l'art. 60 (part de salariés handicapés) non lu ;
 amendement 596/2026 ;
 directives 1006/2016 (biens exonérés), 1021/2024 (électricité et eau), 1132/2026 (remboursements) : à lire avant
 de dater l'état du droit au-delà de septembre 2025. Règle de retenue par l'acheteur sous la 1341 non relevée. -->
