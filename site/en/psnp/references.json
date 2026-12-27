@@ -1,0 +1,114 @@
+[
+  {
+    "id": "et-moa-pim-2014",
+    "type": "report",
+    "title": "Productive Safety Net Programme Phase IV: Programme Implementation Manual (Version 1.0)",
+    "author": [{"literal": "Ministry of Agriculture, Federal Democratic Republic of Ethiopia"}],
+    "publisher": "Ministry of Agriculture",
+    "publisher-place": "Addis Ababa",
+    "issued": {"date-parts": [[2014, 12]]},
+    "URL": "https://srbofed.gov.et/wp-content/uploads/2019/09/PSNP-IV-Programme-Implementation-Manual-Final-14-Dec-14-1.pdf",
+    "note": "Government programme document, not a legislative text. Pages are numbered by chapter (2-1 is page 1 of chapter 2). Read on the copy hosted by the regional Bureau of Finance and Economic Development of the Somali Region."
+  },
+  {
+    "id": "et-moa-psnp5-pim-general-2020",
+    "type": "report",
+    "title": "Productive Safety Net Programme 5: Operations Manual, Volume 1, General Programme Implementation Manual",
+    "author": [{"literal": "Ministry of Agriculture, Federal Democratic Republic of Ethiopia"}],
+    "publisher": "Ministry of Agriculture",
+    "publisher-place": "Addis Ababa",
+    "issued": {"date-parts": [[2020, 12]]},
+    "URL": "https://psnpesmf.wordpress.com/wp-content/uploads/2023/12/om-general-pim-feb-2021.docx",
+    "note": "Version dated December 2020; file dated February 2021. Unpaginated: cited by section."
+  },
+  {
+    "id": "et-moa-psnp5-pim-pw-2020",
+    "type": "report",
+    "title": "Productive Safety Net Programme 5: Operations Manual, Volume 2, Public Works",
+    "author": [{"literal": "Ministry of Agriculture, Federal Democratic Republic of Ethiopia"}],
+    "publisher": "Ministry of Agriculture",
+    "publisher-place": "Addis Ababa",
+    "issued": {"date-parts": [[2020, 12]]},
+    "URL": "https://psnpesmf.wordpress.com/wp-content/uploads/2023/12/om-pw-feb-2021.docx",
+    "note": "Part of the December 2020 manual; file dated February 2021. Unpaginated: cited by section."
+  },
+  {
+    "id": "et-moa-psnp5-pim-pds-2020",
+    "type": "report",
+    "title": "Productive Safety Net Programme 5: Operations Manual, Volume 4, Permanent Direct Support",
+    "author": [{"literal": "Ministry of Agriculture, Federal Democratic Republic of Ethiopia"}],
+    "publisher": "Ministry of Agriculture",
+    "publisher-place": "Addis Ababa",
+    "issued": {"date-parts": [[2020, 12]]},
+    "URL": "https://psnpesmf.wordpress.com/wp-content/uploads/2023/12/om-pds-feb-2021-1.docx",
+    "note": "Part of the December 2020 manual; file dated February 2021. Unpaginated: cited by section."
+  },
+  {
+    "id": "et-moa-psnp5-pim-payment-2020",
+    "type": "report",
+    "title": "Productive Safety Net Programme 5: Operational Annex 2, Payments",
+    "author": [{"literal": "Ministry of Agriculture, Federal Democratic Republic of Ethiopia"}],
+    "publisher": "Ministry of Agriculture",
+    "publisher-place": "Addis Ababa",
+    "issued": {"date-parts": [[2020, 12]]},
+    "URL": "https://psnpesmf.wordpress.com/wp-content/uploads/2023/12/oa-payment-feb-2021.docx",
+    "note": "Part of the December 2020 manual; file dated February 2021. Unpaginated: cited by section."
+  },
+  {
+    "id": "et-moa-psnp5-pim-page",
+    "type": "webpage",
+    "title": "PSNP-5 PIM (presentation of the manual and list of its previous versions)",
+    "author": [{"literal": "Ministry of Agriculture, PSNP Environmental and Social Management Framework"}],
+    "URL": "https://psnpesmf.wordpress.com/psnp-5-pim/",
+    "accessed": {"date-parts": [[2026, 12, 27]]}
+  },
+  {
+    "id": "et-dpg-psnp5-summary-2021",
+    "type": "report",
+    "title": "Rural Productive Safety Net Programme 2021-2025 (PSNP 5): summary",
+    "author": [{"literal": "Development Partners Group Ethiopia"}],
+    "issued": {"date-parts": [[2021, 3]]},
+    "URL": "https://www.dpgethiopia.org/wp-content/uploads/2024/07/PSNP-5-Summary.pdf"
+  },
+  {
+    "id": "et-molsa-nspp-2014",
+    "type": "report",
+    "title": "National Social Protection Policy of Ethiopia",
+    "author": [{"literal": "Ministry of Labour and Social Affairs, Federal Democratic Republic of Ethiopia"}],
+    "issued": {"date-parts": [[2014]]},
+    "URL": "https://www.cmpethiopia.org/content/download/2676/11160/file/National%20Social%20Protection%20Policy%20of%20Ethiopia.pdf",
+    "note": "Read on a copy hosted by a third party; the document refers to 2013/14 in its introduction."
+  },
+  {
+    "id": "wb-pad3553-upsnjp-2020",
+    "type": "report",
+    "title": "Project Appraisal Document on a proposed grant to the Federal Democratic Republic of Ethiopia for an Urban Productive Safety Net and Jobs Project (Report No. PAD3553)",
+    "author": [{"literal": "International Development Association (World Bank)"}],
+    "publisher": "World Bank",
+    "publisher-place": "Washington, DC",
+    "issued": {"date-parts": [[2020, 9, 17]]},
+    "URL": "https://documents1.worldbank.org/curated/en/438581601776877012/pdf/Ethiopia-Urban-Productive-Safety-Net-and-Jobs-Project.pdf",
+    "note": "External report (project P169943)."
+  },
+  {
+    "id": "wb-projects-api-psnp-2026",
+    "type": "dataset",
+    "title": "World Bank Projects & Operations: Ethiopia safety net projects (P087707, P098093, P113220, P146883, P151712, P169943, P172479, P511478)",
+    "author": [{"literal": "World Bank"}],
+    "URL": "https://search.worldbank.org/api/v3/projects?format=json&countryshortname_exact=Ethiopia&qterm=safety+net",
+    "accessed": {"date-parts": [[2026, 12, 27]]},
+    "note": "External source: approval and closing dates of the projects financed by the International Development Association."
+  },
+  {
+    "id": "hobson-psnp-food-price-2009",
+    "type": "article-magazine",
+    "title": "The food price crisis and its impact on the Ethiopian Productive Safety Net Programme in 2008",
+    "author": [{"family": "Hobson", "given": "Matt"}],
+    "container-title": "Humanitarian Exchange",
+    "issue": "42",
+    "publisher": "Humanitarian Practice Network, Overseas Development Institute",
+    "issued": {"date-parts": [[2009, 5, 5]]},
+    "URL": "https://odihpn.org/en/publication/the-food-price-crisis-and-its-impact-on-the-ethiopian-productive-safety-net-programme-in-2008/",
+    "note": "The author wrote for Save the Children UK."
+  }
+]

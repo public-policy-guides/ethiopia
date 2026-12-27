@@ -141,5 +141,59 @@
     },
     "URL": "https://www.mofed.gov.et/media/filer_public/ff/4f/ff4f4681-0fe3-4516-8410-59fcad523b7d/200_kagabi_gebere_natzaa_yatadaragu_gabiwoce_afatsaatsame_mamariyaa_quthere_1-2011.pdf",
     "note": "Amharic only. Signed by the Minister of Finance on Megabit 20, 2011 E.C. (29 March 2019) and in force from Miyazia 1, 2011 E.C. (9 April 2019), art. 14; Gregorian dates converted. Issued under Article 65(1)(a) of Proclamation 979/2016; the Ministry of Finance also lists it as Directive No. 1/2011. Read on the Ministry of Finance PDF."
+  },
+  {
+    "id": "et-proc-377-2003",
+    "type": "legislation",
+    "title": "Labour Proclamation No. 377/2003",
+    "publisher": "Federal Negarit Gazeta No. 12",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          2,
+          26
+        ]
+      ]
+    },
+    "note": "Part Three (Wages), articles 53 to 59, pp. 2468-2470: definition of wages and payment rules; no minimum wage and no wage board. Article 171 (p. 2499): advisory board without wage-setting powers. Article 190(1) (p. 2504) repeals Labour Proclamation No. 42/1993. Read on the ICNL facsimile of the bilingual Gazette (OCR text layer).",
+    "URL": "https://www.icnl.org/wp-content/uploads/Ethiopia_16_EthiopiaLaborFeb2004.pdf"
+  },
+  {
+    "id": "et-proc-1156-2019",
+    "type": "legislation",
+    "title": "Labour Proclamation No. 1156/2019",
+    "publisher": "Federal Negarit Gazette, 25th Year No. 89",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          9,
+          5
+        ]
+      ]
+    },
+    "note": "Article 55(2), p. 11724: a Council of Ministers Regulation is to determine the powers and responsibilities of a Wage Board that will periodically revise minimum wages; no amount is fixed. Article 3(2)(e), p. 11696, excludes employees of state administration and others governed by special laws. Bilingual text; pages read on the ethiodata.et copy of the Gazette.",
+    "URL": "https://www.fao.org/faolex/results/details/en/c/LEX-FAOC204430/"
+  },
+  {
+    "id": "et-reg-455-2019",
+    "type": "legislation",
+    "title": "Council of Ministers Federal Civil Servants Position Rating, Grading and Salary Scale Regulation No. 455/2019",
+    "publisher": "Federal Negarit Gazette, 25th Year No. 93",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          10,
+          2
+        ]
+      ]
+    },
+    "note": "Annex, pp. 11862-11863: civil servants salary scale (July 2011 E.C.); grade I base salary 1,100 birr a month, ceiling 2,079 birr; grade II from 1,338 birr, grade III from 1,624 birr. Issued under Article 6(3) of the Federal Civil Servants Proclamation No. 1064/2017. Read on the Ministry of Justice facsimile.",
+    "URL": "https://justice.gov.et/am/?jet_download=cdd7fe9c0367731f086f5b2c7050700bd0faf77d"
   }
 ]
