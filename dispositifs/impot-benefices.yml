@@ -1,6 +1,6 @@
 # Dispositif « impôt sur les bénéfices d'entreprise » (Éthiopie, Schedule C, fédéral).
 # Saisi le 27/12/2026 (GUI-35) d'après les fac-similés du Federal Negarit Gazeta ; PDF hors git
-# (~/data/policy-guides-sources/ethiopia/corpus/jo, liste et SHA-256 dans corpus/provenance.csv). Aucune valeur sans
+# (~/data/policy-guides-sources/ethiopia/corpus/official-gazettes, liste et SHA-256 dans corpus/provenance.csv). Aucune valeur sans
 # lecture du texte.
 # Barème des personnes physiques : [[seuil inférieur, taux marginal]] en birr par AN (borne haute de la tranche
 # précédente, comme pour impot-revenu-salaires.yml). Constat calculé : dans les trois proclamations, les tranches

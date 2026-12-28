@@ -314,7 +314,7 @@ education, persons employing the disabled, humanitarian aid and imports of gold 
 Ethiopia [@et-reg-570-2025, art. 52-62, pp. 17998-18012].
 <!-- Annexe I du 570/2025 : lue sur une copie complète de 73 p. (ethiodata.et, SHA256 cc2c475b…f588), identique à la
 copie MoJ sur les p. 1-69 (texte et métadonnées) ; usage décidé en Q159 a, PDF versé (sources PR 2,
-corpus/jo/reg-570-2025-complet-ethiodata.pdf). TODO : seuil de l'art. 60 (part de salariés handicapés) non lu ;
+corpus/official-gazettes/reg-570-2025-complet-ethiodata.pdf). TODO : seuil de l'art. 60 (part de salariés handicapés) non lu ;
 règle de retenue par l'acheteur sous la 1341 non relevée. -->
 
 ### Registration: from the Directive of 2025 to the amendment of 2026 {#sec-vat-registration}

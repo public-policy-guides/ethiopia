@@ -1,6 +1,6 @@
 # Dispositif « taxe sur la valeur ajoutée » (Éthiopie, fédéral).
 # Saisi le 27/12/2026 d'après docs/notes/note-vat.md (statuts V seulement) ; PDF hors git
-# (~/data/policy-guides-sources/ethiopia/corpus/jo/ et mof/, SHA-256 dans corpus/provenance.csv ; versés le 27/12, Q140 a).
+# (~/data/policy-guides-sources/ethiopia/corpus/official-gazettes/ et mof/, SHA-256 dans corpus/provenance.csv ; versés le 27/12, Q140 a).
 # Taux normal : 15 % de la 285/2002 (art. 7(1)) à la 1341/2024 (art. 8(2)(b)) ; aucun amendement lu ne le change.
 # Seuil d'immatriculation : 500 000 birr (285/2002 art. 16(1)) ; 2 000 000 birr (1341/2024 art. 12(2)).
 # LACUNE : palier intermédiaire (1 000 000 birr selon la presse, R) fixé par directive (art. 16(2)) non retrouvé
@@ -94,7 +94,7 @@ etapes:
         jo: "Federal Negarit Gazette, 30th Year No. 61, Addis Ababa, 21 August 2024, p. 15979-16094"
         url: https://justice.gov.et/en/law/value-added-tax-proclamation-2/
         cle: et-proc-1341-2024
-        lecture: PDF du MoF avec annexes (116 p.), texte lu dans corpus/jo/mof-1341-2024.txt.
+        lecture: PDF du MoF avec annexes (116 p.), texte lu dans corpus/official-gazettes/mof-1341-2024.txt.
       - titre: "Directive on Registration for Value Added Tax No. 1104/2025"
         article: "art. 2-4"
         jo: "Ministry of Finance, 2 September 2025"
@@ -149,7 +149,7 @@ etapes:
         jo: "Federal Negarit Gazette, 31st Year No. 31, 17 March 2025, p. 17945-18015"
         url: https://justice.gov.et/wp-content/uploads/2026/01/ደንብ-ቁጥር-570-2017.pdf
         cle: et-reg-570-2025
-        lecture: PDF du MoJ (69 p.) ; annexe I sur la copie complète (corpus/jo/reg-570-2025-complet-ethiodata.pdf, Q159 a).
+        lecture: PDF du MoJ (69 p.) ; annexe I sur la copie complète (corpus/official-gazettes/reg-570-2025-complet-ethiodata.pdf, Q159 a).
 
   - id: dir-1132-2026
     date_effet: "2026-04-17"
@@ -185,7 +185,7 @@ etapes:
         jo: "Federal Negarit Gazette, 33rd Year No. 2, 27 October 2026, p. 20308-20312"
         url: https://justice.gov.et/en/law/federal-value-added-tax-amendment-regulation-596-2026/
         cle: et-reg-596-2026
-        lecture: PDF du MoJ (corpus/jo/moj-reg-596-2026.pdf).
+        lecture: PDF du MoJ (corpus/official-gazettes/moj-reg-596-2026.pdf).
 
 parametres:
   - id: taux_normal

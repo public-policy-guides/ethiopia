@@ -7,7 +7,7 @@ format:
 ---
 
 ::: {.objet-precis}
-Ethiopia's value added tax, income tax on employment income, pension contributions and Productive Safety Net Programme, each value dated and tied to the Proclamation, Regulation or programme manual that set it.
+Ethiopia's value added tax, income tax on employment income, pension contributions, health insurance and Productive Safety Net Programme, each value dated and tied to the Proclamation, Regulation or programme manual that set it.
 :::
 
 ## Parts
@@ -37,6 +37,10 @@ Current taxes on income, social contributions paid by employees and employers, a
 - [Pension contributions](./pension-contributions/)
 
   Employee and employer contribution rates to the public servants' and private organisation employees' pension schemes since 2022.
+
+- [Health insurance](./health-insurance/)
+
+  Social health insurance for employees and pensioners, with its 3% contributions from employee and employer since 2013, and community-based health insurance for the informal sector, with its household contribution and public subsidies, text by text since 2010.
 
 - [Productive Safety Net Programme](./psnp/)
 
