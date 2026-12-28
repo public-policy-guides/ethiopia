@@ -1,5 +1,9 @@
 <!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _health_insurance.qmd. -->
 
+---
+title: "Health insurance"
+---
+
 {{< include _health_insurance.qmd >}}
 
 {{< include _gen/overview-adjacent.md >}}
