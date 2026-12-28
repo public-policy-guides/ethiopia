@@ -1,5 +1,9 @@
 <!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _psnp.qmd. -->
 
+---
+title: "Productive Safety Net Programme"
+---
+
 {{< include _psnp.qmd >}}
 
 {{< include _gen/overview-adjacent.md >}}

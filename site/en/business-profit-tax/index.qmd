@@ -1,5 +1,9 @@
 <!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _business_profit_tax.qmd. -->
 
+---
+title: "Business profit tax"
+---
+
 {{< include _business_profit_tax.qmd >}}
 
 {{< include _gen/overview-adjacent.md >}}
