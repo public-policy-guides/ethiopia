@@ -18,8 +18,9 @@ les conventions de core (`../core/docs/conventions/`, notamment `rediger-un-chap
 
 - **Édition anglaise seule** (`structure-en.yml` ; `ppg-structure` engendre les `_quarto.yml`). Termes amhariques :
   propositions à faire relire par un locuteur, rien sans texte officiel.
-- **Dépôt GitHub privé, sans CI** : une PR se fusionne sur contrôles locaux (`uv run pytest -q`,
-  `uv run ppg-verify-all`). Pas d'entrée `carte.yml` tant que le guide n'est pas montrable.
+- **Dépôt GitHub public depuis le 28/12/2026 (Q264 a)** : site https://public-policy-guides.github.io/ethiopia/en/,
+  CI Pages (`.github/workflows/pages.yml`, engendré par `ppg-deploy install`) ; une PR se fusionne si la CI est verte.
+  Tout ce qui est poussé est public : notes de travail sous `docs/notes/` seulement (chiffré).
 - **`docs/notes/` chiffré (git-crypt)** ; un worktree sans clé se crée avec
   `git -c filter.git-crypt.smudge=cat -c filter.git-crypt.clean=cat worktree add …`.
 - **Pas de source secondaire dans le contenu public** (test `test_pas_de_source_secondaire_publique`) : on cite le
