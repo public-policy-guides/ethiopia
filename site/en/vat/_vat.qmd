@@ -67,7 +67,7 @@ Three points stand out.
   turnover tax" on traders below the threshold and a separate excise tax, all three replacing the sales and excise
   tax of 1993 [@et-proc-308-2002, preamble, p. 2024; @et-proc-307-2002, art. 37; @et-proc-285-2002, art. 65(1)].
 
-- **Indirect taxes bring half of a small tax take.** In 2023/24 all levels of government collected 716 billion
+Indirect taxes bring half of a small tax take. In 2023/24 all levels of government collected 716 billion
   birr of taxes, 6.1% of GDP; indirect taxes, VAT foremost, made up 52% of it (@sec-vat-revenue).
 
 The chapter follows the tax in time, from the sales tax it replaced (@sec-vat-before) to the law in force at
@@ -184,7 +184,7 @@ Article 16(1) is not among the provisions amended.
 the buyer », fiche MoJ, non lue) ; amendes de l'art. 53 non dépouillées ; pagination de la 609/2008. -->
 
 **Between 2008 and 2019**, the Proclamation of 2002 applied as amended in 2008, with the buyer withholding the
-whole tax in the cases set by directive.
+whole tax in the cases set by directive [@et-proc-609-2008, art. 7(5)].
 
 ### 2019: accounting periods, half withholding and capital goods (Proclamation 1157/2019) {#sec-vat-1157}
 
@@ -284,7 +284,7 @@ the texts read here. Most of its items reappear in the Annex of the Regulation o
 
 Schedule 2 of the Proclamation of 2024 exempts electricity and water up to a monthly ceiling set by directive. The
 Directive No. 1021/2024 of the Ministry of Finance, dated on its cover [5 September 2024](#r-vat-dir-2024-water)
-(30 Nehasse 2016 E.C.), sets it for domestic use at "Monthly electricity consumption up to 200 kWh" and "Monthly
+(30 Nehassie 2016 E.C.), sets it for domestic use at "Monthly electricity consumption up to 200 kWh" and "Monthly
 water consumption up to 15 cubic meters (excluding bottled water)" [@et-dir-1021-2024, art. 2(1)]; producers and
 transmitters of electricity collect the tax on electricity supplied in bulk [@et-dir-1021-2024, art. 2(2)].
 <!-- Écart : fiche MoJ mise en ligne le 20/08/2024, couverture datée du 30 Nehasse 2016 (05/09/2024) ; corps
@@ -306,7 +306,7 @@ and their flours; injera, bread and milk; payments to government bodies for busi
 agricultural mechanization goods eligible for duty exemption in the customs tariff; unprepared onions, potatoes
 and vegetables; and vitamins used to fortify food [@et-reg-570-2025, Annex I, pp. 18014-18015]. It also requires
 registered persons to use electronic fiscal devices (Part Six) within twelve months of a date to be fixed by
-directive of the Ministry of Revenue, extendable by six months at most [@et-reg-570-2025, art. 64(2)-(5),
+directive of the Ministry of Revenues, extendable by six months at most [@et-reg-570-2025, art. 64(2)-(5),
 pp. 18013-18014].
 Its Parts Eleven and Twelve specify the exemptions of the Proclamation's schedules: residential premises,
 financial, securities and Islamic financial services, religious services, medical facilities and services,
@@ -401,7 +401,7 @@ procedure: the name of the tax authority, the filing of returns and payment, and
 The Income Tax (Amendment) Proclamation No. 1395/2025 repealed the Turnover Tax Proclamation
 [@et-proc-1395-2025, art. 2(39), p. 19179]. The amendment applies to income derived from [8 July 2025](#r-tot-2025),
 and the repealed Proclamation continues to apply to the preceding tax year [@et-proc-1395-2025, art. 3-4,
-p. 19180]. In its place, businesses below the threshold of category A, an annual turnover of 2,000,000 birr, pay a
+p. 19180]. In its place, businesses below the threshold of category A, an annual turnover of 2,000,000 birr (category B), pay a
 tax on their gross sales under the income tax, unless they are registered for value added tax; that tax is set out
 in the business profit tax volume.
 <!-- TODO (documentaliste) : fin de la 611/2008 non lue (confirmer que les taux 2 %/10 % sont inchangés) ;
@@ -546,7 +546,7 @@ only for the points cited; the procedural directives (fiscal invoices, withholdi
 | [13 August 2019]{.insecable} []{#r-vat-2019} | step | VAT (Amendment) Proclamation No. 1157/2019, art. 2 [@et-proc-1157-2019] | Withholding of the whole tax → 50%; monthly or quarterly periods; credit for capital goods |
 | [13 February 2020]{.insecable} []{#r-excise-2020} | break | Excise Tax Proclamation No. 1186/2020, art. 10, 43-45 [@et-proc-1186-2020] | Proclamation 307/2002 → new excise law; rates adjustable by directive |
 | [12 November 2020]{.insecable} []{#r-excise-2020-amend} | adjustment | Excise Tax (Amendment) Proclamation No. 1229/2020, art. 2 [@et-proc-1229-2020] | Manufacturing without licence allowed until 9 March 2021 |
-| [27 April 2023]{.insecable} (published [15 September 2023]{.insecable}) []{#r-excise-2023} | step | Excise Tax (Amendment) Proclamation No. 1287/2023, art. 2 [@et-proc-1287-2023] | Definitions of new and used vehicles; rate in force when liability arises; exemptions by Second Schedule only |
+| [27 April 2023]{.insecable} (Amharic text; published [15 September 2023]{.insecable}) []{#r-excise-2023} | step | Excise Tax (Amendment) Proclamation No. 1287/2023, art. 2 [@et-proc-1287-2023] | Definitions of new and used vehicles; rate in force when liability arises; exemptions by Second Schedule only |
 | [20 June 2024]{.insecable} []{#r-vat-dir-2024} | adjustment | Directive No. 1006/2024, art. 2-3 and Annex [@et-dir-1006-2024] | Exemptions by directive rewritten: cereals, agricultural inputs, injera, bread, milk, leased capital goods, nets, condoms; others withdrawn |
 | 2024 (published [21 August 2024]{.insecable}) []{#r-vat-2024} | break | Value Added Tax Proclamation No. 1341/2024, art. 8-12, 73-75 [@et-proc-1341-2024] | Threshold 500,000 → 2,000,000 birr; schedules of zero-rated and exempt supplies; repeal of 285/2002 |
 | [5 September 2024]{.insecable} []{#r-vat-dir-2024-water} | adjustment | Directive No. 1021/2024, art. 2 [@et-dir-1021-2024] | Domestic electricity exempt up to 200 kWh and water up to 15 m³ a month |

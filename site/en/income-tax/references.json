@@ -216,5 +216,41 @@
     },
     "URL": "https://nbe.gov.et/wp-content/uploads/2025/06/Annual-Report-2023-2024.pdf",
     "note": "Table 6.2, Summary of General Government Revenue by Component (preliminary actuals); Statistical Annex, Table 3, GDP at current prices (source: Ministry of Planning and Development)."
+  },
+  {
+    "id": "et-proc-608-2008",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Proclamation No. 608/2008",
+    "publisher": "Federal Negarit Gazeta, 15th Year No. 15",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          1,
+          9
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-608-2001.pdf",
+    "note": "Bilingual facsimile, pp. 4429-4439. Amends art. 2, 23, 51, 53-55, 66-67, 87, 91, 97, 99, 112-114 of Proclamation 286/2002; not art. 10-13."
+  },
+  {
+    "id": "et-proc-693-2010",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Proclamation No. 693/2010",
+    "publisher": "Federal Negarit Gazeta, 17th Year No. 3",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          12,
+          1
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2010/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-693-2003.pdf",
+    "note": "Bilingual facsimile, pp. 5670-5672. Art. 2(1)-(2) (windfall profit), art. 3 (entry into force on publication)."
   }
 ]

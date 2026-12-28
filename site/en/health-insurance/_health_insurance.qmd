@@ -14,7 +14,7 @@ subsidies. This chapter gives the rates and rules each text sets, and ties them 
 
 | | Social health insurance | Community-based health insurance |
 |---|---|---|
-| Who | Employees of employers with at least ten employees, and pensioners | Members of the informal sector |
+| Who | Employees of public offices, public enterprises and other employers of at least ten employees, and pensioners | Members of the informal sector |
 | Unit | The employee or pensioner and his family | The household, renewed each year |
 | Contribution | 3% of gross salary from the employee and 3% from the employer; 1% of the pension from the pensioner and 1% from the government | An annual amount set by the national Council, by level of income |
 | Public money | The government's 1% for pensioners | A general subsidy of 25% of the total annual contribution; a targeted subsidy for indigents |
@@ -56,7 +56,7 @@ The Social Health Insurance Scheme Council of Ministers Regulation No. 271/2012,
 
 : Social health insurance contribution rates from 8 July 2013 (Regulation 271/2012, art. 4) {#tbl-health-rates}
 
-The employer, or the social security agency for pensioners, transfers the contributions within one month,
+The employer, or the Social Security Agency for pensioners, transfers the contributions within one month,
 and a late transfer bears a fine of 2% of the amount not transferred for each month of delay
 [@et-reg-271-2012, art. 4(3)-(4)]. The rates may be raised or lowered on a study by the Agency if they
 prove insufficient or excessive [@et-reg-271-2012, art. 4(6)]. At 3%, the employee's contribution is
@@ -102,12 +102,13 @@ the Ethiopian Health Insurance Service, and the contribution for an additional f
 be less than one-fifth (1/5) of the contribution determined for the basic family"
 [@et-reg-535-2023, art. 9]. Enrolment and renewal take place within the period from Meskerem 1 to
 Yekatit 30 of the Ethiopian calendar, roughly mid-September to early March, and the federal government
-transfers the general subsidy to the regions between Hamle 1 and Nehassie 30, in July and August
+transfers the general subsidy to the regions between Hamle 1 and Nehassie 30, from early July to early September
 [@et-reg-535-2023, art. 8(1), 12(6)]. A co-payment may apply only to outpatient care at the primary level,
 from a date the Council decides; indigents, emergencies and patients who follow the referral system are
 exempt [@et-reg-535-2023, art. 15].
 
-Directive No. 1092/2025 of the Ethiopian Health Insurance Service adds that contributions follow "the
+Directive No. 1092/2025 of the Ethiopian Health Insurance Service, in force on its registration by the
+Ministry of Justice on a date not established here [@et-dir-1092-2025, art. 28], adds that contributions follow "the
 sliding-scale contribution schedule approved by the Council", designed to classify households by their
 ability to pay, and are paid in a lump sum at registration, with a registration fee set by each region
 [@et-dir-1092-2025, art. 6(1)-(5)]. The targeted subsidy of each region must "fully cover the
@@ -119,5 +120,4 @@ index" [@et-dir-1092-2025, art. 6(7)].
 The texts read for this guide do not publish the amounts of the community-based contribution: they leave
 them to the Council's sliding-scale schedule, which is not among them. The chapter documents the law as
 published and does not describe how far, and from when, the social health insurance contributions have
-been collected in practice, nor any arrangement for that purpose that the Ministry of Justice has not
-published. Nor does it say how the contributions are treated by the tax on employment income.
+been collected in practice, nor any implementing rule that the Ministry of Justice has not published. Nor does it say how the contributions are treated by the tax on employment income.

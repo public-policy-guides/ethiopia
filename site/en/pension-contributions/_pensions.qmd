@@ -12,7 +12,7 @@ article.
 ## Overview {#sec-pen-overview}
 
 On 18 March 2022 two Proclamations, published the same day in the [Federal Negarit Gazette](#g-negarit-gazeta), replaced the
-pension laws of 2011 and their 2015 amendments. Each comes into force on its publication
+pension laws of 2011 and their 2015 amendments [@et-proc-1267-2022; @et-proc-1268-2022, art. 62]. Each comes into force on its publication
 [@et-proc-1267-2022, art. 64; @et-proc-1268-2022, art. 63]. Contributions are a share of the salary,
 split between the employer and the employee (@tbl-pen-rates).
 
@@ -31,7 +31,7 @@ publication [@et-proc-345-2003, art. 56], and repealed the pension laws of 1963 
 art. 55]. It set up a Civil Service Fund and a Military and Police Service Fund. To the first, the
 employer paid 6% of the salary and the public servant 4% [@et-proc-345-2003, art. 5]; to the second, the
 employer paid 16% and the member of the defence force or the police 4% [@et-proc-345-2003, art. 6]. Its
-amendments of 2004 and 2009 left these rates unchanged, and it was repealed by Proclamation 714/2011
+amendments of 2004 and 2009 left these rates unchanged [@et-proc-424-2004, art. 2; @et-proc-633-2009], and it was repealed by Proclamation 714/2011
 [@et-proc-714-2011, art. 62].
 
 ## 2011–2022: Proclamations 714/2011 and 715/2011 {#sec-pen-2011}
@@ -69,7 +69,8 @@ effective date of the 2011 Proclamations. ^a^ Private organisations: from 8 July
 
 Both Proclamations exempted from tax the "pension contributions collected" by the funds, the benefits
 paid and the income of their investments [@et-proc-714-2011, art. 58; @et-proc-715-2011, art. 56]. They
-were amended in July 2015 by Proclamations 907/2015 and 908/2015, which left the rates unchanged.
+were amended in July 2015 by Proclamations 907/2015 and 908/2015, which left the rates unchanged [@et-proc-907-2015;
+@et-proc-908-2015].
 
 ## Public servants: Proclamation 1267/2022 {#sec-pen-public}
 

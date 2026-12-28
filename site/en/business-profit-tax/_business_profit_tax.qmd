@@ -32,7 +32,7 @@ on a progressive schedule, whose brackets are, in each of the three Proclamation
 of the tax on employment income multiplied by twelve. And the smaller businesses are taxed on a simplified basis:
 on a presumptive income or, since 2025, on their gross sales.
 
-Three texts broke the rules, and one amendment added a tax alongside them (@tbl-bpt-texts).
+Three Proclamations broke the rules, and an amendment of 2010 added a tax on windfall profit alongside them (@tbl-bpt-texts).
 
 | From | Text | Rate for bodies | Individuals: tax-free up to (birr a year), top rate | Smaller businesses |
 |---|---|---|---|---|
@@ -57,8 +57,7 @@ from [8 July 2002](#r-bpt-2002) [@et-proc-286-2002, art. 120]. The taxable busin
 The Proclamation left the categories of taxpayers to a regulation [@et-proc-286-2002, art. 2(16)]. The Council of
 Ministers' Regulations No. 78/2002 placed in category A every company and any other business with an annual
 turnover of 500,000 birr or more; in category B, any other business with an annual turnover above 100,000 birr;
-and in category C the rest, whose turnover the tax authority estimated at up to 100,000 birr (the English text
-prints "1000,000", with "one hundred thousand Birr" in words). The Minister of Finance could raise or lower these
+and in category C the rest, whose turnover the tax authority estimated at up to 100,000 birr^[The English text prints the amount as "1000,000" and in words as "one hundred thousand Birr".]. The Minister of Finance could raise or lower these
 amounts by directive [@et-reg-78-2002, art. 18]. Category C taxpayers paid on a standard assessment rather than on
 accounts [@et-reg-78-2002, art. 21].
 

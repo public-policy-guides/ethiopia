@@ -121,5 +121,77 @@
     },
     "note": "Published in the Federal Negarit Gazeta on 8 June 2003 and in force that day (Article 56). Articles 5 and 6 (p. 2211) set the contribution rates. Amended by Proclamations 424/2004 and 633/2009, which do not touch Articles 5 and 6; repealed by Proclamation 714/2011 (Article 62). Read on the Ministry of Justice facsimile (scan).",
     "URL": "https://justice.gov.et/en/law/public-servants-pensions-proclamation/"
+  },
+  {
+    "id": "et-proc-424-2004",
+    "type": "legislation",
+    "title": "Public Servants' Pension (Amendment) Proclamation No. 424/2004",
+    "publisher": "Federal Negarit Gazeta, 11th Year No. 9",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          10,
+          28
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-424-1997.pdf",
+    "note": "Bilingual facsimile, pp. 2937-2938. Amends art. 13, 17 and 30 of Proclamation 345/2003; contribution rates (art. 5-6) unchanged."
+  },
+  {
+    "id": "et-proc-633-2009",
+    "type": "legislation",
+    "title": "Public Servants' Pensions (As Amended) Proclamation No. 633/2009",
+    "publisher": "Federal Negarit Gazeta, 15th Year No. 40",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          6,
+          30
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-633-2001.pdf",
+    "note": "Bilingual facsimile, p. 4736 and following. Amends art. 13 of Proclamation 345/2003; contribution rates unchanged."
+  },
+  {
+    "id": "et-proc-907-2015",
+    "type": "legislation",
+    "title": "Public Servants' Pension (Amendment) Proclamation No. 907/2015",
+    "publisher": "Federal Negarit Gazeta, 21st Year No. 61",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          7,
+          10
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-907-2007.pdf",
+    "note": "Bilingual facsimile, p. 8286 and following. Contribution rates of Proclamation 714/2011 unchanged."
+  },
+  {
+    "id": "et-proc-908-2015",
+    "type": "legislation",
+    "title": "Private Organization Employees' Pension (Amendment) Proclamation No. 908/2015",
+    "publisher": "Federal Negarit Gazeta, 21st Year No. 62",
+    "publisher-place": "Addis Ababa",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          7,
+          10
+        ]
+      ]
+    },
+    "URL": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-908-2007.pdf",
+    "note": "Bilingual facsimile, p. 8294 and following. Contribution rates of Proclamation 715/2011 unchanged."
   }
 ]

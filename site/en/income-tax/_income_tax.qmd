@@ -42,7 +42,7 @@ from 10% above 150 birr to 35% above 5,000 birr [@et-proc-286-2002, art. 11]. Al
 Nehassie and Pagumen was aggregated and treated as that of one month [@et-proc-286-2002, art. 10(2)],
 and the employer's pension contributions were exempt up to 15% of the monthly salary
 [@et-proc-286-2002, art. 13(b)]. The two amendments found for the period, Proclamations 608/2008 and
-693/2010, did not touch articles 10 to 13: the schedule stayed unchanged for fourteen years.
+693/2010, did not touch articles 10 to 13 [@et-proc-608-2008; @et-proc-693-2010]: the schedule stayed unchanged for fourteen years.
 
 ## 2016–2025: Proclamation 979/2016 and its seven brackets {#sec-eit-2016}
 
@@ -53,7 +53,7 @@ fell under the new schedule. The schedule had seven brackets, from a tax-free fi
 top rate of 35% above 10,900 birr [@et-proc-979-2016, art. 11].
 
 The Ministry of Justice publishes this Proclamation in Amharic only; the English text quoted here was read
-on a facsimile of the bilingual Gazette held by a private mirror. The Council of Ministers Federal Income Tax Regulation
+on a facsimile of the bilingual Gazette kept in a private online collection. The Council of Ministers Federal Income Tax Regulation
 No. 410/2017, which implements the Proclamation, also applies "on income derived as of 8th day of July,
 2016" [@et-reg-410-2017, art. 71]. It sets the fringe benefits included in employment income and how
 they are valued, and caps the tax on them: "the aggregate tax liability on fringe benefits shall under
@@ -105,7 +105,8 @@ issued by the Minister": the transport allowance, the hardship allowance, travel
 payments, and free food in mining, manufacturing and agriculture [@et-proc-979-2016, art. 65(1)(a)]. The
 Minister of Finance set those limits in Directive No. 200/2013, signed on 29 March 2019 and in force from
 9 April 2019; it replaced two earlier directives of the Ethiopian Revenues and Customs Authority,
-Nos. 21/2001 and 102/2007 [@et-dir-200-2013, art. 13–14]. The directive is published in Amharic only;
+Nos. 21/2001 and 102/2007 [@et-dir-200-2013, art. 13–14]. The number, 200/2013, is the one printed on the directive;
+its year does not follow the date of signature. The directive is published in Amharic only;
 the summary below is a reading of that text. Its "salary" is the pay of the job grade, excluding
 allowances and benefits [@et-dir-200-2013, art. 3(a)], and any amount paid above a limit is taxed
 [@et-dir-200-2013, art. 11] (@tbl-eit-allowances).
