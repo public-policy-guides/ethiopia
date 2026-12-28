@@ -17,8 +17,8 @@ site:
   bibliography:
   - references.json
   - ../references.json
-  objet: Ethiopia's value added tax, income tax on employment income, pension contributions, health insurance and Productive Safety
-    Net Programme, each value dated and tied to the Proclamation, Regulation or programme manual that set it.
+  objet: Ethiopia's value added tax, income tax on employment income, business profit tax, pension contributions, health
+    insurance and Productive Safety Net Programme, each value dated and tied to the Proclamation, Regulation or programme manual that set it.
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
   volume_mono_chapitre: entree

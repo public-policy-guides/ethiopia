@@ -89,6 +89,7 @@ etapes:
         lecture: PDF officiel du MoJ (couche texte), colonne anglaise extraite (pdftotext), le 27/12/2026.
 
   - id: dir-1092-2025
+    periode: "2025 (date d'enregistrement par le MoJ non relevée)"
     regime: assurance maladie communautaire
     nature: >
       Community-Based Health Insurance Directive No. 1092/2025 (EHIS) : cotisation selon le barème dégressif
