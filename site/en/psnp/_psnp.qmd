@@ -10,7 +10,7 @@ households in the districts ([woredas](#g-woreda)) that are chronically short of
 on community projects when the household has a member able to work, and without any condition for
 twelve months when it has none. This chapter follows
 the programme from the drought of 2002/2003 that led to it, through its launch in 2005 and its
-successive phases, to the rules in force under the fifth phase.
+successive phases, to the rules of the fifth phase, the latest whose manuals were read.
 
 No Act of Parliament, Proclamation or regulation establishes the programme. Its rules are set by the
 Ministry of Agriculture in a *Programme Implementation Manual*, rewritten at each phase: the manual of
@@ -46,7 +46,7 @@ The programme has had four turning points, each marked by a new manual (@tbl-psn
 |---|---|---|---|
 | 2005; manual of December 2004 | "to break the cycle of emergency appeals" [@et-moa-pim-2014, sec. 2.1, p. 2-1] | annual emergency appeals → a multi-year safety net in the chronically food-insecure woredas | [public works](#g-public-works) and direct support; transfers from January to June |
 | 2010; manual of May 2010 (third phase) | an "increasing shift from food to cash transfers" [@et-moa-pim-2014, p. 2-2] | highland regions → Afar and Somali added | Household Asset Building Programme alongside the safety net |
-| July 2015 (EFY 2008); manual of December 2014 (fourth phase) | "transfers will only be provided for up to five household members" [@et-moa-pim-2014, p. 3-8] | basket raised to 15 kg of cereals and 4 kg of pulses a month [@et-moa-pim-2014, sec. 2.7, p. 2-7] | twelve months of transfers for permanent direct support; [household cap](#g-household-cap) of five |
+| July 2015 (EFY 2008); manual of December 2014 (fourth phase) | "transfers will only be provided for up to five household members" [@et-moa-pim-2014, p. 3-8] | basket of 15 kg of cereals and 4 kg of pulses a month [@et-moa-pim-2014, sec. 2.7, p. 2-7] | twelve months of transfers for permanent direct support; [household cap](#g-household-cap) of five |
 | 2021; manuals of December 2020 (fifth phase) | "equivalent to 15 kg of wheat per month" [@et-moa-psnp5-pim-payment-2020, sec. 2.2] | cereals and pulses → wheat; fixed caseload → a [core caseload](#g-core-caseload) and shock-responsive scale-up | wage rate revised each year on the consumer price index; full retargeting every four years |
 
 : The turning points of the Productive Safety Net Programme, 2005–2025 {#tbl-psnp-ruptures}
@@ -266,7 +266,7 @@ rules are summarised in @tbl-psnp-now.
 
 | Rule | Public works | Permanent direct support | Source |
 |---|---|---|---|
-| Standard of the transfer<br>(per client and per month) | 15 kg of wheat or its price | 15 kg of wheat or its price | [@et-moa-psnp5-pim-payment-2020, sec. 2.2] |
+| Standard of the transfer<br>(per client and per month;<br>16.95 kg food basket in NGO woredas) | 15 kg of wheat or its price | 15 kg of wheat or its price | [@et-moa-psnp5-pim-payment-2020, sec. 2.2] |
 | Days per client<br>(per month) | 5, worked; at most 15 per household | 5, unconditional | [@et-moa-psnp5-pim-pw-2020; @et-moa-psnp5-pim-pds-2020] |
 | Duration<br>(months a year) | 6 | 12 | [@et-moa-psnp5-pim-payment-2020] |
 | Revision of the wage rate | yearly, on the consumer price index, before June | same | [@et-moa-psnp5-pim-payment-2020, sec. 2.2] |
