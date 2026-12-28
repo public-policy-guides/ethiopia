@@ -1,0 +1,139 @@
+# Dispositif « assurance maladie » (Éthiopie) : assurance maladie sociale (salariés, pensionnés) et assurance
+# maladie communautaire (secteur informel).
+# Saisi le 28/12/2026 (GUI-36) d'après les fac-similés publiés par le Ministry of Justice ; PDF hors git
+# (~/data/policy-guides-sources/ethiopia/corpus/official-gazettes, liste et SHA-256 dans corpus/provenance.csv).
+# Règlement 271/2012 : scan sans couche texte ; colonne anglaise des p. 6643-6645 passée à l'OCR (tesseract,
+# moj-reg-271-2012.ocr.txt), p. 6641-6642 lues à l'œil, le 27/12/2026 ; numéros d'articles relus sur l'OCR.
+# Mise en œuvre effective de l'assurance sociale (dates de premier prélèvement, éventuel taux d'employeur
+# public différent) : non documentée par un texte publié par le MoJ — à chercher (backlog GUI-36).
+# Montants de la cotisation communautaire : barème dégressif (« sliding-scale ») du Conseil national, non publié.
+
+id: assurance-maladie
+titre: Assurance maladie (sociale et communautaire)
+etapes:
+  - id: proc-690-2010
+    date_effet: "2011-08-19"
+    regime: assurance maladie sociale
+    nature: >
+      Social Health Insurance Proclamation No. 690/2010 : régime des salariés (employeurs publics et employeurs
+      d'au moins dix salariés ; ancienneté de trois mois ; hors forces de défense) et des pensionnés (art. 2, 5) ;
+      cotisations salarié et employeur au même pourcentage du salaire, cotisation supplémentaire de l'État pour
+      les pensionnés, montants renvoyés à un règlement (art. 9). En vigueur un an après la publication du
+      19/08/2010 (art. 12) : date d'effet CALCULÉE.
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Social Health Insurance Proclamation No. 690/2010"
+        article: "art. 2, 5, 7, 9, 11 et 12"
+        jo: "Federal Negarit Gazeta, 16th Year No. 50, Addis Ababa, 19 August 2010, p. 5494-5499"
+        url: https://justice.gov.et/en/law/social-health-insurance-proclamation/
+        lecture: PDF officiel du MoJ (couche texte), colonne anglaise extraite (pdftotext), le 27/12/2026.
+
+  - id: reg-271-2012
+    date_effet: "2013-07-08"
+    regime: assurance maladie sociale
+    nature: >
+      Social Health Insurance Scheme Council of Ministers Regulation No. 271/2012 : salarié 3 % et employeur 3 %
+      du salaire brut ; pensionné 1 % et État 1 % de la pension (art. 4(1)-(2)) ; versement sous un mois,
+      pénalité de 2 % par mois de retard (art. 4(3)-(4)) ; panier de soins et exclusions (art. 3) ; 50 % à la
+      charge du bénéficiaire hors filière de recours (art. 5) ; ticket modérateur de 5 % en soins externes
+      (art. 8(1)). En vigueur le 8 juillet 2013 (art. 11).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Social Health Insurance Scheme Council of Ministers Regulation No. 271/2012"
+        article: "art. 3, 4, 5, 8 et 11"
+        jo: "Federal Negarit Gazeta, 19th Year No. 3, Addis Ababa, 28 November 2012, p. 6641-6645"
+        url: https://justice.gov.et/en/law/social-health-insurance-scheme-council-of-ministers-regulation-council-of-ministers-regulation-no-271-2012/
+        lecture: scan MoJ ; OCR de la colonne anglaise (p. 6643-6645) et lecture à l'œil (p. 6641-6642), le 27/12/2026.
+
+  - id: proc-1273-2022
+    date_effet: "2022-08-09"
+    regime: assurance maladie communautaire
+    nature: >
+      Community Based Health Insurance Proclamation No. 1273/2022 : secteur informel, adhésion obligatoire par
+      ménage, renouvelée chaque année (art. 2(2), 13, 14) ; cotisation annuelle de la famille de base et
+      supplément par membre additionnel (art. 15(2)) ; subvention générale fédérale de 25 % de la cotisation
+      annuelle totale (art. 15(3)-(4)) ; subvention ciblée des indigents par la région ou la woreda (art. 15(5)) ;
+      montant fixé chaque année par le Conseil national (art. 11(2)) ; fonds de réserve de 5 % (art. 6). En
+      vigueur à la publication (art. 33).
+    rupture: true
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Community Based Health Insurance Proclamation No. 1273/2022"
+        article: "art. 2, 6, 11, 13-15 et 33"
+        jo: "Federal Negarit Gazette, 28th Year No. 47, Addis Ababa, 9 August 2022, p. 14401-14419"
+        url: https://justice.gov.et/en/law/community-based-health-insurance-proclamation/
+        lecture: PDF officiel du MoJ (couche texte), colonne anglaise extraite (pdftotext), le 27/12/2026.
+
+  - id: reg-535-2023
+    date_effet: "2023-05-09"
+    regime: assurance maladie communautaire
+    nature: >
+      Community-Based Health Insurance Council of Ministers Regulation No. 535/2023 : cotisation fixée par le
+      Conseil ; membre additionnel au moins 1/5 de la cotisation de la famille de base (art. 9) ; adhésion entre
+      Meskerem 1 et Yekatit 30 (art. 8(1)) ; subvention générale versée entre Hamle 1 et Nehassie 30
+      (art. 12(6)) ; ticket modérateur en soins externes de premier niveau seulement, sur décision du Conseil
+      (art. 15). En vigueur à la publication (art. 20).
+    rupture: false
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: "Community-Based Health Insurance Council of Ministers Regulation No. 535/2023"
+        article: "art. 8, 9, 12, 15 et 20"
+        jo: "Federal Negarit Gazette, 29th Year No. 22, Addis Ababa, 9 May 2023, p. 14748 et suiv."
+        url: https://justice.gov.et/en/law/community-based-health-insurance-council-of-ministers-regulation-council-of-ministers-regulation-no-535-2023/
+        lecture: PDF officiel du MoJ (couche texte), colonne anglaise extraite (pdftotext), le 27/12/2026.
+
+  - id: dir-1092-2025
+    regime: assurance maladie communautaire
+    nature: >
+      Community-Based Health Insurance Directive No. 1092/2025 (EHIS) : cotisation selon le barème dégressif
+      approuvé par le Conseil, payée en une fois à l'inscription, droit d'inscription fixé par la région ;
+      subvention ciblée couvrant entièrement les indigents d'après l'indice régional de pauvreté (art. 6). En
+      vigueur à l'enregistrement par le MoJ (art. 28) : date non relevée.
+    rupture: false
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Community-Based Health Insurance Directive No. 1092/2025"
+        article: "art. 6 et 28"
+        url: https://justice.gov.et/en/directives/community-based-health-insurance-directive-1092-2025/
+        lecture: version anglaise publiée par le MoJ (couche texte), le 27/12/2026.
+
+parametres:
+  - id: taux_salarie_shi
+    type: valeur
+    libelle: Cotisation du salarié à l'assurance maladie sociale
+    champ: salaire brut mensuel
+    unite: taux
+    datation: paie
+    valeurs:
+      "2013-07-08": 0.03
+  - id: taux_employeur_shi
+    type: valeur
+    libelle: Cotisation de l'employeur à l'assurance maladie sociale
+    champ: salaire brut mensuel du salarié
+    unite: taux
+    datation: paie
+    valeurs:
+      "2013-07-08": 0.03
+  - id: taux_pensionne_shi
+    type: valeur
+    libelle: Cotisation du pensionné (et part égale de l'État) à l'assurance maladie sociale
+    champ: pension mensuelle
+    unite: taux
+    datation: paie
+    valeurs:
+      "2013-07-08": 0.01
+  - id: part_subvention_generale_cbhi
+    type: valeur
+    libelle: Subvention générale fédérale à l'assurance maladie communautaire
+    champ: cotisation annuelle totale
+    unite: taux
+    datation: effet
+    valeurs:
+      "2022-08-09": 0.25

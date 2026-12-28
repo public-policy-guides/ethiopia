@@ -17,7 +17,7 @@ site:
   bibliography:
   - references.json
   - ../references.json
-  objet: Ethiopia's value added tax, income tax on employment income, pension contributions and Productive Safety
+  objet: Ethiopia's value added tax, income tax on employment income, pension contributions, health insurance and Productive Safety
     Net Programme, each value dated and tied to the Proclamation, Regulation or programme manual that set it.
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
@@ -83,7 +83,21 @@ parties:
     - _glossaire.qmd
     adjacent_topics:
     - {topic: Income tax on employment income, volume: income-tax}
+    - {topic: Health insurance, volume: health-insurance}
     - {topic: Productive Safety Net Programme, volume: psnp}
+  - slug: health-insurance
+    titre: Health insurance
+    resume: Social health insurance for employees and pensioners, with its 3% contributions from employee and
+      employer since 2013, and community-based health insurance for the informal sector, with its household
+      contribution and public subsidies, text by text since 2010.
+    chapitres:
+    - index.qmd
+    - _health_insurance.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Pension contributions, volume: pension-contributions}
+    - {topic: Income tax on employment income, volume: income-tax}
   - slug: psnp
     titre: Productive Safety Net Programme
     resume: The rural safety net launched in 2005, its public works and permanent direct support, and the transfer

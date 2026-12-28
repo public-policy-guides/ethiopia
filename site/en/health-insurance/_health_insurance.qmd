@@ -1,0 +1,123 @@
+# Health insurance {#sec-health}
+
+<!-- Deux régimes : assurance maladie sociale des salariés et pensionnés (690/2010, règl. 271/2012) et
+assurance maladie communautaire du secteur informel (1273/2022, règl. 535/2023, directive 1092/2025).
+Chaque valeur est reliée à un texte : voir dispositifs/assurance-maladie.yml. -->
+
+Ethiopian law sets up two health insurance schemes. [Social health insurance](#g-social-health-insurance)
+covers employees and pensioners and is financed by contributions levied on salaries and pensions.
+[Community-based health insurance](#g-community-based-health-insurance) covers the informal sector, that is
+everyone else, and is financed by an annual contribution paid by each household and matched by public
+subsidies. This chapter gives the rates and rules each text sets, and ties them to their articles.
+
+## Overview {#sec-health-overview}
+
+| | Social health insurance | Community-based health insurance |
+|---|---|---|
+| Who | Employees of employers with at least ten employees, and pensioners | Members of the informal sector |
+| Unit | The employee or pensioner and his family | The household, renewed each year |
+| Contribution | 3% of gross salary from the employee and 3% from the employer; 1% of the pension from the pensioner and 1% from the government | An annual amount set by the national Council, by level of income |
+| Public money | The government's 1% for pensioners | A general subsidy of 25% of the total annual contribution; a targeted subsidy for indigents |
+| Texts | Proclamation 690/2010; Regulation 271/2012 | Proclamation 1273/2022; Regulation 535/2023; Directive 1092/2025 |
+
+: The two health insurance schemes in the texts in force {#tbl-health-overview}
+
+## Social health insurance: Proclamation 690/2010 {#sec-health-shi}
+
+The Social Health Insurance Proclamation No. 690/2010 was published in the
+[Federal Negarit Gazeta](#g-negarit-gazeta) on 19 August 2010 and came into force "a year after its
+publication" [@et-proc-690-2010, art. 12]. It establishes a social health insurance scheme whose members
+are employees and pensioners [@et-proc-690-2010, art. 3, 5(1)]. An employer is "a public office, a public
+enterprise or any person that employs at least ten employees", and an employee is any employee with "a
+three month and above period of service", including public officials, judges, prosecutors, members of the
+police and of Parliament, but not the members of the Defence Forces [@et-proc-690-2010, art. 2(1)-(2)].
+A pensioner is anyone receiving a monthly pension from the Social Security Agency, survivors included
+[@et-proc-690-2010, art. 2(3)]. The beneficiaries are the members and their families: spouse, children
+under 18 and children over 18 unable to sustain themselves [@et-proc-690-2010, art. 2(8)-(10), 7(1)].
+
+The Proclamation leaves the amount of contributions to a regulation, with one rule: "an employee and
+employer shall make equal percentage contributions based on the salary of the employee". The government
+contributes in addition for pensioners [@et-proc-690-2010, art. 9(1)-(2)]. The employer withholds the
+employee's contribution from the monthly salary and transfers it with its own, and the Social Security
+Agency does the same for pensioners with the government's share [@et-proc-690-2010, art. 9(3)-(4)]. A
+pensioner re-employed without giving up his pension counts as an employee [@et-proc-690-2010, art. 9(5)].
+Medical benefits granted under collective agreements, and those of police health institutions, are left
+untouched [@et-proc-690-2010, art. 11(2)].
+
+## Contribution rates: Regulation 271/2012 {#sec-health-rates}
+
+The Social Health Insurance Scheme Council of Ministers Regulation No. 271/2012, published on 28 November
+2012, came into force on 8 July 2013, the first day of an Ethiopian fiscal year [@et-reg-271-2012, art. 11]. It sets the contributions as follows [@et-reg-271-2012, art. 4(1)-(2)]:
+
+| Member | Member's share | Matching share | Base |
+|---|---|---|---|
+| Employee | 3% | 3% (employer) | Gross salary |
+| Pensioner | 1% | 1% (government) | Pension |
+
+: Social health insurance contribution rates from 8 July 2013 (Regulation 271/2012, art. 4) {#tbl-health-rates}
+
+The employer, or the social security agency for pensioners, transfers the contributions within one month,
+and a late transfer bears a fine of 2% of the amount not transferred for each month of delay
+[@et-reg-271-2012, art. 4(3)-(4)]. The rates may be raised or lowered on a study by the Agency if they
+prove insufficient or excessive [@et-reg-271-2012, art. 4(6)]. At 3%, the employee's contribution is
+60 birr on a monthly wage of 2,000 birr, 150 birr on 5,000 and 300 birr on 10,000; the employer pays the
+same amount.
+
+The health service package covers outpatient and inpatient care, delivery, surgery, diagnostic tests and
+generic drugs on the Agency's list, in health facilities under contract with the Agency. It excludes,
+among others, treatment abroad, cosmetic surgery, organ transplants, dialysis except for acute renal
+failure, glasses and hearing aids, in vitro fertilisation and occupational and traffic injuries covered by
+other laws [@et-reg-271-2012, art. 3]. A beneficiary who by-passes the referral system, except in an
+emergency, pays 50% of the medical expense [@et-reg-271-2012, art. 5], and outpatient care bears a
+co-payment of 5% [@et-reg-271-2012, art. 8(1)].
+
+## Community-based health insurance: Proclamation 1273/2022 {#sec-health-cbhi}
+
+The Community Based Health Insurance Proclamation No. 1273/2022 came into force on its publication, on
+9 August 2022 [@et-proc-1273-2022, art. 33]. It applies to the informal sector, defined as the people whose
+livelihood depends on agriculture, pastoralism, small and micro-enterprises, those with no income and the
+unemployed, and "anyone not covered under Social Health Insurance" [@et-proc-1273-2022, art. 2(2), 3].
+"Every member of the informal sector shall be a member" of the scheme; membership is at the household
+level, registered by the household head, and may also be individual [@et-proc-1273-2022, art. 13].
+Registration is valid for one year and is renewed once a year, during two consecutive months set by the
+region [@et-proc-1273-2022, art. 14].
+
+Members pay an annual contribution for the core family, the spouse and children, and an additional fee
+for other dependants living in the household [@et-proc-1273-2022, art. 2(6)-(10), 15(2)]. The contribution
+"shall be covered by the member and the Government in the form of a General Subsidy", and the
+[general subsidy](#g-general-subsidy) is "25 Percent of the total annual contribution"
+[@et-proc-1273-2022, art. 15(3)-(4)]. The contribution of [indigents](#g-indigent), households the
+woreda finds unable to pay, is covered by a [targeted subsidy](#g-targeted-subsidy) from the region or the
+woreda [@et-proc-1273-2022, art. 2(11), 2(18), 15(5)]. The amount "may vary with income level and between
+urban and rural settings" [@et-proc-1273-2022, art. 15(6)]; it is set each year by the National
+Community-Based Health Insurance Council, which also decides the co-payment and the benefit package
+[@et-proc-1273-2022, art. 11(2)]. A reserve fund of 5% of the total membership contribution covers
+deficits [@et-proc-1273-2022, art. 6, 20].
+
+## Rules of application: Regulation 535/2023 and Directive 1092/2025 {#sec-health-cbhi-rules}
+
+The Community-Based Health Insurance Council of Ministers Regulation No. 535/2023 came into force on its
+publication, on 9 May 2023 [@et-reg-535-2023, art. 20]. The Council sets the contribution on a study by
+the Ethiopian Health Insurance Service, and the contribution for an additional family member "shall not
+be less than one-fifth (1/5) of the contribution determined for the basic family"
+[@et-reg-535-2023, art. 9]. Enrolment and renewal take place within the period from Meskerem 1 to
+Yekatit 30 of the Ethiopian calendar, roughly mid-September to early March, and the federal government
+transfers the general subsidy to the regions between Hamle 1 and Nehassie 30, in July and August
+[@et-reg-535-2023, art. 8(1), 12(6)]. A co-payment may apply only to outpatient care at the primary level,
+from a date the Council decides; indigents, emergencies and patients who follow the referral system are
+exempt [@et-reg-535-2023, art. 15].
+
+Directive No. 1092/2025 of the Ethiopian Health Insurance Service adds that contributions follow "the
+sliding-scale contribution schedule approved by the Council", designed to classify households by their
+ability to pay, and are paid in a lump sum at registration, with a registration fee set by each region
+[@et-dir-1092-2025, art. 6(1)-(5)]. The targeted subsidy of each region must "fully cover the
+contributions of the indigent segment of the society based on the nationally determined regional poverty
+index" [@et-dir-1092-2025, art. 6(7)].
+
+## Not covered {#sec-health-limits}
+
+The texts read for this guide do not publish the amounts of the community-based contribution: they leave
+them to the Council's sliding-scale schedule, which is not among them. The chapter documents the law as
+published and does not describe how far, and from when, the social health insurance contributions have
+been collected in practice, nor any arrangement for that purpose that the Ministry of Justice has not
+published. Nor does it say how the contributions are treated by the tax on employment income.
