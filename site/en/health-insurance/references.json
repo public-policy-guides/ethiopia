@@ -80,12 +80,14 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2025,
+          6,
+          11
         ]
       ]
     },
     "URL": "https://justice.gov.et/en/directives/community-based-health-insurance-directive-1092-2025/",
-    "note": "English version published by the Ministry of Justice (Directive No. 1092/2017 E.C.). Art. 6 (membership contribution), 28 (effective on registration by the Ministry of Justice)."
+    "note": "English version published by the Ministry of Justice (Directive No. 1092/2017 E.C.), whose register dates it 11 June 2025 (Sene 4, 2017 E.C. on the Amharic page; consulted 29 December 2026). Art. 6 (membership contribution), 28 (effective on registration by the Ministry of Justice)."
   },
   {
     "id": "et-proc-1395-2025",

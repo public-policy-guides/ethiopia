@@ -105,8 +105,10 @@ issued by the Minister": the transport allowance, the hardship allowance, travel
 payments, and free food in mining, manufacturing and agriculture [@et-proc-979-2016, art. 65(1)(a)]. The
 Minister of Finance set those limits in Directive No. 200/2013, signed on 29 March 2019 and in force from
 9 April 2019; it replaced two earlier directives of the Ethiopian Revenues and Customs Authority,
-Nos. 21/2001 and 102/2007 [@et-dir-200-2013, art. 13–14]. The number, 200/2013, is the one printed on the directive;
-its year does not follow the date of signature. The directive is published in Amharic only;
+Nos. 21/2001 and 102/2007 [@et-dir-200-2013, art. 13–14]. The number, 200/2013, is the one printed on the directive
+and the one under which the Ministry of Justice registers it; that register gives the same "/2013" suffix to
+directives dated from 2008 to 2019, so the suffix is a label of the register's series, not the year of the
+directive [@et-dir-200-2013]. The directive is published in Amharic only;
 the summary below is a reading of that text. Its "salary" is the pay of the job grade, excluding
 allowances and benefits [@et-dir-200-2013, art. 3(a)], and any amount paid above a limit is taxed
 [@et-dir-200-2013, art. 11] (@tbl-eit-allowances).
