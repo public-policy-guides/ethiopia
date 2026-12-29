@@ -14,15 +14,11 @@ Ethiopia's value added tax, income tax on employment income, business profit tax
 
 ::: {.sommaire-parties}
 
-### III. Generation and allocation of primary income {#partie-1}
+### III. [Value added tax](./vat/) {#partie-1}
 
 [Generation and allocation of primary income accounts]{.etiquette-compte}
 
-Taxes on products, levied on sales and imports of goods and services.
-
-- [Value added tax](./vat/)
-
-  The VAT Proclamation of 2002, its standard rate and registration threshold, the turnover tax for small businesses and excise duties, Proclamation by Proclamation to the VAT Proclamation of 2024.
+The VAT Proclamation of 2002, its standard rate and registration threshold, the turnover tax for small businesses and excise duties, Proclamation by Proclamation to the VAT Proclamation of 2024.
 
 ### IV. Secondary distribution of income {#partie-2}
 
@@ -32,7 +28,7 @@ Current taxes on income, social contributions paid by employees and employers, a
 
 - [Income tax on employment income](./income-tax/)
 
-  The monthly schedule withheld by employers (Schedule A), Proclamation by Proclamation since 2016.
+  The monthly schedule withheld by employers (Schedule A), Proclamation by Proclamation since 2002.
 
 - [Business profit tax](./business-profit-tax/)
 
@@ -40,7 +36,7 @@ Current taxes on income, social contributions paid by employees and employers, a
 
 - [Pension contributions](./pension-contributions/)
 
-  Employee and employer contribution rates to the public servants' and private organisation employees' pension schemes since 2022.
+  Employee and employer contribution rates to the public servants' and private organisation employees' pension schemes since 2003.
 
 - [Health insurance](./health-insurance/)
 
@@ -57,5 +53,6 @@ Current taxes on income, social contributions paid by employees and employers, a
 ::: {.pages-generales}
 
 - [How this guide is verified](verification.html)
+- [About this guide](about.html)
 
 :::
