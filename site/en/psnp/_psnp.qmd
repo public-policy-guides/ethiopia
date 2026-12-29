@@ -28,7 +28,7 @@ is itself the manual of the fourth [@et-moa-pim-2014, p. 2-2]. The fifth phase c
 [@et-dpg-psnp5-summary-2021, p. 1]. The manual does not date the boundary between the first and the
 second phase.
 
-**Years.** The Ethiopian financial year (EFY) opens on 8 July of the Gregorian calendar; EFY 2008, in
+**Years.** The Ethiopian fiscal year (EFY, "Ethiopian Financial Year" in the manuals) opens on 8 July of the Gregorian calendar; EFY 2008, in
 which the fourth phase begins, opened in July 2015. The manuals of the fifth phase are dated December
 2020, although the files that carry them are dated February 2021; they are cited by section, as they
 have no page numbers.
@@ -133,7 +133,7 @@ au PIM de janvier 2010. -->
 
 ## 2010–2015: the third phase {#sec-psnp-phase3}
 
-**Between the first phases and the third**, the Ministry issued an addendum to the manual in January
+**Between 2008 and May 2010**, the Ministry issued an addendum to the manual in January
 2010 and a manual "for Phase III" dated May 2010 [@et-moa-psnp5-pim-page]. The third phase extended the
 programme to two new regions, Somali and Afar, and marked an "increasing
 shift from food to cash transfers" [@et-moa-pim-2014, pp. 2-1, 2-2]. The Other Food Security Programme
@@ -225,7 +225,7 @@ en 2015 ; taux non révisé en 2018 ; ~225 birr par versement en 2021) restent �
 
 ## Since 2021: the fifth phase {#sec-psnp-phase5}
 
-**Between the fourth phase and the fifth**, the Ministry rewrote its manual, in December 2020, as a set
+**Between July 2015 and December 2020**, the programme ran on the manual of the fourth phase; the Ministry then rewrote it, in December 2020, as a set
 of operations manuals and annexes; the general manual describes itself as "the sixth major version of
 the PIM since the initiation of the PSNP in 2005" [@et-moa-psnp5-pim-page]. The fifth phase runs from
 2021 to 2025 [@et-dpg-psnp5-summary-2021, p. 1]. The World Bank approved its project in support of
@@ -239,14 +239,19 @@ index "before June each year" [@et-moa-psnp5-pim-payment-2020, sec. 2.2].
 
 The rules of work and of duration are largely carried over. On public works, "the public works
 conditionality is 5 days per person per month for a maximum of 15 days per month in all households",
-and each individual works at least five days; clients engaged in the livelihoods activities of the
+and each individual works at least five days; as in the fourth phase, the 15 days are a cap per worker, not per
+household: "each able-bodied member can only work for a maximum of 15 days in a month"
+[@et-moa-psnp5-pim-pw-2020, sec. "Calculation of benefits"]; clients engaged in the livelihoods activities of the
 programme work four days instead of five from their second year
 [@et-moa-psnp5-pim-pw-2020, sec. "Labour rules"]. In permanent direct support, "each client receives
 the equivalent of 5 days at the existing daily wage rate"; the number of clients equals the size of the
 household, at the discretion of the Kebele Food Security Task Force [@et-moa-psnp5-pim-pds-2020, sec. "Calculation of benefits"]. "PW
 clients … and TDS clients … receive six months support per year. PDS clients … receive twelve months
 support" [@et-moa-psnp5-pim-payment-2020, sec. "Timing and Duration of Support"]. Households are
-retargeted in full every four years [@et-moa-psnp5-pim-pw-2020, sec. "Entry and exit"].
+retargeted in full every four years [@et-moa-psnp5-pim-pw-2020, sec. "Entry and exit"]. The cap of five
+members is no longer absolute: "full family targeting", beyond "the previous limit of five, can be applied at the
+region's discretion", the core caseload staying unchanged, so that fewer households are covered
+[@et-moa-psnp5-pim-pw-2020, sec. "Calculation of benefits"].
 
 <!-- TODO (documentaliste) : plafond de cinq membres par ménage sous la phase 5 — non lu dans les manuels
 général, PW et PDS ; à chercher dans les annexes Targeting et Payment. -->
@@ -267,7 +272,7 @@ rules are summarised in @tbl-psnp-now.
 | Rule | Public works | Permanent direct support | Source |
 |---|---|---|---|
 | Standard of the transfer<br>(per client and per month;<br>16.95 kg food basket in NGO woredas) | 15 kg of wheat or its price | 15 kg of wheat or its price | [@et-moa-psnp5-pim-payment-2020, sec. 2.2] |
-| Days per client<br>(per month) | 5, worked; at most 15 per household | 5, unconditional | [@et-moa-psnp5-pim-pw-2020; @et-moa-psnp5-pim-pds-2020] |
+| Days per client<br>(per month) | 5, worked; at most 15 per able-bodied member | 5, unconditional | [@et-moa-psnp5-pim-pw-2020; @et-moa-psnp5-pim-pds-2020] |
 | Duration<br>(months a year) | 6 | 12 | [@et-moa-psnp5-pim-payment-2020] |
 | Revision of the wage rate | yearly, on the consumer price index, before June | same | [@et-moa-psnp5-pim-payment-2020, sec. 2.2] |
 
