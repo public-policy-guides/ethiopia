@@ -1,0 +1,22 @@
+---
+title: "About this guide"
+---
+
+## What the guide covers
+
+The guide follows Ethiopia's value added tax, income tax on employment income, business profit tax, pension
+contributions, health insurance and Productive Safety Net Programme. Each rate, threshold or amount is dated and tied
+to the Proclamation, Regulation or Directive that set it, or to the programme manual for the safety net.
+
+## The sources
+
+Laws are cited by their number and their publication in the *Federal Negarit Gazette*, mostly from the facsimiles
+published by the Ministry of Justice. Dates are converted from the Ethiopian calendar; the Ethiopian fiscal year opens
+on 8 July. Texts published in Amharic only are summarised from that text, and the page says so. How each value is
+checked is set out in [How this guide is verified](verification.html).
+
+## How the guide is written
+
+This guide is written and programmed with the help of artificial intelligence agents, under the direction of its
+author. Figures and legal references point to kept sources. Texts not yet reviewed by a person are marked as first
+drafts.
