@@ -1,12 +1,20 @@
 ---
 title: "About this guide"
+subtitle: "What it is, how to cite it, how to contribute"
+format:
+  html:
+    include-in-header: _socle_accueil.html
 ---
 
-## What the guide covers
+## What this guide is
 
-The guide follows Ethiopia's value added tax, income tax on employment income, business profit tax, pension
-contributions, health insurance and Productive Safety Net Programme. Each rate, threshold or amount is dated and tied
-to the Proclamation, Regulation or Directive that set it, or to the programme manual for the safety net.
+*Ethiopia policy guide* follows Ethiopia's value added tax, income tax on employment income, business profit tax,
+pension contributions, health insurance and Productive Safety Net Programme. Each rate, threshold or amount is dated
+and tied to the Proclamation, Regulation or Directive that set it, or to the programme manual for the safety net.
+It is read online, in English.
+
+It is a work in progress: some volumes are complete, others are still drafts. No value and no date
+is retained without a verified source, and an empty cell marks what remains to be established.
 
 ## The sources
 
@@ -15,8 +23,37 @@ published by the Ministry of Justice. Dates are converted from the Ethiopian cal
 on 8 July. Texts published in Amharic only are summarised from that text, and the page says so. How each value is
 checked is set out in [How this guide is verified](verification.html).
 
-## How the guide is written
+## How to contribute
+
+This guide improves through those who know the ground. **No technical skill is needed.** Comments
+are filed as issues on the repository's [tracker](https://github.com/public-policy-guides/ethiopia/issues):
+this requires a free account on GitHub, the site that hosts the project.
+
+- **Report an error**: a value, a date, a text miscited or misdated, an inaccurate rule. Give the
+  page concerned and, if possible, the authoritative text.
+- **Suggest a document**: any published document that contains data or sheds light on the history
+  of a scheme and is not in the *Federal Negarit Gazette* — statistical yearbooks and bulletins, activity
+  reports and financial statements, circulars and instructions, studies, reports, theses and
+  dissertations. It is enough to say that it exists and where it can be found.
+
+All the comments already filed can be read on the same
+[tracker](https://github.com/public-policy-guides/ethiopia/issues).
+Comments can be written in English.
+
+## Writing and artificial intelligence
 
 This guide is written and programmed with the help of artificial intelligence agents, under the direction of its
 author. Figures and legal references point to kept sources. Texts not yet reviewed by a person are marked as first
-drafts.
+drafts. See the [AI use policy](https://github.com/public-policy-guides/core/blob/main/docs/conventions/politique-ia.md).
+
+## Licence and citation
+
+The text, tables and figures of this guide are made available under the terms of the
+[Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+licence (CC BY-SA 4.0): you may reproduce, distribute and adapt them, provided that you credit the
+author and distribute your adaptations under the same licence. The official texts quoted remain
+subject to their own terms.
+
+To cite this guide:
+
+> *Ethiopia policy guide*, <https://public-policy-guides.github.io/ethiopia/>, accessed [date].
