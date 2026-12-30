@@ -26,3 +26,9 @@ manifestes = ["structure-en.yml"]
 [verifier]
 editorial_bloquant = true
 working_notes_blocking = true
+
+# Modèle de microsimulation du pays (lot B, core#455) : openfisca-ethiopia, publié sur PyPI (OpenFisca-Ethiopia).
+[modele]
+systeme = "openfisca_ethiopia:CountryTaxBenefitSystem"
+distribution = "openfisca-ethiopia"
+depot = "../../openfisca-ethiopia"
