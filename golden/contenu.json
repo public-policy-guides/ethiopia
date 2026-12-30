@@ -1,0 +1,371 @@
+{
+ "format": 2,
+ "n_pages": 22,
+ "pages": {
+  "en/about.html": {
+   "empreinte": "9a844539c8cb7de38d61cf6d1ef2d21721784444",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "0c5c02d7bf5411964b3b019f5fbd5c796525dceb",
+   "figures": 0,
+   "mots_prose": 427,
+   "n_cellules": 0,
+   "titres": [
+    "About this guide",
+    "What this guide is",
+    "The sources",
+    "How to contribute",
+    "Writing and artificial intelligence",
+    "Licence and citation"
+   ]
+  },
+  "en/business-profit-tax/_business_profit_tax.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/business-profit-tax/_glossaire.html": {
+   "empreinte": "b714049cc54557386781c5426434a124d7aa26fa",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "b8bf50aeaa326e083ee0f8210ba47bf0fab7699a",
+   "figures": 0,
+   "mots_prose": 197,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Category of taxpayer",
+    "Minimum alternative tax (MAT)",
+    "Schedule C"
+   ]
+  },
+  "en/business-profit-tax/index.html": {
+   "empreinte": "e9e8c847ca76ce468ef31c7e8ee922abfa137978",
+   "empreinte_cellules": "9ec846ab10e5e65b3567edb114eacb3251867da5",
+   "empreinte_titres": "ea5216575d20c69cb60ba44947a2065f6198234f",
+   "figures": 0,
+   "mots_prose": 1898,
+   "n_cellules": 108,
+   "titres": [
+    "Table of contents",
+    "Business profit tax",
+    "1 Business profit tax",
+    "1.1 Overview",
+    "1.2 2002–2016: Proclamation 286/2002",
+    "1.3 2016–2025: Proclamation 979/2016",
+    "1.4 Since 2025: Proclamation 1395/2025 and the minimum alternative tax",
+    "1.5 Schedules for individuals",
+    "1.6 What the tax brings",
+    "1.7 Not covered",
+    "1.8 Related topics"
+   ]
+  },
+  "en/health-insurance/_glossaire.html": {
+   "empreinte": "16f3ae1493801c064fb7c13a1ac8a05726c8e729",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "5751dfaf105febf97af8f62711e90ad7fdf231f7",
+   "figures": 0,
+   "mots_prose": 304,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Community-based health insurance (CBHI)",
+    "Federal Negarit Gazette",
+    "General subsidy",
+    "Indigent",
+    "Social health insurance (SHI)",
+    "Targeted subsidy"
+   ]
+  },
+  "en/health-insurance/_health_insurance.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/health-insurance/index.html": {
+   "empreinte": "ebed7a4b6ee594df28396e6b38613c0fe52315fd",
+   "empreinte_cellules": "59ed6794320c1fb967aacc41e7a683e3abbd788c",
+   "empreinte_titres": "12d18ae0f65f16c00b2981722b5f67b404ab2ed7",
+   "figures": 0,
+   "mots_prose": 1457,
+   "n_cellules": 35,
+   "titres": [
+    "Table of contents",
+    "Health insurance",
+    "1 Health insurance",
+    "1.1 Overview",
+    "1.2 Social health insurance: Proclamation 690/2010",
+    "1.3 Contribution rates: Regulation 271/2012",
+    "1.4 Community-based health insurance: Proclamation 1273/2022",
+    "1.5 Rules of application: Regulation 535/2023 and Directive 1092/2025",
+    "1.6 Not covered",
+    "1.7 Related topics"
+   ]
+  },
+  "en/income-tax/_glossaire.html": {
+   "empreinte": "bf04a845d9d52f887ade87e6aef54c3ad6d5aff9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7a4f065bc0992feaa6db29c9a6105703769074b2",
+   "figures": 0,
+   "mots_prose": 463,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Base salary",
+    "Civil service salary scale",
+    "Exempt income",
+    "Federal Negarit Gazette",
+    "Minimum wage",
+    "Pagumen",
+    "Per diem",
+    "Schedule A",
+    "Wage Board"
+   ]
+  },
+  "en/income-tax/_income_tax.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/income-tax/index.html": {
+   "empreinte": "0a35e8e50d113b84d22d0ab7df52a082d41ecf67",
+   "empreinte_cellules": "0ea1fbf1476a0a2e7a15b1ad19887638360ec0d1",
+   "empreinte_titres": "e67aad552cf300e0eccf868b568c004e0deb8739",
+   "figures": 0,
+   "mots_prose": 2701,
+   "n_cellules": 171,
+   "titres": [
+    "Table of contents",
+    "Income tax on employment income",
+    "1 Income tax on employment income",
+    "1.1 Overview",
+    "1.2 2002–2016: Proclamation 286/2002",
+    "1.3 2016–2025: Proclamation 979/2016 and its seven brackets",
+    "1.4 Since 2025: Proclamation 1395/2025 and a tax-free band of 2,000 birr",
+    "1.5 What the change means for a monthly wage",
+    "1.6 Exempt allowances: Directive No. 200/2013",
+    "1.7 Fringe benefits: Regulation 410/2017",
+    "1.8 The employee's pension contribution and the tax base",
+    "1.9 Wage floors",
+    "1.10 What the tax brings",
+    "1.11 Not covered",
+    "1.12 Related topics"
+   ]
+  },
+  "en/index.html": {
+   "empreinte": "2e66d0a6a06a6571f42669f809970b7ebd9c893c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3bce60bae123044d253163b2252aed140a714136",
+   "figures": 0,
+   "mots_prose": 249,
+   "n_cellules": 0,
+   "titres": [
+    "Ethiopia policy guide",
+    "Parts",
+    "III. Value added tax",
+    "IV. Secondary distribution of income",
+    "Other pages"
+   ]
+  },
+  "en/pension-contributions/_glossaire.html": {
+   "empreinte": "4f5070b70df04226618ef63a9475871421ec9c0a",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "d931b5c6ad54a314b53ac7e295194b15e231f6f9",
+   "figures": 0,
+   "mots_prose": 93,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Federal Negarit Gazette",
+    "Pension fund"
+   ]
+  },
+  "en/pension-contributions/_pensions.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/pension-contributions/index.html": {
+   "empreinte": "077d83225b7b1840bdad04cbe8a12900412ec99d",
+   "empreinte_cellules": "ea6c1d290fc1b27100136e4381c331049f21bef8",
+   "empreinte_titres": "588798047b95bc5ecac6e702c477c89ea777cb8a",
+   "figures": 0,
+   "mots_prose": 1375,
+   "n_cellules": 52,
+   "titres": [
+    "Table of contents",
+    "Pension contributions",
+    "1 Pension contributions",
+    "1.1 Overview",
+    "1.2 2003–2011: public servants under Proclamation 345/2003",
+    "1.3 2011–2022: Proclamations 714/2011 and 715/2011",
+    "1.4 Since 2022: Proclamations 1267/2022 and 1268/2022",
+    "1.5 What the rates mean for a monthly wage",
+    "1.6 Employer contributions and the income tax",
+    "1.7 Not covered",
+    "1.8 Related topics"
+   ]
+  },
+  "en/psnp/_glossaire.html": {
+   "empreinte": "650afe2bf3c0603fa0f1ac41a027aabb8aa0c8d9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "bf577e1ba1ac244825edc506151c1e971e328d6d",
+   "figures": 0,
+   "mots_prose": 575,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Cash first",
+    "Core caseload",
+    "Household cap",
+    "Permanent direct support (PDS)",
+    "Productive Safety Net Programme (PSNP)",
+    "Public works (PW)",
+    "Temporary direct support (TDS)",
+    "Urban Productive Safety Net Programme (UPSNP)",
+    "Wage rate",
+    "Woreda"
+   ]
+  },
+  "en/psnp/_psnp.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/psnp/index.html": {
+   "empreinte": "81cdcaaedec9b5a98ca4423e976270ae0b47d597",
+   "empreinte_cellules": "2ffcd8152a49b146011e55635c27e811649b0902",
+   "empreinte_titres": "835e385dbcab0958842d6f4742d65cf21ffed04e",
+   "figures": 0,
+   "mots_prose": 3759,
+   "n_cellules": 121,
+   "titres": [
+    "Table of contents",
+    "Productive Safety Net Programme",
+    "1 Productive Safety Net Programme",
+    "1.1 Overview",
+    "1.2 Before the programme: drought and emergency appeals",
+    "1.3 2005–2009: launch and first phases",
+    "1.4 2010–2015: the third phase",
+    "1.5 From July 2015: the fourth phase and the computation of the transfer",
+    "1.5.1 Who is covered",
+    "1.5.2 Public works and permanent direct support",
+    "1.5.3 The transfer: a basket of food and its price in birr",
+    "1.6 Since 2021: the fifth phase",
+    "1.7 The programme at the end of 2026",
+    "1.8 The programme within social protection policy",
+    "1.9 The urban programme",
+    "1.10 Beneficiaries over time",
+    "1.11 Not covered",
+    "1.12 Related topics"
+   ]
+  },
+  "en/vat/_glossaire.html": {
+   "empreinte": "146c3a0049a584ceb72abe6f6012f7e7f2604867",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "1cef1d0fb786e8cbd3d5ed8ea21e5fb666a5a480",
+   "figures": 0,
+   "mots_prose": 446,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Accounting period",
+    "Excise tax",
+    "Exempt supply",
+    "Registration threshold",
+    "Turnover tax",
+    "Value added tax (VAT)",
+    "Withholding of value added tax",
+    "Zero-rated supply"
+   ]
+  },
+  "en/vat/_vat.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/vat/index.html": {
+   "empreinte": "b26b687e141e47779105468193036b59079646d7",
+   "empreinte_cellules": "bc5eaf9b864ba35c2445a1b236b46eefb56c364a",
+   "empreinte_titres": "65d7d307ece16b8d6650bdc62d567a363167926a",
+   "figures": 0,
+   "mots_prose": 5798,
+   "n_cellules": 193,
+   "titres": [
+    "Table of contents",
+    "Value added tax",
+    "1 Value added tax",
+    "1.1 Overview",
+    "1.2 Before 2003: the sales and excise tax",
+    "1.3 2002-2003: the reform",
+    "1.3.1 The Value Added Tax Proclamation No. 285/2002",
+    "1.3.2 From one tax to three",
+    "1.4 Between 2003 and 2024: two amending Proclamations",
+    "1.4.1 2008: withholding by the buyer (Proclamation 609/2008)",
+    "1.4.2 2019: accounting periods, half withholding and capital goods (Proclamation 1157/2019)",
+    "1.4.3 The threshold between 2003 and 2024",
+    "1.5 2024: the Value Added Tax Proclamation No. 1341/2024",
+    "1.6 The law in force at the end of 2026",
+    "1.6.1 Exemptions set by directive in 2024",
+    "1.6.2 The Regulation of 2025",
+    "1.6.3 Registration: from the Directive of 2025 to the amendment of 2026",
+    "1.6.4 Refunds",
+    "1.7 The turnover tax",
+    "1.8 The excise tax",
+    "1.8.1 2020: the Excise Tax Proclamation No. 1186/2020",
+    "1.8.2 2023: vehicles, telecommunications and privileged imports (Proclamation 1287/2023)",
+    "1.9 What the taxes bring",
+    "1.10 Not covered",
+    "1.11 Related topics"
+   ]
+  },
+  "en/verification.html": {
+   "empreinte": "14d61cde8fa9bf2235ecf86df8262812ada20bc5",
+   "empreinte_cellules": "3de75c4a748865be8c44f5d88f334b0c3aad5e4c",
+   "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 21,
+   "titres": [
+    "How this guide is verified"
+   ]
+  },
+  "index.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 6,
+   "n_cellules": 0,
+   "titres": []
+  }
+ }
+}
