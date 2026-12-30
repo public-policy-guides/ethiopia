@@ -47,7 +47,7 @@
    "empreinte_cellules": "9ec846ab10e5e65b3567edb114eacb3251867da5",
    "empreinte_titres": "ea5216575d20c69cb60ba44947a2065f6198234f",
    "figures": 0,
-   "mots_prose": 1922,
+   "mots_prose": 1914,
    "n_cellules": 108,
    "titres": [
     "Table of contents",
@@ -95,7 +95,7 @@
    "empreinte_cellules": "59ed6794320c1fb967aacc41e7a683e3abbd788c",
    "empreinte_titres": "12d18ae0f65f16c00b2981722b5f67b404ab2ed7",
    "figures": 0,
-   "mots_prose": 1481,
+   "mots_prose": 1473,
    "n_cellules": 35,
    "titres": [
     "Table of contents",
@@ -145,7 +145,7 @@
    "empreinte_cellules": "0ea1fbf1476a0a2e7a15b1ad19887638360ec0d1",
    "empreinte_titres": "e67aad552cf300e0eccf868b568c004e0deb8739",
    "figures": 0,
-   "mots_prose": 2725,
+   "mots_prose": 2717,
    "n_cellules": 171,
    "titres": [
     "Table of contents",
@@ -208,7 +208,7 @@
    "empreinte_cellules": "ea6c1d290fc1b27100136e4381c331049f21bef8",
    "empreinte_titres": "588798047b95bc5ecac6e702c477c89ea777cb8a",
    "figures": 0,
-   "mots_prose": 1399,
+   "mots_prose": 1391,
    "n_cellules": 52,
    "titres": [
     "Table of contents",
@@ -317,7 +317,7 @@
    "empreinte_cellules": "bc5eaf9b864ba35c2445a1b236b46eefb56c364a",
    "empreinte_titres": "65d7d307ece16b8d6650bdc62d567a363167926a",
    "figures": 0,
-   "mots_prose": 5822,
+   "mots_prose": 5814,
    "n_cellules": 193,
    "titres": [
     "Table of contents",
@@ -348,8 +348,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "14d61cde8fa9bf2235ecf86df8262812ada20bc5",
-   "empreinte_cellules": "3de75c4a748865be8c44f5d88f334b0c3aad5e4c",
+   "empreinte": "081b26c21d81f12cf0bc6a1226d72706fb844672",
+   "empreinte_cellules": "16af07cb23b875a48ed081c7d7cbbee6d0f71f40",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
