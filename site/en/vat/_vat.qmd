@@ -120,6 +120,7 @@ provision of transport"; permits and licences; imports listed in Schedule 2 of t
 the supplies of workshops employing more than 60% of persons with disabilities; and books and printed matter as
 provided by regulation [@et-proc-285-2002, art. 8(2), pp. 1839-1841]. The Minister of Finance and Economic
 Development could exempt other goods and services by directive [@et-proc-285-2002, art. 8(4)].
+
 The Council of Ministers detailed these lists in the Value Added Tax Regulations No. 79/2002, published on
 [31 December 2002]{.insecable} and in force on the same day as the Proclamation [@et-reg-79-2002, art. 40,
 p. 2010]. The Regulations add no rate and no threshold; they set the evidence required for the zero rate on
@@ -297,16 +298,25 @@ force on its publication on [17 March 2025](#r-vat-reg-2025) [@et-reg-570-2025, 
 Regulations still govern the accounting periods before that day [@et-reg-570-2025, art. 64(1), p. 18013]. The
 Regulation sets no rate and no threshold. It exempts, beyond the schedules of the Proclamation, the goods of its
 own Annex 1 when imported and supplied for trading in the country [@et-reg-570-2025, art. 51]. That Annex lists
-twelve items: veterinary medicines; medicine sprinklers; inputs for the manufacture of medical devices and
-prescription medicines; anti-malarial vaccines, condoms and oxygen supplied to medical institutions; purchases by
-diplomatic missions, consular offices, international organizations with diplomatic status and diplomats; goods
-and equipment for defence and public safety bought by the defence, police and security institutions, subject to a
-directive of the Ministry of Finance; teff, wheat, barley, maize, sorghum, oats, rice, pulses and similar grains
-and their flours; injera, bread and milk; payments to government bodies for business licences and permits;
-agricultural mechanization goods eligible for duty exemption in the customs tariff; unprepared onions, potatoes
-and vegetables; and vitamins used to fortify food [@et-reg-570-2025, Annex I, pp. 18014-18015]. It also requires
-registered persons to use electronic fiscal devices (Part Six) within twelve months of a date to be fixed by
-directive of the Ministry of Revenues, extendable by six months at most [@et-reg-570-2025, art. 64(2)-(5),
+twelve items [@et-reg-570-2025, Annex I, pp. 18014-18015]:
+
+- veterinary medicines;
+- medicine sprinklers;
+- inputs for the manufacture of medical devices and prescription medicines;
+- anti-malarial vaccines, condoms and oxygen supplied to medical institutions;
+- purchases by diplomatic missions, consular offices, international organizations with diplomatic status and
+  diplomats;
+- goods and equipment for defence and public safety bought by the defence, police and security institutions,
+  subject to a directive of the Ministry of Finance;
+- teff, wheat, barley, maize, sorghum, oats, rice, pulses and similar grains and their flours;
+- injera, bread and milk;
+- payments to government bodies for business licences and permits;
+- agricultural mechanization goods eligible for duty exemption in the customs tariff;
+- unprepared onions, potatoes and vegetables;
+- vitamins used to fortify food.
+
+The Regulation also requires registered persons to use electronic fiscal devices (Part Six) within twelve
+months of a date to be fixed by directive of the Ministry of Revenues, extendable by six months at most [@et-reg-570-2025, art. 64(2)-(5),
 pp. 18013-18014].
 Its Parts Eleven and Twelve specify the exemptions of the Proclamation's schedules: residential premises,
 financial, securities and Islamic financial services, religious services, medical facilities and services,

@@ -32,7 +32,7 @@ Current taxes on income, social contributions paid by employees and employers, a
 
 - [Business profit tax](./business-profit-tax/)
 
-  The tax on the profits of companies and of individuals in business (Schedule C), its 30% rate for bodies and its schedule for individuals, the categories of taxpayers and the minimum alternative tax of 2025, Proclamation by Proclamation since 2002.
+  Thirty percent on bodies, a schedule rising to 35% for persons in business, three size classes cut to two in 2025, and since then a floor of 2.5% of sales.
 
 - [Pension contributions](./pension-contributions/)
 
