@@ -1,0 +1,338 @@
+citations:
+- jo: Federal Negarit Gazeta, 16th Year No. 50, Addis Ababa, 19 August 2010, p. 5494-5499
+  texte_cite: Social Health Insurance Proclamation No. 690/2010
+  url: https://justice.gov.et/en/law/social-health-insurance-proclamation/
+  fichiers:
+  - dispositifs/assurance-maladie.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-690-2010.pdf
+  sha256: 97abc64403d429dd5ed08c76a9c5b9f761b0120d3f7140a9bd131799b134baeb
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 19th Year No. 3, Addis Ababa, 28 November 2012, p. 6641-6645
+  texte_cite: Social Health Insurance Scheme Council of Ministers Regulation No. 271/2012
+  url: https://justice.gov.et/en/law/social-health-insurance-scheme-council-of-ministers-regulation-council-of-ministers-regulation-no-271-2012/
+  fichiers:
+  - dispositifs/assurance-maladie.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-reg-271-2012.pdf
+  sha256: 3cf4a7795777c72661c7594acd46652547097a318bfd55071a7fa508c64e7850
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. scan sans couche texte : numéro lu par OCR (tesseract, eng) sur la page PDF 1.
+- jo: Federal Negarit Gazette, 28th Year No. 47, Addis Ababa, 9 August 2022, p. 14401-14419
+  texte_cite: Community Based Health Insurance Proclamation No. 1273/2022
+  url: https://justice.gov.et/en/law/community-based-health-insurance-proclamation/
+  fichiers:
+  - dispositifs/assurance-maladie.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-1273-2022.pdf
+  sha256: ec978e15900f9565e2bf5d25b2570f7e14b2ddb7a5c51df32a77a21189c4e92b
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazette, 29th Year No. 22, Addis Ababa, 9 May 2023, p. 14748 et suiv.
+  texte_cite: Community-Based Health Insurance Council of Ministers Regulation No. 535/2023
+  url: https://justice.gov.et/en/law/community-based-health-insurance-council-of-ministers-regulation-council-of-ministers-regulation-no-535-2023/
+  fichiers:
+  - dispositifs/assurance-maladie.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-reg-535-2023.pdf
+  sha256: 8c2c6db392b15f8b0b8b01f0679abe7d6b923dcc965326eb0d2ca4ca287fe344
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta n° 82, 24 août 2017, p. 9852-9859
+  texte_cite: Council of Ministers Federal Income Tax Regulation No. 410/2017
+  url: https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-410-2009.pdf
+  fichiers:
+  - dispositifs/avantages-en-nature.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-reg-410-2017.pdf
+  sha256: f16a022a63ecf9c9ab9c75a92b75b7b6743d668cd3b37e46a691a753c5c9510f
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 9th Year No. 65, Addis Ababa, 8 June 2003, p. 2211 et 2221
+  texte_cite: Public Servants' Pensions Proclamation No. 345/2003
+  url: https://justice.gov.et/en/law/public-servants-pensions-proclamation/
+  fichiers:
+  - dispositifs/cotisations-retraite.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-345-2003.pdf
+  sha256: 5d7a73abe34b2f1707f16b88cc9ed034075db9201121aa3be46dc2c37e2bffc9
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta No. 78, Addis Ababa, 24 June 2011, p. 5944-5945 et 5966
+  texte_cite: Public Servants' Pension Proclamation No. 714/2011
+  url: https://justice.gov.et/en/law/public-servants-pension-proclamation-2/
+  fichiers:
+  - dispositifs/cotisations-retraite.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-714-2011.pdf
+  sha256: 5bc1a94cc6c3bf9a8212cd4cc44d3daf8a2ab91e6fb4ae01eb676197348bc5a1
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. scan sans couche texte : numéro lu par OCR (tesseract, eng) sur la page PDF 1.
+- jo: Federal Negarit Gazeta No. 79, Addis Ababa, 24 June 2011, p. 5974 et 5992-5994
+  texte_cite: Private Organization Employees' Pension Proclamation No. 715/2011
+  url: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation-2/
+  fichiers:
+  - dispositifs/cotisations-retraite.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-715-2011.pdf
+  sha256: b653329531d01c00ce6a734d1c471f02cd9e5cd5629f1b999e541ba0b18fe3c2
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. scan sans couche texte : numéro lu par OCR (tesseract, eng) sur la page PDF 1.
+- jo: Federal Negarit Gazette, 28th Year No. 15, Addis Ababa, 18 March 2022
+  texte_cite: Public Servants' Pension Proclamation No. 1267/2022
+  url: https://justice.gov.et/en/law/public-servants-pension-proclamation/
+  fichiers:
+  - dispositifs/cotisations-retraite.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-1267-2022.pdf
+  sha256: 29f5eaaa4598b07bffe5b305419a2d9257a7a9e1108fc362b70997625ee6b5b2
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazette, 28th Year No. 16, Addis Ababa, 18 March 2022, p. 14067
+  texte_cite: Private Organization Employees' Pension Proclamation No. 1268/2022
+  url: https://justice.gov.et/en/law/private-organization-employees-pension-proclamation/
+  fichiers:
+  - dispositifs/cotisations-retraite.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-1268-2022.pdf
+  sha256: 1babcf66a2d39bcb4db469d48913e0cedd006eea9d05bf6d32834bdba3d93b2b
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 8th Year No. 34, Addis Ababa, 4 July 2002, p. 1875-1876
+  texte_cite: Income Tax Proclamation No. 286/2002
+  url: https://justice.gov.et/en/law/income-tax-proclamation/
+  fichiers:
+  - dispositifs/impot-benefices.yml
+  - dispositifs/impot-revenu-salaires.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-286-2002.pdf
+  sha256: 1f3ac8cba8f64ab56d296f60787e8664f08f24f6fe7b851912163ed29cd076f1
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 8th Year No. 37, Addis Ababa, 19 July 2002, p. 1916-1917
+  texte_cite: Council of Ministers Income Tax Regulations No. 78/2002
+  url: https://www.icnl.org/wp-content/uploads/Ethiopia_15_EthiopiaIncomeTaxReg2002.pdf
+  fichiers:
+  - dispositifs/impot-benefices.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/miroir-icnl-reg-78-2002.pdf
+  sha256: 224370aa14fd333ca47dfeb414f507406084e29c05e12718a1c2729aa744826a
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. fac-similé bilingue du Negarit sur un miroir tiers (le PDF du MoJ est en amharique seul ou absent) : numéro retrouvé dans la couche texte, page PDF 1.
+- jo: Federal Negarit Gazeta, 17th Year No. 3, Addis Ababa, 1 December 2010, p. 5670-5672
+  texte_cite: Income Tax (Amendment) Proclamation No. 693/2010
+  url: https://justice.gov.et/wp-content/uploads/2010/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-693-2003.pdf
+  fichiers:
+  - dispositifs/impot-benefices.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-693-2010.pdf
+  sha256: 6872c9bdd1c9b972a48f3fb34b8d5a5eaad7650edd8fc8a645da983985f28379
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. scan sans couche texte : numéro lu par OCR (tesseract, eng) sur la page PDF 1.
+- jo: Federal Negarit Gazette, 22nd Year No. 104, Addis Ababa, 18 August 2016
+  texte_cite: Federal Income Tax Proclamation No. 979/2016
+  url: https://justice.gov.et/en/law/federal-income-tax-proclamation/
+  fichiers:
+  - dispositifs/impot-benefices.yml
+  - dispositifs/impot-revenu-salaires.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/miroir-2merkato-979-2016.pdf
+  sha256: 9f6d70c719ba3a565301e15c232f2e63dffbc24bfa5297214776f2a4391e9728
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. fac-similé bilingue du Negarit sur un miroir tiers (le PDF du MoJ est en amharique seul ou absent) : numéro retrouvé dans la couche texte, page PDF 1.
+- texte_cite: Council of Ministers Federal Income Tax Regulation No. 410/2017
+  url: https://justice.gov.et/
+  fichiers:
+  - dispositifs/impot-benefices.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-reg-410-2017.pdf
+  sha256: f16a022a63ecf9c9ab9c75a92b75b7b6743d668cd3b37e46a691a753c5c9510f
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazette, 31st Year No. 64, Addis Ababa, 1 September 2025, p. 19140, 19145-19157,
+    19179-19180
+  texte_cite: Income Tax (Amendment) Proclamation No. 1395/2025
+  url: https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1395-2017.pdf
+  fichiers:
+  - dispositifs/impot-benefices.yml
+  - dispositifs/impot-revenu-salaires.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-1395-2025.pdf
+  sha256: aab1118b602dc387fa5aecdf53d9f48bc4d4d604c11050fb031383504dc214f5
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Non publiée au Negarit Gazeta ; Ministry of Finance, Addis Ababa, 20 Megabit 2011 E.C.
+  texte_cite: Directive No. 200/2013 on the implementation of income exempt from income tax
+  url: https://www.mofed.gov.et/media/filer_public/ff/4f/ff4f4681-0fe3-4516-8410-59fcad523b7d/200_kagabi_gebere_natzaa_yatadaragu_gabiwoce_afatsaatsame_mamariyaa_quthere_1-2011.pdf
+  fichiers:
+  - dispositifs/indemnites-exonerees.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/mof/mof-directive-1-2011.pdf
+  sha256: c421a2d4a6e4fb571f9277bbeab12fa2832004fbbe459dd438287e72e812096a
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. PDF du ministère des Finances en amharique : « መመሪያ ቁጥር 200/2013 » (Directive No. 200/2013) dans la couche texte, page PDF 1.
+- jo: Federal Negarit Gazeta, 8th Year No. 33, Addis Ababa, 4 July 2002, p. 1832-1866
+  texte_cite: Value Added Tax Proclamation No. 285/2002
+  url: https://justice.gov.et/en/law/value-added-tax-proclamation/
+  cle: et-proc-285-2002
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-285-2002.pdf
+  sha256: c387688116dda6232b727a16aac3808a7b3992fef6614d9f33f6e723b0fd9479
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 15th Year No. 6, Addis Ababa, 25 December 2008
+  texte_cite: Value Added Tax (Amendment) Proclamation No. 609/2008
+  url: https://justice.gov.et/en/law/value-added-tax-amendment-proclamation-2/
+  cle: et-proc-609-2008
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-609-2008.pdf
+  sha256: 5a6504476388357e91c3eaa4b608da01b1283b90e3d300f536a70a8d70b129c3
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazette, 25th Year No. 81, Addis Ababa, 13 August 2019, p. 11534-11537
+  texte_cite: Value Added Tax (Amendment) Proclamation No. 1157/2019
+  url: https://justice.gov.et/en/law/value-added-tax-amendment-proclamation/
+  cle: et-proc-1157-2019
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-1157-2019.pdf
+  sha256: 6a55f1bb7d9354faf9ed262a8e0b10990a8c1945dad976b44be22aec0b37a30c
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazette, 30th Year No. 61, Addis Ababa, 21 August 2024, p. 15979-16094
+  texte_cite: Value Added Tax Proclamation No. 1341/2024
+  url: https://justice.gov.et/en/law/value-added-tax-proclamation-2/
+  cle: et-proc-1341-2024
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/mof-1341-2024.pdf
+  sha256: b1c21875f4f84742493d313974d0626c4ad96a48fb15cef259a38241a89db54d
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Ministry of Finance, 2 September 2025
+  texte_cite: Directive on Registration for Value Added Tax No. 1104/2025
+  url: https://justice.gov.et/en/directives/directive-on-registration-for-value-added-tax-directive-no-1104-202/
+  cle: et-dir-1104-2025
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/mof/moj-directive-1104-2025.pdf
+  sha256: 96911962536e2660f8dda01647ba83bf9d76152f05e8d13ac53cdcb9d201f1f5
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Ministry of Finance, 20 June 2024 (13 Sene 2016 E.C.)
+  texte_cite: A Directive to Provide Goods Exempt from Value Added Tax No. 1006/2024
+  url: https://justice.gov.et/wp-content/uploads/2024/06/A-Directive-to-Provide-Goods-Exempt-From-Value-Added-Tax-No.10062016.pdf
+  cle: et-dir-1006-2024
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/mof/moj-dir-1006-2024.pdf
+  sha256: 17cb237258cc629241cf3b2d4f255267e73b3952c2843e436ac088f1fdf90a30
+  statut: verifie
+  page_constatee: '2'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 2.
+- jo: Ministry of Finance, 30 Nehasse 2016 E.C. (5 September 2024)
+  texte_cite: Directive No. 1021/2024 (electricity and water for domestic use)
+  url: https://justice.gov.et/en/directives/a-directive-to-provide-the-amount-of-electrcity-and-water-consumption-for-domestic-use-exempt-from-value-added-tax-directive-no-1021-2024/
+  cle: et-dir-1021-2024
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/mof/moj-dir-1021-2024.pdf
+  sha256: d99bde7048665eec0388c4ac2e0c10f7d6de28989c668bb41c6900b3024a0110
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazette, 31st Year No. 31, 17 March 2025, p. 17945-18015
+  texte_cite: Council of Ministers Value Added Tax Regulation No. 570/2025
+  url: https://justice.gov.et/wp-content/uploads/2026/01/ደንብ-ቁጥር-570-2017.pdf
+  cle: et-reg-570-2025
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-reg-570-2025.pdf
+  sha256: d404635b4f971d53155be4f1498e5df66f8891f718e96e524c739132fb5ca616
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Ministry of Revenues, April 2026
+  texte_cite: Value Added Tax Refund Determination Directive No. 1132/2026
+  url: https://justice.gov.et/en/directives/value-added-tax-refund-determination-directive-1132-2026/
+  cle: et-dir-1132-2026
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/mor/moj-dir-1132-2026-en.pdf
+  sha256: e075a14d859980d939ef37b20d3c20a93453709d95093e604cbef1f52bf94e9d
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazette, 33rd Year No. 2, 27 October 2026, p. 20308-20312
+  texte_cite: Council of Ministers Value Added Tax (Amendment) Regulation No. 596/2026
+  url: https://justice.gov.et/en/law/federal-value-added-tax-amendment-regulation-596-2026/
+  cle: et-reg-596-2026
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-reg-596-2026.pdf
+  sha256: 5acbb33f02fa89bad0e72beaa04d1897219f4355d9f345140cf5f071d09112b9
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
