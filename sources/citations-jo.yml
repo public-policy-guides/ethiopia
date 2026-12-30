@@ -137,13 +137,9 @@ citations:
   url: https://www.icnl.org/wp-content/uploads/Ethiopia_15_EthiopiaIncomeTaxReg2002.pdf
   fichiers:
   - dispositifs/impot-benefices.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/miroir-icnl-reg-78-2002.pdf
-  sha256: 224370aa14fd333ca47dfeb414f507406084e29c05e12718a1c2729aa744826a
-  statut: verifie
-  page_constatee: '1'
-  verifie_le: '2026-12-30'
+  statut: a_verifier
   note: >
-    Semée par ppg-verification --seed-citations le 2026-12-30. fac-similé bilingue du Negarit sur un miroir tiers (le PDF du MoJ est en amharique seul ou absent) : numéro retrouvé dans la couche texte, page PDF 1.
+    Semée par ppg-verification --seed-citations le 2026-12-30. Seule copie au corpus : fac-similé bilingue hébergé par un tiers (ICNL), qui ne vaut pas preuve (Q389 b) ; attend une copie du Negarit ou du ministère.
 - jo: Federal Negarit Gazeta, 17th Year No. 3, Addis Ababa, 1 December 2010, p. 5670-5672
   texte_cite: Income Tax (Amendment) Proclamation No. 693/2010
   url: https://justice.gov.et/wp-content/uploads/2010/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-693-2003.pdf
@@ -162,13 +158,13 @@ citations:
   fichiers:
   - dispositifs/impot-benefices.yml
   - dispositifs/impot-revenu-salaires.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/miroir-2merkato-979-2016.pdf
-  sha256: 9f6d70c719ba3a565301e15c232f2e63dffbc24bfa5297214776f2a4391e9728
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-979-2016.pdf
+  sha256: 29e01d8decc53e3938c71070835c1a94b8abf53ebfff0995ffa839525b90e981
   statut: verifie
   page_constatee: '1'
   verifie_le: '2026-12-30'
   note: >
-    Semée par ppg-verification --seed-citations le 2026-12-30. fac-similé bilingue du Negarit sur un miroir tiers (le PDF du MoJ est en amharique seul ou absent) : numéro retrouvé dans la couche texte, page PDF 1.
+    Semée par ppg-verification --seed-citations le 2026-12-30. Copie du ministère de la Justice (Negarit, édition spéciale, amharique seul) : « አዋጅ ቁጥር ፱፻፸፱/፪ሺ፰ » (Proclamation No. 979/2008 E.C. = 979/2016) dans la couche texte, page PDF 1 ; le fac-similé bilingue du miroir 2merkato (tiers, Q389 b) n'est plus cité comme preuve.
 - texte_cite: Council of Ministers Federal Income Tax Regulation No. 410/2017
   url: https://justice.gov.et/
   fichiers:
