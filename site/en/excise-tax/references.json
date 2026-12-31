@@ -191,5 +191,61 @@
   "note": "Amends Regulation 570/2025; repeals Directive 1104/2025 (Article 4); in force on publication (Article 5). Read on the Ministry of Justice copy.",
   "publisher": "Federal Negarit Gazette, 33rd Year No. 2",
   "page": "20308-20312"
+ },
+ {
+  "id": "et-proc-1395-2025",
+  "type": "legislation",
+  "title": "Income Tax (Amendment) Proclamation No. 1395/2025",
+  "publisher": "Federal Negarit Gazette, 31st Year No. 64",
+  "publisher-place": "Addis Ababa",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     1
+    ]
+   ]
+  },
+  "URL": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1395-2017.pdf",
+  "note": "Bilingual facsimile published by the Ministry of Justice. Art. 2(6) replaces art. 11 of Proclamation 979/2016 (Gazette p. 19143); art. 4(3) applies it to income derived from 8 July 2025 (p. 19180)."
+ },
+ {
+  "id": "et-proc-285-2002",
+  "type": "legislation",
+  "title": "Value Added Tax Proclamation No. 285/2002",
+  "publisher": "Federal Negarit Gazeta, 8th Year No. 33",
+  "publisher-place": "Addis Ababa",
+  "issued": {
+   "date-parts": [
+    [
+     2002,
+     7,
+     4
+    ]
+   ]
+  },
+  "URL": "https://justice.gov.et/en/law/value-added-tax-proclamation/",
+  "page": "1832-1866",
+  "note": "Published on 4 July 2002; in force from 15 January 2003 (Article 66). Rescinds the Sales and Excise Tax Proclamation No. 68/1993 (Article 65). Amended by Proclamations 609/2008 and 1157/2019; repealed by Proclamation 1341/2024. Read on the Ministry of Justice facsimile."
+ },
+ {
+  "id": "et-proc-308-2002",
+  "type": "legislation",
+  "title": "Turnover Tax Proclamation No. 308/2002",
+  "publisher": "Federal Negarit Gazeta, 9th Year No. 21",
+  "publisher-place": "Addis Ababa",
+  "issued": {
+   "date-parts": [
+    [
+     2002,
+     12,
+     31
+    ]
+   ]
+  },
+  "URL": "https://justice.gov.et/en/law/turnover-tax-proclamation/",
+  "page": "2024-2038",
+  "note": "In force from 31 December 2002 (Article 41). Read on the Ministry of Justice facsimile."
  }
 ]

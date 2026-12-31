@@ -81,7 +81,7 @@ Three points stand out.
 - **The tax is small beside the value added tax, but not negligible.** In 2024/25 the Ministry of Finance estimated
   federal excise revenue at 46.0 billion birr, 32.3 billion on domestic goods and 13.7 billion on imports, or 7% of
   federal tax revenue, against 42% for the value added tax [@et-mof-budget-efy2018, Table 3, p. 27]; the figures
-  are tabulated in the [value added tax volume](../vat/index.html#tbl-vat-revenue-fed) and discussed in
+  are tabulated in the [value added tax volume](../vat/index.html#sec-vat-revenue) and discussed in
   @sec-excise-revenue.
 
 The chapter starts with the Proclamation of 2002 (@sec-excise-2002) and the way the tax is computed today
@@ -185,7 +185,7 @@ pp. 12302-12304].
 
 <!-- TODO (documentaliste) art. 15-35 de la 1186/2020 lus par intitulé seulement (licence, pénalités, appels) ; conditions de remboursement de l'art. 30 non dépouillées -->
 
-### Excise tax and value added tax {#sec-excise-vat}
+## Excise tax and value added tax {#sec-excise-vat}
 
 The two taxes add up, but not symmetrically. At import, the value on which the value added tax is charged is the
 customs value plus "the amount of any duty, excise tax, and other fiscal charge, and any fee or other charge,
@@ -442,7 +442,7 @@ p. 15109]; the amendment as a whole is set out in @sec-excise-2023.
 The federal budget gives the only official figures by type of excise. For 2024/25 (2017 E.C.), the Ministry of
 Finance estimated excise revenue at 46.0 billion birr, 32.3 billion on domestic goods and 13.7 billion on imports,
 7% of federal tax revenue [@et-mof-budget-efy2018, Table 3, p. 27]; the table, with the value added tax and the
-turnover tax, is in the [value added tax volume](../vat/index.html#tbl-vat-revenue-fed). These are estimates made
+turnover tax, is in the [value added tax volume](../vat/index.html#sec-vat-revenue). These are estimates made
 for the next budget, not audited outturn, and the gap with the budget voted for the same year shows how uncertain they
 are: excise on imports had been budgeted at 31.3 billion birr, against an estimate of 13.7 billion
 [@et-mof-budget-efy2018, Table 3, p. 27].
@@ -476,5 +476,11 @@ and fall outside this chapter.
 <!-- TODO (documentaliste) : 767/2012 (khat), directives 1004/2024, 1071, 1072, 1079/2025 et règlement d'application (art. 42(1)) non lus -->
 
 ## Legal basis {.unnumbered}
+
+The list below gives every text on which this chapter rests, in the order in which they came into force, with the
+articles that the chapter cites. The six Proclamations were read on the copies of the Federal Negarit Gazeta
+published by the Ministry of Justice, and the directive of 2024 on the copy registered with that Ministry; each
+link leads to that copy. The dates and the scope of each text are those of the register of texts above
+(@sec-excise-reforms).
 
 {{< include _gen/excise-base-legislative.md >}}
