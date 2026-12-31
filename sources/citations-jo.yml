@@ -439,3 +439,93 @@ citations:
   note: >
     Seule copie trouvée le 31/12/2026 : site tiers (mesfinbelachew.net) ; absente du registre du ministère
     de la Justice (recherche « 1240 », « adaptive »). Q389 b : ne prouve pas ; à remplacer par la copie MoJ.
+- jo: Federal Negarit Gazeta, 9th Year No. 20, Addis Ababa, 31 December 2002, p. 2011-2023(B)
+  texte_cite: Excise Tax Proclamation No. 307/2002
+  url: https://justice.gov.et/en/law/excise-tax-proclamation/
+  cle: et-proc-307-2002
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-307-2002.pdf
+  sha256: 30e58d29ae1d9b3e8f90fdd21a37205045c82496b866a69e2d4e5779a1b53c95
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 14th Year No. 22, Addis Ababa, 11 April 2008, p. 4036-4037
+  texte_cite: Excise Tax (Amendment) Proclamation No. 570/2008
+  url: https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-570-2000.pdf
+  cle: et-proc-570-2008
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-570-2008.pdf
+  sha256: bf9e5dace77c66c6d8f0fb8802bdfe8c358db4a528ef3e4554fd283f72cbb6d1
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 15th Year No. 7, Addis Ababa, 25 December 2008, p. 4383-4385
+  texte_cite: Excise Tax (Amendment) Proclamation No. 610/2008
+  url: https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-610-2001.pdf
+  cle: et-proc-610-2008
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-610-2008.pdf
+  sha256: d455b0fbe6f15148fa399ce5b069c81ca0d755951deada07e8311183b388c81c
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 26th Year No. 25, Addis Ababa, 17 March 2020, p. 12278-12311
+  texte_cite: Excise Tax Proclamation No. 1186/2020
+  url: https://justice.gov.et/en/law/the-excise-tax-proclamation/
+  cle: et-proc-1186-2020
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-1186-2020.pdf
+  sha256: 620d51c593361275e61211d60b6212c558ee19530cf366a7e93c2d9e05a17d97
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 27th Year No. 6, Addis Ababa, 2 December 2020, p. 12911-12913
+  texte_cite: Excise Tax (Amendment) Proclamation No. 1229/2020
+  url: https://justice.gov.et/en/law/excise-tax-amendment-proclamation/
+  cle: et-proc-1229-2020
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-1229-2020.pdf
+  sha256: ff73e38aef33978023b11233536d25bda91d679ce6c7f51d87d640fbe333de87
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 29th Year No. 39, Addis Ababa, 15 September 2023, p. 15106-15110
+  texte_cite: Excise Tax (Amendment) Proclamation No. 1287/2023
+  url: https://justice.gov.et/en/law/excise-tax-amendment-proclamation-4/
+  cle: et-proc-1287-2023
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-1287-2023.pdf
+  sha256: e7965c6e469ae4b6e369b394f75443aed7b08225639e97adf34e019d7dd66406
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- texte_cite: Directive No. 1007/2024 issued to make adjustments to the specific rates of excise tax
+  url: https://justice.gov.et/am/directives/a-directive-issued-to-make-adjustments-to-the-specific-rates-of-excise-tax-no-1007-2024/
+  cle: et-mof-directive-1007-2024
+  fichiers:
+  - dispositifs/excise.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/moj-1287-2023.pdf
+  sha256: e7965c6e469ae4b6e369b394f75443aed7b08225639e97adf34e019d7dd66406
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Semée par ppg-verification --seed-citations le 2026-12-31. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.

@@ -1,0 +1,409 @@
+# Excise tax measure (Ethiopia, federal). Written on 31/12/2026 from docs/notes/note-excise.md (verified texts only)
+# and the plan docs/notes/excise-tax-excise-plan.{yml,md} (§ 6). PDFs outside git:
+# ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/official-gazettes/ (SHA-256 in corpus/provenance.csv).
+# Rates of 2002-2020: Schedule of 307/2002 as amended by 570/2008; closed on 13/02/2020 (repeal by 1186/2020).
+# GAP: First and Second Schedules of 1186/2020 and of 1287/2023 are not in the MoJ copies: no 2020 or 2023 rate here.
+# DATES: 1287/2023 — English text 29/04/2023, Amharic 19 Miyazya 2015 E.C. = 27/04/2023 (reading of the facsimile,
+# already published); the Amharic date is kept, labelled freely (free_period). Directive 1007/2024 — in force on
+# registration with the MoJ and upload by the MoF, day not established; date_effet = date on the cover
+# (4 Hamle 2016 E.C. = 11/07/2024), labelled "July 2024".
+langue_origine: en
+id: excise
+titre: Excise tax
+etapes:
+  - id: excise-2002
+    date_effet: "2002-12-31"
+    nature: >
+      Excise Tax Proclamation No. 307/2002: excise tax on the goods listed in its Schedule, when imported and when
+      produced locally (art. 3-4), on the cost of production or the C.I.F. value (art. 5), at ad valorem rates
+      from 10% to 100% (Schedule); the Minister may waive the tax (art. 34). Rescinds the Sales and Excise Tax
+      Proclamation No. 68/1993 (art. 37). In force on 31 December 2002 (art. 38).
+    portee: rupture
+    rupture: true
+    statut: verifie
+    ce_que_cherche:
+      citation: "to improve government revenue"
+      texte: "[@et-proc-307-2002, preamble]"
+    textes:
+      - titre: "Excise Tax Proclamation No. 307/2002"
+        article: "art. 3-6, 34, 37, 38 and Schedule"
+        jo: "Federal Negarit Gazeta, 9th Year No. 20, Addis Ababa, 31 December 2002, p. 2011-2023(B)"
+        url: https://justice.gov.et/en/law/excise-tax-proclamation/
+        cle: et-proc-307-2002
+        lecture: PDF officiel du MoJ (15 p.) ; Schedule lu sur l'image de la p. 2023(A).
+
+  - id: excise-2008
+    date_effet: "2008-04-11"
+    nature: >
+      Excise Tax (Amendment) Proclamation No. 570/2008: the import base becomes the C.I.F. value plus customs duty
+      (art. 5(2)); the tax paid on imported inputs is deducted for textiles and locally assembled vehicles
+      (art. 7(6)); items 2.1-2.3, 6 and 8 of the Schedule replaced (soft drinks 40% to 30%, bottled water 30% to
+      20%; jet fuel added to fuel at 30%). In force on publication (art. 4).
+    portee: etape
+    rupture_de: excise-2002
+    statut: verifie
+    textes:
+      - titre: "Excise Tax (Amendment) Proclamation No. 570/2008"
+        article: "art. 2 and 4"
+        jo: "Federal Negarit Gazeta, 14th Year No. 22, Addis Ababa, 11 April 2008, p. 4036-4037"
+        url: "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-570-2000.pdf"
+        cle: et-proc-570-2008
+        lecture: PDF officiel du MoJ (2 p.) ; en-tête de la p. 4037 « 11th January, 2008 » (coquille).
+
+  - id: excise-2008-proc
+    date_effet: "2008-12-25"
+    nature: >
+      Excise Tax (Amendment) Proclamation No. 610/2008: the Ethiopian Revenues and Customs Authority replaces the
+      Federal Inland Revenue Authority; declaration and payment every 30 days; waiver of administrative penalties;
+      appeals. No change of rate or base. In force on publication (art. 4).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Excise Tax (Amendment) Proclamation No. 610/2008"
+        article: "art. 2 and 4"
+        jo: "Federal Negarit Gazeta, 15th Year No. 7, Addis Ababa, 25 December 2008, p. 4383-4385"
+        url: "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-610-2001.pdf"
+        cle: et-proc-610-2008
+        lecture: PDF officiel du MoJ (3 p.).
+
+  - id: excise-2020
+    date_effet: "2020-02-13"
+    nature: >
+      Excise Tax Proclamation No. 1186/2020: excise tax on excisable goods manufactured by a licensed manufacturer,
+      on imports and on excisable services (art. 5(1)), at the rates of the First Schedule (art. 5(2)); base = customs
+      value plus duty at import, ex-factory price excluding VAT at production (art. 9); the Minister may change a rate
+      by up to 10% and specific rates are adjusted for inflation at least once a year (art. 10); excise paid on raw
+      materials offset, except for alcohol, tobacco and sugar (art. 14); licences, stamps. Repeals 307/2002
+      (art. 44(1)). In force from its ratification on 13 February 2020, published on 17 March 2020 (art. 45).
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Excise Tax Proclamation No. 1186/2020"
+        article: "art. 5, 9, 10, 14, 43-45"
+        jo: "Federal Negarit Gazeta, 26th Year No. 25, Addis Ababa, 17 March 2020, p. 12278-12311"
+        url: https://justice.gov.et/en/law/the-excise-tax-proclamation/
+        cle: et-proc-1186-2020
+        lecture: PDF officiel du MoJ (34 p.) ; s'arrête à l'art. 45, sans First ni Second Schedule.
+
+  - id: excise-2020-amend
+    date_effet: "2020-11-12"
+    fin: "2021-03-09"
+    nature: >
+      Excise Tax (Amendment) Proclamation No. 1229/2020: manufacturing, importing or supplying without a licence
+      allowed until 9 March 2021 (new art. 43(1)), because of the COVID-19 pandemic. In force from its ratification on
+      12 November 2020, published on 2 December 2020 (art. 3).
+    portee: ajustement
+    statut: verifie
+    ce_que_cherche:
+      citation: "due to COVID-19 pandemic crisis, it has become necessary to extend the period in which persons engaged in the manufacture of excisable goods or provisions of services may continue to do so without having the license"
+      texte: "[@et-proc-1229-2020, preamble]"
+    textes:
+      - titre: "Excise Tax (Amendment) Proclamation No. 1229/2020"
+        article: "art. 2-3"
+        jo: "Federal Negarit Gazeta, 27th Year No. 6, Addis Ababa, 2 December 2020, p. 12911-12913"
+        url: https://justice.gov.et/en/law/excise-tax-amendment-proclamation/
+        cle: et-proc-1229-2020
+        lecture: PDF officiel du MoJ (3 p.).
+
+  - id: excise-2023
+    date_effet: "2023-04-27"
+    free_period: true
+    periode: "end of April 2023 (27 April in the Amharic text, 29 April in the English text)"
+    nature: >
+      Excise Tax (Amendment) Proclamation No. 1287/2023: definitions of ethyl alcohol and of new and used vehicles
+      (art. 2(1)); rate of the First Schedule in force when the liability arises (art. 5(2)); start of the tax on
+      edible fats and oils left to the Ministry of Finance (art. 5(3)); exemptions only under the Second Schedule
+      (art. 8(1)(a)); excise on telecommunication services. Published on 15 September 2023; in force from its
+      adoption by the House (art. 3, dates differing between the two versions).
+    portee: etape
+    rupture_de: excise-2020
+    statut: verifie
+    ce_que_cherche:
+      citation: "it has become necessary to lower the exaggerated excise tax rate imposed on imported new vehicles and some other items"
+      texte: "[@et-proc-1287-2023, preamble]"
+    textes:
+      - titre: "Excise Tax (Amendment) Proclamation No. 1287/2023"
+        article: "art. 2-3"
+        jo: "Federal Negarit Gazeta, 29th Year No. 39, Addis Ababa, 15 September 2023, p. 15106-15110"
+        url: https://justice.gov.et/en/law/excise-tax-amendment-proclamation-4/
+        cle: et-proc-1287-2023
+        lecture: PDF officiel du MoJ (5 p.), sans schedule ; art. 3 amharique « ፲፱ » lu sur le fac-similé (27/12).
+
+  - id: excise-dir-2024
+    date_effet: "2024-07-11"
+    free_period: true
+    periode: "July 2024 (date on the cover; in force on registration with the Ministry of Justice, day not established)"
+    nature: >
+      Directive No. 1007/2024 of the Ministry of Finance: adjusts for inflation (GDP deflator 2020-2023) the specific
+      rates on alcoholic beverages, tobacco and tobacco products and plastic bags, replaced by its Schedule (art. 2);
+      in force on registration with the Ministry of Justice and upload on the website of the Ministry of Finance
+      (art. 3).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Directive No. 1007/2024 issued to make adjustments to the specific rates of excise tax"
+        article: "art. 2-3 and Schedule"
+        url: https://justice.gov.et/am/directives/a-directive-issued-to-make-adjustments-to-the-specific-rates-of-excise-tax-no-1007-2024/
+        cle: et-mof-directive-1007-2024
+        lecture: PDF du MoJ (7 p.) ; dates internes mai, juin et juillet 2024.
+
+parametres:
+  - id: av_sucre
+    libelle: "Sugar (excluding molasses)"
+    champ: "Schedule item 1 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.33, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_boissons_gazeuses
+    libelle: "Soft drinks (except fruit juices)"
+    champ: "Schedule item 2.1 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.4, "2008-04-11": 0.3, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2008-04-11": excise-2008, "2020-02-13": excise-2020}
+  - id: av_boissons_poudre
+    libelle: "Powder soft drinks"
+    champ: "Schedule item 2.2 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.4, "2008-04-11": 0.3, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2008-04-11": excise-2008, "2020-02-13": excise-2020}
+  - id: av_eau_bouteille
+    libelle: "Water bottled or canned in a factory"
+    champ: "Schedule item 2.3 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.3, "2008-04-11": 0.2, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2008-04-11": excise-2008, "2020-02-13": excise-2020}
+  - id: av_biere
+    libelle: "Beer and stout"
+    champ: "Schedule item 2.4.1 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.5, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_vin
+    libelle: "Wine"
+    champ: "Schedule item 2.4.2 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.5, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_whisky
+    libelle: "Whisky"
+    champ: "Schedule item 2.4.3 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.5, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_autres_alcools
+    libelle: "Other alcoholic drinks"
+    champ: "Schedule item 2.4.4 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 1.0, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_alcool_pur
+    libelle: "Alcohol of purity of 80 degrees or more"
+    champ: "Schedule item 3 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.75, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_tabac_feuille
+    libelle: "Tobacco leaf"
+    champ: "Schedule item 4.1 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.2, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_tabac_manufacture
+    libelle: "Cigarettes, cigars, cigarillos, pipe tobacco, snuff"
+    champ: "Schedule item 4.2 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.75, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_sel
+    libelle: "Salt"
+    champ: "Schedule item 5 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.3, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_carburants
+    libelle: "Motor fuel (benzene, petrol, gasoline; jet fuel from 2008)"
+    champ: "Schedule item 6 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.3, "2008-04-11": 0.3, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2008-04-11": excise-2008, "2020-02-13": excise-2020}
+  - id: av_parfums
+    libelle: "Perfumes and toilet waters"
+    champ: "Schedule item 7 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 1.0, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_textiles
+    libelle: "Textiles and textile products produced in a factory"
+    champ: "Schedule item 8 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.1, "2008-04-11": 0.1, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2008-04-11": excise-2008, "2020-02-13": excise-2020}
+  - id: av_bijoux
+    libelle: "Jewellery of gold, silver or other materials"
+    champ: "Schedule item 9 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.2, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_lave_vaisselle
+    libelle: "Dish washing machines (household)"
+    champ: "Schedule item 10 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.8, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_machines_laver
+    libelle: "Washing machines (household)"
+    champ: "Schedule item 11 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.3, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_magnetoscopes
+    libelle: "Video decks"
+    champ: "Schedule item 12 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.4, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_televiseurs_cameras
+    libelle: "Television and video cameras"
+    champ: "Schedule item 13 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.4, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_recepteurs_tv
+    libelle: "Television broadcast receivers"
+    champ: "Schedule item 14 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.1, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_vehicules_1300
+    libelle: "Motor vehicles up to 1,300 cc"
+    champ: "Schedule item 15 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.3, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_vehicules_1800
+    libelle: "Motor vehicles from 1,301 to 1,800 cc"
+    champ: "Schedule item 15 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.6, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_vehicules_plus
+    libelle: "Motor vehicles above 1,800 cc"
+    champ: "Schedule item 15 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 1.0, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_tapis
+    libelle: "Carpets"
+    champ: "Schedule item 16 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.3, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_amiante
+    libelle: "Asbestos and asbestos products"
+    champ: "Schedule item 17 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.2, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_montres
+    libelle: "Clocks and watches"
+    champ: "Schedule item 18 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.2, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: av_jouets
+    libelle: "Dolls and toys"
+    champ: "Schedule item 19 of Proclamation 307/2002 (cost of production or C.I.F. value)"
+    unite: "%"
+    valeurs: {"2002-12-31": 0.2, "2020-02-13": null}
+    etapes: {"2002-12-31": excise-2002, "2020-02-13": excise-2020}
+  - id: dir_biere_malt_taux
+    libelle: "Beer made from malt: ad valorem rate"
+    champ: "whichever is higher of the rate and the amount per litre; tariff 2203.0000"
+    unite: "%"
+    valeurs: {"2024-07-11": 0.4}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_biere_malt_birr_l
+    libelle: "Beer made from malt: amount per litre"
+    champ: "whichever is higher of the rate and the amount per litre; tariff 2203.0000"
+    unite: "birr per litre"
+    valeurs: {"2024-07-11": 28}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_biere_orge_locale_taux
+    libelle: "Beer from barley grown and malted locally: ad valorem rate"
+    champ: "whichever is higher; tariff 2203.0000"
+    unite: "%"
+    valeurs: {"2024-07-11": 0.35}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_biere_orge_locale_birr_l
+    libelle: "Beer from barley grown and malted locally: amount per litre"
+    champ: "whichever is higher; tariff 2203.0000"
+    unite: "birr per litre"
+    valeurs: {"2024-07-11": 23}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_biere_locale_75_taux
+    libelle: "Beer with at least 75% local inputs (excluding water): ad valorem rate"
+    champ: "whichever is higher; tariff 2203.0000"
+    unite: "%"
+    valeurs: {"2024-07-11": 0.3}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_biere_locale_75_birr_l
+    libelle: "Beer with at least 75% local inputs (excluding water): amount per litre"
+    champ: "whichever is higher; tariff 2203.0000"
+    unite: "birr per litre"
+    valeurs: {"2024-07-11": 21}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_fermentees_taux
+    libelle: "Other fermented beverages: ad valorem rate"
+    champ: "whichever is higher; tariff 2206.0000"
+    unite: "%"
+    valeurs: {"2024-07-11": 0.4}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_fermentees_birr_l
+    libelle: "Other fermented beverages: amount per litre"
+    champ: "whichever is higher; tariff 2206.0000"
+    unite: "birr per litre"
+    valeurs: {"2024-07-11": 28}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_pret_a_boire_taux
+    libelle: "Ready-to-drink beverages up to 7% alcohol: ad valorem rate"
+    champ: "whichever is higher; tariff 2208.9010"
+    unite: "%"
+    valeurs: {"2024-07-11": 0.4}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_pret_a_boire_birr_l
+    libelle: "Ready-to-drink beverages up to 7% alcohol: amount per litre"
+    champ: "whichever is higher; tariff 2208.9010"
+    unite: "birr per litre"
+    valeurs: {"2024-07-11": 28}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_cigarettes_taux
+    libelle: "Cigarettes: ad valorem rate"
+    champ: "added to the amount per pack; tariffs 2402.2000, 2402.9000"
+    unite: "%"
+    valeurs: {"2024-07-11": 0.3}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_cigarettes_birr_paquet
+    libelle: "Cigarettes: amount per pack of 20 sticks"
+    champ: "added to the ad valorem rate; tariffs 2402.2000, 2402.9000"
+    unite: "birr per pack"
+    valeurs: {"2024-07-11": 20}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_cigares_tabacs_taux
+    libelle: "Cigars, cigarillos and other tobacco: ad valorem rate"
+    champ: "added to the amount per kg; tariffs 2402.1000, 2403.1900, 2403.9100, 2403.9900"
+    unite: "%"
+    valeurs: {"2024-07-11": 0.3}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_cigares_tabacs_birr_kg
+    libelle: "Cigars, cigarillos and other tobacco: amount per kg"
+    champ: "added to the ad valorem rate; same tariffs"
+    unite: "birr per kg"
+    valeurs: {"2024-07-11": 644}
+    etapes: {"2024-07-11": excise-dir-2024}
+  - id: dir_sacs_plastique_birr_kg
+    libelle: "Plastic bags: amount per kg"
+    champ: "tariffs 3923.2110, 3923.2910"
+    unite: "birr per kg"
+    valeurs: {"2024-07-11": 103}
+    etapes: {"2024-07-11": excise-dir-2024}
