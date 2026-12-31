@@ -32,3 +32,15 @@ working_notes_blocking = true
 systeme = "openfisca_ethiopia:CountryTaxBenefitSystem"
 distribution = "openfisca-ethiopia"
 depot = "../../openfisca-ethiopia"
+
+# Noyau « redistribution sociofiscale » (GUI-69 ; Q434 b, Q436 a, Q437 a, Q439 provisoire, 31/12/2026) :
+# impôts directs sur les ménages, cotisations (retraite, assurance maladie), transferts monétaires (PSNP), TVA.
+# Hors noyau : impôt sur les bénéfices (Q436 a).
+[redistribution_core]
+chapters = [
+  "vat/_vat.qmd",
+  "income-tax/_income_tax.qmd",
+  "pension-contributions/_pensions.qmd",
+  "health-insurance/_health_insurance.qmd",
+  "psnp/_psnp.qmd",
+]

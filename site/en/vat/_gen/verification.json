@@ -1,10 +1,10 @@
 {
  "_vat.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (9/9). [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (9/9) · 2 figures matching an official source (Ministry of Finance, World Bank). [How this guide is verified](../verification.html)",
+  "level": 3
  },
  "index.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (9/9). [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (9/9) · 2 figures matching an official source (Ministry of Finance, World Bank). [How this guide is verified](../verification.html)",
+  "level": 3
  }
 }

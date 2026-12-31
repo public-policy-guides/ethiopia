@@ -1,4 +1,24 @@
 # Verification status of each chapter (SOC-11, ppg-verification ; docs/conventions/verification.md of the socle).
 # Keys: <volume>/<file>.qmd relative to site/<lang>/. Names of third parties only with a dated `consent`.
 version: 1
-chapters: {}
+chapters:
+  vat/_vat.qmd:
+    source_checks:
+      - id: vat-rate-mof-2025
+        claim: "standard rate of 15%"
+        value: "15%"
+        source: "Ministry of Finance, Ethiopia's tax-to-GDP ratio (July 2025), p. 13: \"Ethiopia's headline VAT rate is 15%\""
+        issuer: Ministry of Finance
+        copy: corpus/tiers/mofed-tax-to-gdp-2025-07.pdf
+        sha256: dd4390cfecb8c6db3ed87198041df2f3a85c713c258d07eff1ba8392c52253b3
+        date: 2026-12-31
+        anchor: sec-vat-in-force
+      - id: vat-rate-wb-2020
+        claim: "standard rate of 15%"
+        value: "15 percent"
+        source: "World Bank, Fiscal Incidence Analysis for Ethiopia (2020), p. 6: \"standard rated at 15 percent\""
+        issuer: World Bank
+        copy: corpus/tiers/wb-fiscal-incidence-ethiopia.pdf
+        sha256: 82cdd52f42370aa60f3f55db039172df583ec4a8c1df16f17b091ebd51a78116
+        date: 2026-12-31
+        anchor: sec-vat-in-force

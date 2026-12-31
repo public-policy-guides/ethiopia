@@ -27,6 +27,7 @@ titre: Productive Safety Net Programme (PSNP)
 etapes:
   # annonce : aucun texte de l'État ne fonde la New Coalition (registre MoJ, 31/12) ; seul le PIM 2014 la rapporte.
   - id: new-coalition-2003
+    before_series: true   # Q438 a : antérieure à la première étape prouvée (ratification-apl1-2005)
     periode: "2003 (après la sécheresse de 2002/2003)"
     date_effet: "2003"
     regime: rural
