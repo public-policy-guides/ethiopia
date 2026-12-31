@@ -332,3 +332,110 @@ citations:
   verifie_le: '2026-12-30'
   note: >
     Semée par ppg-verification --seed-citations le 2026-12-30. numéro retrouvé dans la couche texte de la copie (pdftotext), page PDF 1.
+- jo: Federal Negarit Gazeta, 11th Year No. 26, Addis Ababa, 18 February 2005
+  texte_cite: International Development Association Development Financing Agreement for Financing Productive Safety Nets Project Ratification Proclamation No. 441/2005
+  url: https://justice.gov.et/en/law/international-development-association-development-financing-agreement-for-financing-productive-safety-nets-project-ratification-proclamation/
+  fichiers:
+  - dispositifs/psnp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/psnp/moj-proc-441-2005.pdf
+  sha256: edefd723071f18d0df19e2b2a698edffc5049fe70c0a45c8d624254d7bbac782
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Copie du ministère de la Justice (Negarit, bilingue) ; numéro, date de signature et de ratification lus
+    dans la couche texte (pdftotext), page PDF 1. Date l'accord de financement IDA de la phase, pas les
+    règles de transfert (PIM).
+- jo: Federal Negarit Gazeta, 16th Year No. 3, Addis Ababa, 17 December 2009, p. 5107
+  texte_cite: International Development Association Financing Agreement for Productive Safety Net APL III Project Ratification Proclamation No. 659/2009
+  url: https://justice.gov.et/en/law/international-development-association-financing-agreement-for-productive-safety-net-apl-iii-project-ratification-proclamation/
+  fichiers:
+  - dispositifs/psnp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/psnp/moj-proc-659-2009.pdf
+  sha256: 23fbd3f8f75e09ef09d3df348bba6a5376bde4faa354585c8883650f5ec0e89d
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Copie du ministère de la Justice (Negarit, bilingue) ; numéro, date de signature et de ratification lus
+    dans la couche texte (pdftotext), page PDF 1. Date l'accord de financement IDA de la phase, pas les
+    règles de transfert (PIM).
+- jo: Federal Negarit Gazeta, 18th Year No. 49, Addis Ababa, 27 July 2012, p. 6376-6377
+  texte_cite: International Development Association Additional Financing Agreement for Productive Safety Net APL III Project Ratification Proclamation No. 756/2012
+  url: https://justice.gov.et/en/law/international-development-association-additional-financing-agreement-for-productive-safety-net-apl-iii-project-ratification-proclamation/
+  fichiers:
+  - dispositifs/psnp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/psnp/moj-proc-756-2012.pdf
+  sha256: f45b7b60be7fcb603d296d9be28a440f3faa335e2eb8da1348ade1edd4823e14
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Copie du ministère de la Justice (Negarit, bilingue) ; numéro, date de signature et de ratification lus
+    dans la couche texte (pdftotext), page PDF 1. Date l'accord de financement IDA de la phase, pas les
+    règles de transfert (PIM).
+- jo: Federal Negarit Gazette, 21st Year No. 33, Addis Ababa, 23 February 2015, p. 8145
+  texte_cite: International Development Association Financing Agreement for Productive Safety Net APL IV Project, Ratification Proclamation No. 884/2015
+  url: https://justice.gov.et/en/law/international-development-association-financing-agreement-for-productive-safety-net-apl-iv-project-ratification-proclamation/
+  fichiers:
+  - dispositifs/psnp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/psnp/moj-proc-884-2015.pdf
+  sha256: 689c178cca5351614e8741506e8dbaf739df44fb8c3c2fc04bf5f606358c9428
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Copie du ministère de la Justice (Negarit, bilingue) ; numéro, date de signature et de ratification lus
+    dans la couche texte (pdftotext), page PDF 1. Date l'accord de financement IDA de la phase, pas les
+    règles de transfert (PIM).
+- jo: Federal Negarit Gazette, 22nd Year No. 67, Addis Ababa, 9 May 2016, p. 9050
+  texte_cite: International Development Association Financing Agreement for the Urban Productive Safety Net Project Ratification Proclamation No. 940/2016
+  url: https://justice.gov.et/en/law/international-development-association-financing-agreement-for-the-urban-productive-safety-net-project-ratification-proclamation/
+  fichiers:
+  - dispositifs/psnp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/psnp/moj-proc-940-2016.pdf
+  sha256: 07b7437d4c461a3de04fdd18b986dcca6f58f20d451a728b284b291f06564207
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Copie du ministère de la Justice (Negarit, bilingue) ; numéro, date de signature et de ratification lus
+    dans la couche texte (pdftotext), page PDF 1. Date l'accord de financement IDA de la phase, pas les
+    règles de transfert (PIM).
+- jo: Federal Negarit Gazette, 22nd Year No. 106, Addis Ababa, 8 September 2016, p. 9308-9309
+  texte_cite: A Proclamation to Ratify the Additional Financing Agreement for Productive Safety Net Project IV, Proclamation No. 977/2016
+  url: https://justice.gov.et/en/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-3/
+  fichiers:
+  - dispositifs/psnp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/psnp/moj-proc-977-2016.pdf
+  sha256: f3ced909f4505f3423582ec96dd1cc014902421d8552feec1e435f514df1eb67
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Copie du ministère de la Justice (Negarit, bilingue) ; numéro, date de signature et de ratification lus
+    dans la couche texte (pdftotext), page PDF 1. Date l'accord de financement IDA de la phase, pas les
+    règles de transfert (PIM).
+- jo: Federal Negarit Gazette, 32nd Year No. 50, Addis Ababa, 4 August 2026, p. 19951
+  texte_cite: A Proclamation to Ratify the Loan Agreement for Productive Safety Net Project 6, Proclamation No. 1424/2026
+  url: https://justice.gov.et/en/law/international-development-association-loan-agreement-proclamation-1424-2026/
+  fichiers:
+  - dispositifs/psnp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ethiopia/corpus/psnp/moj-proc-1424-2026.pdf
+  sha256: cf63433048771a59ccc1d9fccc02d6b7a018f278ecce0ac2af8c9efcf62e4fdf
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-31'
+  note: >
+    Copie du ministère de la Justice (Negarit, bilingue) ; numéro, date de signature et de ratification lus
+    dans la couche texte (pdftotext), page PDF 1. Date l'accord de financement IDA de la phase, pas les
+    règles de transfert (PIM).
+- jo: Federal Negarit Gazette (numéro non relevé), 2021
+  texte_cite: International Development Association Loan Agreement for Financing Ethiopia's Adaptive Safety Net Project Ratification Proclamation No. 1240/2021
+  url: https://mesfinbelachew.net/proclamations/1240_2021.pdf
+  fichiers:
+  - dispositifs/psnp.yml
+  statut: a_verifier
+  note: >
+    Seule copie trouvée le 31/12/2026 : site tiers (mesfinbelachew.net) ; absente du registre du ministère
+    de la Justice (recherche « 1240 », « adaptive »). Q389 b : ne prouve pas ; à remplacer par la copie MoJ.

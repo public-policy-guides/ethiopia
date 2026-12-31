@@ -13,10 +13,20 @@
 # signalent un mois de démarrage non établi.
 # Non lus (AV) : PIM de décembre 2004, révisions 2006, PIM de mai 2010, PIM révisé de juin 2016, PAD du
 # projet SEASN (P172479), PIM de l'UPSNP. Taux journalier officiel en birr après 2008 : aucun document lu.
+# PASSE DU 31/12/2026 (textes officiels) : le registre du ministère de la Justice publie les proclamations de
+# ratification des accords de financement IDA de chaque phase (Federal Negarit Gazeta) : 441/2005, 659/2009,
+# 756/2012, 884/2015, 940/2016, 977/2016, 1424/2026. Elles datent l'engagement légal de l'État (signature,
+# vote de la Chambre, publication), pas les règles de transfert, qui restent celles des PIM. Les étapes de
+# phase qu'elles fondent passent à « verifie » ; les autres gardent leur statut, motif en commentaire.
+# Recherchés sans succès sur justice.gov.et et moa.gov.et le 31/12/2026 : proclamation de ratification du
+# projet SEASN (1240/2021, copie tierce seule), de l'UPSNJP, PIM 2004/2010/2016 et manuels PSNP 5 sur un site
+# officiel.
 
 id: psnp
 titre: Productive Safety Net Programme (PSNP)
 etapes:
+  # annonce : aucun texte de l'État ne fonde la New Coalition (ni proclamation ni règlement au registre MoJ, 31/12) ;
+  # seul le PIM 2014 la rapporte.
   - id: new-coalition-2003
     periode: "2003 (après la sécheresse de 2002/2003)"
     date_effet: "2003"
@@ -47,8 +57,11 @@ etapes:
       OFSP (paquets d'actifs productifs à crédit). Étude Hobson 2009 : taux de 6 birr par jour, transferts de
       janvier à juin, ~85 % des ressources aux travaux publics, ~7,2 millions de personnes en 2007. Appui IDA
       APL I (P087707) approuvé le 30/11/2004, APL II (P098093) le 09/01/2007 (rapport extérieur).
+      L'accord de financement IDA du Productive Safety Nets Project, signé à Washington le 17/12/2004, est
+      ratifié par la Chambre le 01/02/2005 (Proclamation 441/2005, Negarit du 18/02/2005) : date légale du
+      lancement ; les règles de transfert restent celles du PIM.
     portee: rupture
-    statut: annonce
+    statut: verifie
     ce_que_cherche:
       citation: "to break the cycle of emergency appeals"
       texte: "[@et-moa-pim-2014, sec. 2.1, p. 2-1]"
@@ -64,6 +77,14 @@ etapes:
       - titre: "Hobson, The food price crisis and its impact on the Ethiopian PSNP in 2008 (HPN 42, 2009)"
         cle: hobson-psnp-food-price-2009
         lecture: étude d'ONG (Save the Children UK), lue le 27/12/2026
+      - titre: "International Development Association Development Financing Agreement for Financing Productive Safety Nets Project Ratification Proclamation No. 441/2005"
+        article: "préambule et art. 2"
+        jo: "Federal Negarit Gazeta, 11th Year No. 26, Addis Ababa, 18 February 2005"
+        url: https://justice.gov.et/en/law/international-development-association-development-financing-agreement-for-financing-productive-safety-nets-project-ratification-proclamation/
+        lecture: PDF officiel du MoJ (2 p., couche texte bilingue), lu le 31/12/2026
+
+  # a_reconstituer : aucune décision du MoARD sur le taux de 8 birr au registre MoJ ni sur moa.gov.et (31/12) ;
+  # seule source : étude d'ONG.
 
   - id: taux-8-birr-2008
     periode: "début 2008 (crise des prix alimentaires)"
@@ -88,14 +109,27 @@ etapes:
       l'OFSP est remplacé par le Household Asset Building Programme (HABP). Phase de cinq ans prolongée de
       six mois, « due to end in June 2015 » (PIM 2014, p. 2-1 et 2-2). PIM de la phase 3 daté de mai 2010
       (page ESMF ; non lu). Appui IDA APL III (P113220) approuvé le 22/10/2009 (rapport extérieur).
+      L'accord de financement IDA de l'APL III, signé à Addis-Abeba le 30/10/2009, est ratifié par la Chambre
+      le 01/12/2009 (Proclamation 659/2009, Negarit du 17/12/2009) ; financement additionnel signé le
+      04/05/2012, ratifié le 28/06/2012 (Proclamation 756/2012, Negarit du 27/07/2012).
     portee: rupture
-    statut: annonce
+    statut: verifie
     textes:
       - titre: "Ministry of Agriculture, PSNP Phase IV Programme Implementation Manual (déc. 2014)"
         article: "p. 2-1 et 2-2"
         cle: et-moa-pim-2014
       - titre: "Ministry of Agriculture, page « PSNP-5 PIM » (historique des versions du manuel)"
         cle: et-moa-psnp5-pim-page
+      - titre: "International Development Association Financing Agreement for Productive Safety Net APL III Project Ratification Proclamation No. 659/2009"
+        article: "préambule et art. 2"
+        jo: "Federal Negarit Gazeta, 16th Year No. 3, Addis Ababa, 17 December 2009, p. 5107"
+        url: https://justice.gov.et/en/law/international-development-association-financing-agreement-for-productive-safety-net-apl-iii-project-ratification-proclamation/
+        lecture: PDF officiel du MoJ (2 p., couche texte bilingue), lu le 31/12/2026
+      - titre: "International Development Association Additional Financing Agreement for Productive Safety Net APL III Project Ratification Proclamation No. 756/2012"
+        article: "préambule et art. 2"
+        jo: "Federal Negarit Gazeta, 18th Year No. 49, Addis Ababa, 27 July 2012, p. 6376-6377"
+        url: https://justice.gov.et/en/law/international-development-association-additional-financing-agreement-for-productive-safety-net-apl-iii-project-ratification-proclamation/
+        lecture: PDF officiel du MoJ (2 p., couche texte bilingue), lu le 31/12/2026
 
   - id: phase-4-2015
     periode: "phase 4, à compter de l'exercice éthiopien 2008 (juillet 2015) ; PIM de décembre 2014"
@@ -112,9 +146,13 @@ etapes:
       membres au plus ; 15 jours de travail au plus par adulte et par mois (§ 4.4.1-4.4.2, p. 4-5 et 4-6 ;
       p. 3-8 et fig. 3.2, p. 3-9). Principe « cash first » (p. 4-1). Taux variant par woreda, révisé chaque
       année (étude de septembre, décision en novembre, application en janvier, p. 4-6). PIM révisé de juin
-      2016 non lu. Appui IDA PSNP 4 (P146883) approuvé le 30/09/2014 (rapport extérieur).
+      2016 non lu. Appui IDA PSNP 4 (P146883) approuvé le 30/09/2014 (rapport extérieur). L'accord de
+      financement IDA de l'APL IV, signé à Addis-Abeba le 31/10/2014, est ratifié par la Chambre le 29/01/2015
+      (Proclamation 884/2015, Negarit du 23/02/2015) ; la date de début (EFY 2008) est celle du PIM.
+      Financement additionnel signé le 01/07/2016, ratifié le 07/07/2016 (Proclamation 977/2016, Negarit du
+      08/09/2016).
     portee: rupture
-    statut: annonce
+    statut: verifie
     ce_que_cherche:
       citation: "transfers will only be provided for up to five household members"
       texte: "[@et-moa-pim-2014, p. 3-8]"
@@ -122,6 +160,19 @@ etapes:
       - titre: "Ministry of Agriculture, PSNP Phase IV Programme Implementation Manual (déc. 2014)"
         article: "ch. 2 (p. 2-1, 2-6, 2-7), § 3.5 (p. 3-7 à 3-9), § 4.2.1 et 4.4 (p. 4-1, 4-5, 4-6)"
         cle: et-moa-pim-2014
+      - titre: "International Development Association Financing Agreement for Productive Safety Net APL IV Project, Ratification Proclamation No. 884/2015"
+        article: "préambule et art. 2"
+        jo: "Federal Negarit Gazette, 21st Year No. 33, Addis Ababa, 23 February 2015, p. 8145"
+        url: https://justice.gov.et/en/law/international-development-association-financing-agreement-for-productive-safety-net-apl-iv-project-ratification-proclamation/
+        lecture: PDF officiel du MoJ (2 p., couche texte bilingue, OCR médiocre en amharique), lu le 31/12/2026
+      - titre: "A Proclamation to Ratify the Additional Financing Agreement for Productive Safety Net Project IV, Proclamation No. 977/2016"
+        article: "préambule et art. 2"
+        jo: "Federal Negarit Gazette, 22nd Year No. 106, Addis Ababa, 8 September 2016, p. 9308-9309"
+        url: https://justice.gov.et/en/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-3/
+        lecture: PDF officiel du MoJ (3 p., couche texte bilingue), lu le 31/12/2026
+
+  # a_reconstituer : PIM révisé de juin 2016 introuvable sur un site officiel (moa.gov.et, srbofed.gov.et, 31/12) ;
+  # le financement additionnel de 2016 (977/2016) n'en dit pas le contenu.
 
   - id: pim-2016
     periode: "juin 2016 (PIM de la phase 4 révisé)"
@@ -135,6 +186,9 @@ etapes:
       - titre: "Ministry of Agriculture, page « PSNP-5 PIM » (historique des versions du manuel)"
         cle: et-moa-psnp5-pim-page
 
+  # annonce : manuels PSNP 5 lus sur des copies tierces (psnpesmf.wordpress.com, capacity4dev de l'UE) ;
+  # ratification de l'accord SEASN (Proclamation 1240/2021) absente du registre MoJ, copie tierce seule
+  # (mesfinbelachew.net, Q389 b : ne prouve pas). Entrée a_verifier au registre des citations.
   - id: phase-5-2021
     periode: "phase 5 (2021-2025) ; manuels de décembre 2020"
     date_effet: "2021"
@@ -169,15 +223,22 @@ etapes:
         cle: et-dpg-psnp5-summary-2021
 
   - id: psnp-6-2026
-    periode: "2026 (projet de la Banque mondiale approuvé le 3 mars 2026)"
-    date_effet: "2026-03-03"
+    periode: "2026 (accord de financement IDA signé le 20 mars 2026, Proclamation 1424/2026)"
+    date_effet: "2026-03-20"
     regime: rural
     nature: >
       Productive Safety Net Project 6 (P511478) approuvé par la Banque mondiale le 03/03/2026, clôture prévue
-      le 31/12/2031 (rapport extérieur). Manuel gouvernemental de la phase 6 non lu.
+      le 31/12/2031 (rapport extérieur). L'accord de financement IDA est signé le 20/03/2026 et ratifié par la
+      Chambre le 04/06/2026 (Proclamation 1424/2026, Negarit du 04/08/2026). Manuel gouvernemental de la
+      phase 6 non lu.
     portee: etape
-    statut: a_reconstituer
+    statut: verifie
     textes:
+      - titre: "A Proclamation to Ratify the Loan Agreement for Productive Safety Net Project 6, Proclamation No. 1424/2026"
+        article: "préambule et art. 2"
+        jo: "Federal Negarit Gazette, 32nd Year No. 50, Addis Ababa, 4 August 2026, p. 19951"
+        url: https://justice.gov.et/en/law/international-development-association-loan-agreement-proclamation-1424-2026/
+        lecture: PDF officiel du MoJ (2 p., couche texte bilingue), lu le 31/12/2026
       - titre: "World Bank, Projects & Operations (P511478)"
         cle: wb-projects-api-psnp-2026
 
@@ -188,15 +249,25 @@ etapes:
     nature: >
       Urban Productive Safety Net Program, « created in 2016 and is serving over 600,000 urban poor » (PAD3553,
       § 9) ; projet IDA P151712 approuvé le 16/12/2015 (API). Rapports extérieurs ; PIM de l'UPSNP non lu.
+      L'accord de financement IDA de l'Urban Productive Safety Net Project, signé à Addis-Abeba le 12/01/2016,
+      est ratifié par la Chambre le 05/04/2016 (Proclamation 940/2016, Negarit du 09/05/2016).
     portee: rupture
-    statut: a_reconstituer
+    statut: verifie
     textes:
+      - titre: "International Development Association Financing Agreement for the Urban Productive Safety Net Project Ratification Proclamation No. 940/2016"
+        article: "préambule et art. 2"
+        jo: "Federal Negarit Gazette, 22nd Year No. 67, Addis Ababa, 9 May 2016, p. 9050"
+        url: https://justice.gov.et/en/law/international-development-association-financing-agreement-for-the-urban-productive-safety-net-project-ratification-proclamation/
+        lecture: PDF officiel du MoJ (3 p., couche texte bilingue), lu le 31/12/2026
       - titre: "World Bank, PAD3553, Urban Productive Safety Net and Jobs Project (17/09/2020)"
         article: "§ 9"
         cle: wb-pad3553-upsnjp-2020
       - titre: "World Bank, Projects & Operations (P151712)"
         cle: wb-projects-api-psnp-2026
 
+  # a_reconstituer : ratification de l'accord UPSNJP absente du registre MoJ (31/12) ; la directive 742/2013 du
+  # ministère du Développement urbain (19/02/2021, amharique) règle le recrutement des bénéficiaires du
+  # programme urbain de sécurité alimentaire, contenu non lu (backlog : lecture par un locuteur).
   - id: upsnjp-2020
     periode: "Urban Productive Safety Net and Jobs Project (projet IDA approuvé le 30 septembre 2020)"
     date_effet: "2020-09-30"
