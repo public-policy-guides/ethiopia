@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 22,
+ "n_pages": 25,
  "pages": {
   "en/about.html": {
    "empreinte": "9a844539c8cb7de38d61cf6d1ef2d21721784444",
@@ -61,6 +61,60 @@
     "1.6 What the tax brings",
     "1.7 Not covered",
     "1.8 Related topics"
+   ]
+  },
+  "en/excise-tax/_excise.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/excise-tax/_glossaire.html": {
+   "empreinte": "40116ba5ad23579a4b368c5f3c30a14472569629",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "5a846ab3e6bb4d3f01335e61b05829d51c229761",
+   "figures": 0,
+   "mots_prose": 212,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Excise tax",
+    "Federal Negarit Gazette",
+    "Turnover tax",
+    "Value added tax (VAT)"
+   ]
+  },
+  "en/excise-tax/index.html": {
+   "empreinte": "079aa7965804cf831ea1110ca69881675df12f62",
+   "empreinte_cellules": "72074d21f1503bc53a37b160452eff8d5458766a",
+   "empreinte_titres": "4bc21a8caee1b17b6781b1bc6f3ac150e50cf3bf",
+   "figures": 0,
+   "mots_prose": 6207,
+   "n_cellules": 175,
+   "titres": [
+    "Table of contents",
+    "Excise tax",
+    "1 Excise tax",
+    "1.1 Overview",
+    "1.2 2002: the Excise Tax Proclamation No. 307/2002",
+    "1.3 How the tax is computed",
+    "1.4 Excise tax and value added tax",
+    "1.5 Reforms since 2002",
+    "1.5.1 Between 2003 and 2020: the two amending Proclamations of 2008",
+    "1.5.2 2020: the Excise Tax Proclamation No. 1186/2020",
+    "1.5.3 2023: vehicles, telecommunications and privileged imports (Proclamation 1287/2023)",
+    "1.6 The law in force at the end of 2026",
+    "1.7 Rates by product, 2002-2024",
+    "1.8 Deduction of excise paid on inputs",
+    "1.9 Exemptions and privileged imports",
+    "1.10 What the tax brings",
+    "1.11 Not covered",
+    "Legal basis",
+    "1.12 Related topics"
    ]
   },
   "en/health-insurance/_glossaire.html": {
@@ -166,16 +220,16 @@
    ]
   },
   "en/index.html": {
-   "empreinte": "2e66d0a6a06a6571f42669f809970b7ebd9c893c",
+   "empreinte": "a6f2a1b41f96ba86330755a4345bb03bed3c1b07",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "3bce60bae123044d253163b2252aed140a714136",
+   "empreinte_titres": "8570cb00d1cd0b1162c7214a0a80a45870a86315",
    "figures": 0,
-   "mots_prose": 249,
+   "mots_prose": 297,
    "n_cellules": 0,
    "titres": [
     "Ethiopia policy guide",
     "Parts",
-    "III. Value added tax",
+    "III. Generation and allocation of primary income",
     "IV. Secondary distribution of income",
     "Other pages"
    ]
@@ -313,12 +367,12 @@
    "titres": []
   },
   "en/vat/index.html": {
-   "empreinte": "b26b687e141e47779105468193036b59079646d7",
-   "empreinte_cellules": "bc5eaf9b864ba35c2445a1b236b46eefb56c364a",
-   "empreinte_titres": "65d7d307ece16b8d6650bdc62d567a363167926a",
+   "empreinte": "9ee6b047c2f1eb26a3ed1ed6ce1235ad3717bc03",
+   "empreinte_cellules": "ba0d36699cc55b235e116942d8b81e37883aa8df",
+   "empreinte_titres": "98d03183370ec81708fe9d3981cc153287df8fa8",
    "figures": 0,
-   "mots_prose": 5826,
-   "n_cellules": 193,
+   "mots_prose": 5347,
+   "n_cellules": 179,
    "titres": [
     "Table of contents",
     "Value added tax",
@@ -340,20 +394,18 @@
     "1.6.4 Refunds",
     "1.7 The turnover tax",
     "1.8 The excise tax",
-    "1.8.1 2020: the Excise Tax Proclamation No. 1186/2020",
-    "1.8.2 2023: vehicles, telecommunications and privileged imports (Proclamation 1287/2023)",
     "1.9 What the taxes bring",
     "1.10 Not covered",
     "1.11 Related topics"
    ]
   },
   "en/verification.html": {
-   "empreinte": "37a183c25642048e87574de1bde6c7b6242ab58c",
-   "empreinte_cellules": "f2ba1887bd3a889641101f5081a6753b6f8ddb22",
+   "empreinte": "65f09ec8e4b960b6acfb74fdf587b0cf83e1ad07",
+   "empreinte_cellules": "adf515fec54ac2c30c92cdb2cb7dabcddf4c99d5",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
-   "n_cellules": 21,
+   "n_cellules": 24,
    "titres": [
     "How this guide is verified"
    ]
