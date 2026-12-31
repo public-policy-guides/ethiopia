@@ -1,0 +1,10 @@
+{
+ "_excise.qmd": {
+  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7). [How this guide is verified](../verification.html)",
+  "level": 2
+ },
+ "index.qmd": {
+  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7). [How this guide is verified](../verification.html)",
+  "level": 2
+ }
+}

@@ -39,6 +39,7 @@ depot = "../../openfisca-ethiopia"
 [redistribution_core]
 chapters = [
   "vat/_vat.qmd",
+  "excise-tax/_excise.qmd",
   "income-tax/_income_tax.qmd",
   "pension-contributions/_pensions.qmd",
   "health-insurance/_health_insurance.qmd",

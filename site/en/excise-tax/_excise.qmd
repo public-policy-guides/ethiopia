@@ -1,0 +1,480 @@
+# Excise tax {#sec-excise}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+This chapter covers the [excise tax](#g-excise-tax) of Ethiopia, a federal tax charged on top of the
+[value added tax](#g-value-added-tax) on a closed list of goods and, since 2020, of services. It is levied at two
+points only: when goods are imported and when they leave the factory in which they were made; unlike the value
+added tax, it is not collected again at each later stage of distribution. The tax in its present form dates from
+the Excise Tax Proclamation No. 307/2002, which came into force on [31 December 2002](#r-excise-2002), a fortnight
+before the value added tax [@et-proc-307-2002, art. 38, p. 2023]. The law in force at the end of 2026 is the Excise
+Tax Proclamation No. 1186/2020, as amended by Proclamations No. 1229/2020 and No. 1287/2023 [@et-proc-1186-2020;
+@et-proc-1229-2020; @et-proc-1287-2023]. The value added tax and the [turnover tax](#g-turnover-tax), with which the
+excise tax was created, are set out in the [value added tax volume](../vat/index.html#sec-vat).
+
+<!-- TODO (terminologue) : notions sans ancre de glossaire, employées dans ce chapitre — excisable goods (1186 art. 2(7)), excisable services (art. 2(8)), ex-factory selling price (art. 9(3), 11), specific rate / ad valorem rate (art. 10(2), 12), licensed manufacturer (art. 15), excise stamp (art. 29), cost of production (307 art. 2(8)), new vehicle / used vehicle (1287 art. 2(1)) ; voir note-excise.md §12 -->
+
+::: {.callout-note appearance="simple"}
+## How dates are read in this chapter {#sec-excise-dates}
+
+Every Proclamation is published in the Federal [Negarit Gazeta](#g-negarit-gazeta), and its last article fixes the
+day on which it comes into force; the two dates often differ. In this chapter, "from" a date means the date of entry
+into force; the date of publication is given as such. The Proclamation of 2020 even came into force before it was
+published: it applies from its ratification by the House of Peoples' Representatives on
+[13 February 2020]{.insecable}, and was published on [17 March 2020]{.insecable}
+[@et-proc-1186-2020, art. 45, p. 12311].
+
+Two texts call for care. The amending Proclamation No. 1287/2023, published on [15 September 2023]{.insecable},
+applies from its adoption by the House, but its two language versions do not give the same day: the English text
+says "the 29 day of April 2023", the Amharic text 19 Miyazya 2015 E.C., which corresponds to
+[27 April 2023]{.insecable} [@et-proc-1287-2023, art. 3, p. 15109]. This chapter gives both and dates the amendment
+"at the end of April 2023". The Directive No. 1007/2024 of the Ministry of Finance comes into force on its
+registration with the Ministry of Justice and its upload on the website of the Ministry of Finance, and the day of
+that registration is not printed in the text [@et-mof-directive-1007-2024, art. 3]; it is referred to here as a
+directive of 2024.
+<!-- RECHERCHE ACCISE-DATE-1287 : jour d'effet de la 1287/2023, chiffre amharique de l'art. 3 (voir docs/notes/note-excise.md, §10) -->
+
+The Ministry of Justice also lists each text under its year in the Ethiopian calendar: the Proclamation of 2020 is
+No. 1186/2012 in the Amharic text, and the directive of 2024 is No. 1007/2016. The Gregorian numbering of the
+English text is used here.
+:::
+
+<!-- TODO (documentaliste) ACCISE-DATE-1287 : chiffre amharique du jour d'effet (፲፱ ou ፳፱ Miazia) et version qui fait foi en cas de discordance -->
+
+<!-- TODO (documentaliste) date d'enregistrement MoJ de la directive 1007/2024 (fiche MoJ, dépôt /2024/07/) -->
+
+## Overview {#sec-excise-overview}
+
+The excise tax applies only to what the law lists. The Proclamation of 2002 annexed a Schedule of nineteen
+headings, from sugar and soft drinks to motor vehicles, carpets and toys [@et-proc-307-2002, Schedule,
+pp. 2023(A)-(B)]; since 2020 the list is the First Schedule, whose Part I names the excisable goods and Part II the
+excisable services [@et-proc-1186-2020, art. 2(7)-(8), p. 12279]. The tax is owed by the licensed manufacturer of
+the goods, by their importer, or by the supplier of the service [@et-proc-1186-2020, art. 5(1) and 6,
+pp. 12283-12284]. It is assessed on the customs value of imported goods plus the customs duty payable on them, and
+on the ex-factory selling price of goods made in Ethiopia, excluding the value added tax
+[@et-proc-1186-2020, art. 9(2)-(3), p. 12286]. Fuel and motor vehicles at import, beer and soft drinks at
+production dominate the yield (@sec-excise-revenue).
+
+The history of the tax has two founding Proclamations, those of [2002](#r-excise-2002) and
+[2020](#r-excise-2020). Between and after them come steps and adjustments: the amendment of
+[April 2008](#r-excise-2008), which widened the import base and lowered the rates on soft drinks; the amendment of
+[the end of April 2023](#r-excise-2023), which redefined vehicles and ended privileged imports free of excise; and
+a [directive of 2024](#r-excise-dir-2024) that raised the specific rates on alcoholic beverages, tobacco and plastic
+bags.
+
+{{< include _gen/excise-overview-reformes.md >}}
+
+Three points stand out.
+
+- **The base and the nature of the rates have changed.** In 2002 the tax was assessed on the cost of production of
+  local goods and on the C.I.F. value of imports, at ad valorem rates only, from 10% to 100%
+  [@et-proc-307-2002, art. 5, p. 2012; Schedule, pp. 2023(A)-(B)]. Since 2020 it is assessed on the ex-factory
+  selling price, and the law provides for specific rates, charged per litre, kilogram or pack
+  [@et-proc-1186-2020, art. 9(3), 10(2) and 12, pp. 12286-12289]; the directive of 2024 combines the two kinds of
+  rate for beer and tobacco (@sec-excise-computation).
+- **Rates move without a new law.** Since 2020 the Minister may raise or lower a rate of the First Schedule by up
+  to 10% by directive, and the specific rates are adjusted at least once a year to take account of inflation
+  [@et-proc-1186-2020, art. 10(1)-(2), p. 12287]. The First Schedules of 2020 and 2023, which set the rates, are
+  not part of the official copies of those Proclamations identified here; the rates in force can therefore be given
+  only for beer and other fermented beverages, ready-to-drink beverages, tobacco and plastic bags, which the
+  directive of 2024 sets (@sec-excise-in-force).
+- **The tax is small beside the value added tax, but not negligible.** In 2024/25 the Ministry of Finance estimated
+  federal excise revenue at 46.0 billion birr, 32.3 billion on domestic goods and 13.7 billion on imports, or 7% of
+  federal tax revenue, against 42% for the value added tax [@et-mof-budget-efy2018, Table 3, p. 27]; the figures
+  are tabulated in the [value added tax volume](../vat/index.html#tbl-vat-revenue-fed) and discussed in
+  @sec-excise-revenue.
+
+The chapter starts with the Proclamation of 2002 (@sec-excise-2002) and the way the tax is computed today
+(@sec-excise-computation), follows the reforms of 2008, 2020 and 2023 (@sec-excise-reforms) up to the law in force
+at the end of 2026 (@sec-excise-in-force), sets out the rates product by product (@sec-excise-products), then the
+deduction of excise paid on inputs (@sec-excise-inputs), the exemptions (@sec-excise-exemptions) and the revenue
+the tax brings (@sec-excise-revenue).
+
+<!-- TODO (rédacteur) si la revue retient la 1287/2023 comme rupture (fiche § 3), le tableau en compte trois : aucune prose à réécrire, le bloc se régénère -->
+
+## 2002: the Excise Tax Proclamation No. 307/2002 {#sec-excise-2002}
+
+Before 2003, goods were taxed under the Sales and Excise Tax Proclamation No. 68/1993, as amended. The Excise Tax
+Proclamation No. 307/2002 rescinded it "as from the day on which this Proclamation becomes effective"
+[@et-proc-307-2002, art. 37, p. 2023], while excise tax that had become due before that day remained payable "in
+accordance with the Sales and Excise Tax Proclamation" [@et-proc-307-2002, art. 36, p. 2023]. The excise tax thus
+became a tax of its own, beside the value added tax that replaced the sales tax a fortnight later; how the three
+taxes of the reform of 2002 took the place of the single tax of 1993 is told in the
+[value added tax volume](../vat/index.html#sec-vat-transition).
+
+The preamble of the Proclamation gives three reasons. "To improve government revenue it has become necessary to
+impose excise tax payable on selected goods"; "this tax should be imposed on luxury goods and basic goods which are
+demand inelastic"; and "imposing the tax on goods that are hazardous to health and which are cause to social
+problems will reduce the consumption thereof" [@et-proc-307-2002, preamble, p. 2011]. The architecture that follows
+is short. The tax applies to the goods listed in the Schedule [@et-proc-307-2002, art. 3, p. 2012], whether
+imported or produced locally [@et-proc-307-2002, art. 4, p. 2012]. Its base is the cost of production for local
+goods and the C.I.F. value (cost, insurance and freight) for imports [@et-proc-307-2002, art. 5, p. 2012]; the cost
+of production covers "direct labour and raw material cost incurred in the production process, cost of indirect
+inputs and overhead costs, but does not include depreciation costs of machineries"
+[@et-proc-307-2002, art. 2(8), p. 2012]. The producer or the importer pays it [@et-proc-307-2002, art. 6(1),
+p. 2012]: the importer when clearing the goods from customs, the producer "not later than 30 days from the date of
+production" [@et-proc-307-2002, art. 6(2), p. 2013], and the producer files a declaration every 30 days
+[@et-proc-307-2002, art. 8(b), p. 2014]. The Proclamation contains no list of exemptions; it lets the Minister waive
+the tax in whole or in part "for Economic, Social or administrative reasons" [@et-proc-307-2002, art. 34, p. 2023].
+The rates are all ad valorem, from 10% on textiles and television receivers to 100% on spirits other than whisky,
+on perfumes and on cars above 1,800 cc; they are set out in full in @sec-excise-products.
+
+The Proclamation was signed on [31 December 2002]{.insecable} and entered into force the same day
+[@et-proc-307-2002, art. 38, p. 2023]. The tax was administered by the Federal Inland Revenue Authority and by the
+tax authorities of the Regional States and City Administrations [@et-proc-307-2002, art. 2(6), p. 2012].
+
+<!-- TODO (documentaliste) ACCISE-AVANT-2002 : 68/1993 et modificatifs 77/1997, 149/1998, 228/2001, 237/2001 non lus ; ce que la 307 reprend ou écarte n'est pas établi -->
+
+<!-- TODO (documentaliste) 307/2002 pdf p. 9-12 : confirmer à l'œil l'absence d'article d'exonération (note § 3.1) -->
+
+## How the tax is computed {#sec-excise-computation}
+
+This section follows a bottle of beer, a pack of cigarettes or an imported car through the law in force, the
+Proclamation of 2020 as amended, from the list of taxable goods to the payment of the tax, and shows how the excise
+tax then enters the base of the value added tax (@sec-excise-vat).
+
+The computation runs in six steps.
+
+1. **The good or service is on the list.** Only the goods of Part I and the services of Part II of the First
+   Schedule are taxable [@et-proc-1186-2020, art. 2(7)-(8) and 5(1), pp. 12279-12283].
+2. **A taxable event occurs.** For goods made in Ethiopia, the tax falls due when they are removed from the
+   manufacturer's factory, consumption within the factory counting as removal; for imports, on importation; for a
+   service, when it is supplied [@et-proc-1186-2020, art. 7(1)-(4), p. 12284].
+3. **The excisable value is set.** At import it is the customs value of the goods plus the customs duty
+   [@et-proc-1186-2020, art. 9(2), p. 12286]. At production it is the ex-factory selling price, excluding the
+   value added tax, the cost of excise stamps and the cost of returnable containers; where the sale is not at arm's
+   length, the open market value at the time of removal is used, and the excise is shown separately on the invoice
+   [@et-proc-1186-2020, art. 9(3) and 11, p. 12287]. For a service it is the fee, commission or charge payable,
+   excluding the value added tax [@et-proc-1186-2020, art. 9(4)-(5), pp. 12286-12287].
+4. **The rate is applied.** The rate is that of the First Schedule "in force at the time the liability arises"
+   [@et-proc-1287-2023, art. 2(2), p. 15108]. It may be ad valorem, specific, applied to the net quantity
+   excluding packaging [@et-proc-1186-2020, art. 12, pp. 12287-12289], or a combination of the two.
+5. **Excise paid on inputs is offset.** The excise paid on raw materials is deducted from the excise due on the
+   finished goods, except for alcohol, tobacco and sugar [@et-proc-1186-2020, art. 14, p. 12289]; the history of
+   this rule is in @sec-excise-inputs.
+6. **The tax is paid.** The manufacturer pays "not later than the 30th day of the succeeding month"; the importer
+   pays at the time of importation, the customs law applying "as if excise tax were customs duty"
+   [@et-proc-1186-2020, art. 36-37, p. 12306].
+
+::: {.callout-note title="Formulas of the excise tax"}
+Notation: $E$ is the excise tax due on a good, $V$ its excisable value (step 3), $Q$ its net quantity (litres,
+kilograms or packs), $t$ an ad valorem rate and $s$ a specific rate, in birr per unit of quantity.
+
+- Ad valorem rate: $E = t \cdot V$.
+- Specific rate: $E = s \cdot Q$.
+- Combined rate, the higher of the two: $E = \max(t \cdot V,\ s \cdot Q)$.
+- Combined rate, the sum of the two: $E = t \cdot V + s \cdot Q$.
+
+Under Directive No. 1007/2024, beer made from malt pays the higher of $t = 40\%$ and $s = 28$ birr per litre, and
+cigarettes pay $t = 30\%$ plus $s = 20$ birr per pack of 20 sticks [@et-mof-directive-1007-2024, art. 2 and
+Schedule]. Several of these values have changed since 2002 and may change again by directive; the full list of the
+rates of 2024 is in @sec-excise-in-force.
+:::
+
+Some operations fall outside the tax altogether: goods exported under customs control and exported services, goods
+destroyed with the authorisation of the tax authority, denatured alcohol, accidental losses, supplies to bodies
+exempted by law, and goods and services exempted by the Minister "due to economic, social and administrative
+reasons" [@et-proc-1186-2020, art. 8(1), pp. 12284-12285]; the exemptions properly so called, listed in the Second
+Schedule, are set out in @sec-excise-exemptions.
+
+Since 2020 a licence is required to manufacture excisable goods, to import goods that must bear a stamp and to
+supply excisable services [@et-proc-1186-2020, art. 15(1), pp. 12289-12290], and the goods that must bear an excise
+stamp are designated by directive of the Minister [@et-proc-1186-2020, art. 29, pp. 12301-12302]. The tax authority
+refunds excise on written application when the conditions of the law are met [@et-proc-1186-2020, art. 30,
+pp. 12302-12304].
+
+<!-- TODO (documentaliste) art. 15-35 de la 1186/2020 lus par intitulé seulement (licence, pénalités, appels) ; conditions de remboursement de l'art. 30 non dépouillées -->
+
+### Excise tax and value added tax {#sec-excise-vat}
+
+The two taxes add up, but not symmetrically. At import, the value on which the value added tax is charged is the
+customs value plus "the amount of any duty, excise tax, and other fiscal charge, and any fee or other charge,
+payable in respect of the import" [@et-proc-1341-2024, art. 27(1)(b), pp. 16019-16020]: the excise tax is part of
+the base of the value added tax. At production, conversely, the excisable value is the ex-factory selling price
+excluding the value added tax [@et-proc-1186-2020, art. 9(3)(a), p. 12286]: the value added tax is not part of the
+base of the excise tax.
+
+::: {.callout-note title="Value added tax on an imported excisable good"}
+Notation: $C$ is the customs value of the good, $D$ the customs duty payable on it, $t$ the ad valorem excise rate,
+$E$ the excise tax and $B$ the base of the value added tax at import.
+
+$$E = t \cdot (C + D), \qquad B = C + D + E = (1 + t)\,(C + D).$$
+
+The value added tax is charged on $B$ at the rate set by the value added tax law. Other charges payable on import
+also enter $B$ [@et-proc-1341-2024, art. 27(1)(b)].
+:::
+
+Two further rules tie the taxes together. Goods that are excisable under the Proclamation of 2020 are excluded from
+the rule that taxes remote sales made through an electronic platform [@et-proc-1341-2024, art. 23(2)(d),
+pp. 16015-16016], and excise stamps affixed or printed on excisable goods are exempt from the value added tax
+[@et-reg-596-2026, item 17]. The value added tax itself is set out in the
+[value added tax volume](../vat/index.html#sec-vat).
+
+## Reforms since 2002 {#sec-excise-reforms}
+
+In twenty-four years the excise tax has had only one new law, the Proclamation of [2020](#r-excise-2020); around it,
+two amending Proclamations in 2008, a short extension of a transitional period in 2020, an amendment in 2023 and,
+since 2020, directives that adjust the rates. This section follows them in order: the amendments of 2008
+(@sec-excise-amend-2008), the Proclamation of 2020 (@sec-excise-2020) and the amendment of 2023 (@sec-excise-2023).
+
+After the amendment of 2023, the excise has changed through its rates rather than its law: a
+[directive of 2024](#r-excise-dir-2024) replaced the specific rates on alcoholic beverages, tobacco and plastic bags,
+as set out in @sec-excise-in-force. The register below gives every text date by date.
+
+{{< include _gen/excise-reforms-registre.md >}}
+
+### Between 2003 and 2020: the two amending Proclamations of 2008 {#sec-excise-amend-2008}
+
+Between 2003 and 2020, the Proclamation of 2002 was amended twice, both times in 2008. The first amendment, the
+Excise Tax (Amendment) Proclamation No. 570/2008, came into force on its publication on
+[11 April 2008](#r-excise-2008) [@et-proc-570-2008, art. 4]. It made three changes. It widened the base of imports,
+which became "cost, insurance, freight (C.I.F) and customs duty payable thereon" [@et-proc-570-2008, art. 2(1),
+p. 4036], so that the excise was no longer charged on a value net of the duty. It replaced five headings of the
+Schedule, lowering the rates on soft drinks, powder soft drinks and bottled water and adding jet fuel to the
+heading for motor fuel, whose rate it left unchanged [@et-proc-570-2008, art. 2(3), p. 4037]; the rates are given
+in @sec-excise-products. And it created a deduction of the excise paid on imported inputs for textiles produced in
+a factory and for vehicles assembled locally [@et-proc-570-2008, art. 2(2), pp. 4036-4037], described in
+@sec-excise-inputs.
+
+The second, the Excise Tax (Amendment) Proclamation No. 610/2008, in force on its publication on
+[25 December 2008](#r-excise-2008-proc), concerned procedure only. The Ethiopian Revenues and Customs Authority
+replaced the Federal Inland Revenue Authority; the producer was to file a declaration every 30 days "and
+simultaneously pay the tax"; administrative penalties could be waived under directives of the tax authority; the
+time limit for appeals was fixed; and a tax officer who delayed a case without reason incurred personal liability
+[@et-proc-610-2008, art. 2(1)-(5), pp. 4383-4385]. It changed neither rate nor base.
+
+### 2020: the Excise Tax Proclamation No. 1186/2020 {#sec-excise-2020}
+
+The Excise Tax Proclamation No. 1186/2020, published on 17 March 2020, applies from its ratification by the House of
+Peoples' Representatives on [13 February 2020](#r-excise-2020) [@et-proc-1186-2020, art. 45, pp. 12278-12311]. It
+repeals and replaces the Proclamation of 2002 [@et-proc-1186-2020, art. 44(1), p. 12311]. Its preamble gives three
+reasons. The first is "to review the type of goods on which excise tax has been collected and impose the tax on
+goods and services that are believed to be luxury, hazardous to health, causes social problems as well as on basic
+goods which are demand inelastic". The second concerns the base: the "replacement of the current excise tax which
+was assessed on production cost by ex-factory price will alleviate the problem encountered by taxpayers due to lack
+of predictability on the amount of tax they are liable to pay". The third is general: "to overcome the problems
+encountered in collecting proper excise tax due to shortcomings in the current excise tax proclamation, it has
+become necessary to introduce a new law" [@et-proc-1186-2020, preamble, p. 12278].
+
+Before 2020, the tax applied to goods only, on their cost of production or import value, at ad valorem rates fixed
+in the Proclamation. From [13 February 2020](#r-excise-2020), it also applies to excisable services supplied in
+Ethiopia [@et-proc-1186-2020, art. 5(1)(c), p. 12283]; goods made in Ethiopia are taxed on their ex-factory selling
+price [@et-proc-1186-2020, art. 9(3), p. 12286]; rates may be specific as well as ad valorem
+[@et-proc-1186-2020, art. 12, pp. 12287-12289]; and the rates of the First Schedule can move without a new
+Proclamation in two ways: the Minister may by directive change them by up to 10%, and the specific rates are
+adjusted at least once a year to take account of inflation [@et-proc-1186-2020, art. 10(1)-(2), p. 12287]. The
+Proclamation also introduces the licence of manufacturers, importers and suppliers and the excise stamp
+[@et-proc-1186-2020, art. 15 and 29, pp. 12289-12302], and extends the deduction of excise paid on inputs to all
+goods except alcohol, tobacco and sugar (@sec-excise-inputs). The way these rules combine is set out in
+@sec-excise-computation.
+
+Two transitional rules eased the change. Imports under letters of credit opened before the Proclamation remained
+under the old law for six months [@et-proc-1186-2020, art. 43(3)-(4), pp. 12310-12311], and those already in
+business could continue without a licence for six months [@et-proc-1186-2020, art. 43(1), p. 12310]. The Excise Tax
+(Amendment) Proclamation No. 1229/2020, published on 2 December 2020 and effective from its ratification on
+[12 November 2020](#r-excise-2020-amend), extended that period "due to COVID-19 pandemic crisis", allowing
+manufacturing without a licence "until March 9th, 2021" [@et-proc-1229-2020, preamble and art. 2-3,
+pp. 12911-12913].
+
+The rates are those of the First Schedule, and the exemptions those of the Second; neither Schedule is part of the
+official copy of the Proclamation identified here. This chapter therefore gives no excise rate for 2020.
+<!-- RECHERCHE ACCISE-TAUX-1186 : First Schedule (taux) de la 1186/2020 (voir docs/notes/note-vat.md, §9) -->
+<!-- TODO (documentaliste) : taux lus sur une copie tierce en OCR (R) — boissons, bières, spiritueux, tabac,
+véhicules : à confirmer sur un fac-similé complet du Negarit 26th Year No. 25 ; non publiables en l'état. -->
+
+<!-- TODO (documentaliste) RECHERCHE ACCISE-TAUX-1186 : First et Second Schedule de la 1186/2020 (Negarit 26th Year No. 25 complet, pages après 12311) -->
+
+### 2023: vehicles, telecommunications and privileged imports (Proclamation 1287/2023) {#sec-excise-2023}
+
+Between 2020 and 2023, the only amendment was the extension of the licence period. The Excise Tax
+(Amendment) Proclamation No. 1287/2023 was published on 15 September 2023. Its preamble gives three reasons: "it has
+become necessary to lower the exaggerated excise tax rate imposed on imported new vehicles and some other items";
+"it is found not proper to grant persons and organizations with special tax and duty privileges to also import
+goods on which excise tax is imposed because of the damage they inflict on the environment free of excise tax"; and
+"imposing excise tax on telecommunication services will help generate more revenue to finance development
+activities carried out by the Government" [@et-proc-1287-2023, preamble, p. 15106].
+
+The amendment first redefines its terms. Ethyl alcohol is alcohol "of purity of 80 degrees or more". A new vehicle
+is one assembled locally from imported kits, or a built-up vehicle of tariff headings 87.02 to 87.05 and 87.11 that
+reaches Ethiopian customs within three Gregorian calendar years, counting the year of manufacture, with no more than
+4,000 km driven abroad; for other vehicles the period is four years. Any other vehicle is a used vehicle, whose age
+is counted from its year of manufacture to the year of its arrival [@et-proc-1287-2023, art. 2(1), pp. 15107-15108].
+It then provides that the rate is that of the First Schedule "in force at the time the liability arises"
+[@et-proc-1287-2023, art. 2(2), p. 15108]; leaves the start of the excise tax on edible animal or vegetable fats and
+oils to a decision of the Ministry of Finance on the advice of the Ministry of Health [@et-proc-1287-2023, art. 2(3),
+p. 15108]; and grants exemptions only to goods "which meet the conditions set out under the Second Schedule"
+[@et-proc-1287-2023, art. 2(4), p. 15109]. Goods to be imported free of taxes and duties under a bank permit obtained
+before the amendment remain outside it if imported within two months of its entry into force
+[@et-proc-1287-2023, art. 2(5), p. 15109].
+
+The amendment applies from [the end of April 2023](#r-excise-2023), before its publication. The English text applies
+from "the date of its adoption by the House of Peoples Representatives on the 29 day of April 2023"; the Amharic text
+from 19 Miyazya 2015 E.C., which corresponds to [27 April 2023]{.insecable} [@et-proc-1287-2023, art. 3, p. 15109].
+The new rates, for vehicles, telecommunication services and the other goods it covers, are in its First Schedule,
+which is not part of the official copy identified here; this chapter therefore gives no rate for 2023.
+<!-- Art. 3 lu sur le fac-similé le 27/12 : « ፲፱ » (19) Miyazya ; la couche texte lit « 09 ». Version qui fait foi
+en cas de discordance (Proclamation sur le Negarit, primauté de l'amharique ?) non vérifiée. -->
+<!-- RECHERCHE ACCISE-1287-SCHEDULES : First et Second Schedule de la 1287/2023 (voir docs/notes/note-excise.md, §10) -->
+<!-- TODO (documentaliste) : les baisses de taux de 2023 (véhicules, sucre, sel, carburant, éthanol) et le taux des télécoms ne sont connus que par le rapport MoF 2024 (A, printed p. 60-61) : non publiables comme droit avant lecture du Negarit 29th Year No. 39 complet -->
+
+<!-- TODO (documentaliste) RECHERCHE ACCISE-1287-SCHEDULES : First et Second Schedule de la 1287/2023 (Negarit 29th Year No. 39, p. 15111 et suivantes) -->
+
+<!-- TODO (documentaliste) ACCISE-DATE-1287 : jour d'effet (voir section des dates) -->
+
+## The law in force at the end of 2026 {#sec-excise-in-force}
+
+On 31 December 2026 the excise tax is governed by the Proclamation No. 1186/2020, as amended by Proclamation
+No. 1229/2020, whose extension of the licence period lapsed on 9 March 2021, and by Proclamation No. 1287/2023
+[@et-proc-1186-2020; @et-proc-1229-2020, art. 2; @et-proc-1287-2023]. No later amending Proclamation is identified.
+<!-- RECHERCHE ACCISE-MODIFICATIFS : modificatifs de la 1186/2020 et directives de taux postérieurs à la 1007/2024 (voir docs/notes/note-excise.md, §10) -->
+The only rates established on an official text are those of Directive No. 1007/2024, made under the annual inflation
+adjustment of article 10(2). The Ministry of Finance adjusted the specific rates "imposed on the alcoholic beverages;
+tobacco and tobacco products as well as plastic bags using the annual national gross product deflator data from 2020
+to 2023 fiscal year", and replaced them by the Schedule of the directive [@et-mof-directive-1007-2024, preamble and
+art. 2]. That Schedule covers five families only: beer, other fermented beverages, ready-to-drink beverages, tobacco
+products and plastic bags (@tbl-excise-dir-2024). The rates of all the other headings, among them soft drinks,
+bottled water, sugar, salt, fuel, motor vehicles, telecommunication services, edible fats and oils and textiles, are
+not established here on an official text.
+
+{{< include _gen/excise-in-force-etat-du-droit.md >}}
+
+{{< include _gen/excise-in-force-tableau-valeurs.md >}}
+
+The tax is owed by licensed manufacturers of excisable goods, by importers of excisable goods and by suppliers of
+excisable services [@et-proc-1186-2020, art. 6, pp. 12283-12284]. The number of licensed manufacturers, importers and
+suppliers is not given in this chapter.
+
+<!-- TODO (documentaliste) ACCISE-MODIFICATIFS : directive de taux spécifiques postérieure à la 1007/2024 (le budget EFY 2018 la dit révisée) ; directives 1004/2024 (timbres), 1071, 1072, 1079/2025 non lues -->
+
+<!-- TODO (documentaliste) directive du MoF fixant le début de l'accise sur les matières grasses (1287 art. 5(3)) : non trouvée -->
+
+## Rates by product, 2002-2024 {#sec-excise-products}
+
+This section gives, product by product, every rate established on an official text, in the order of their weight in
+the revenue: fuel and motor vehicles, taxed mostly at import, then beer, soft drinks and tobacco, taxed mostly at
+production (@sec-excise-revenue). The table below gives the Schedule of 2002 and its amendment of 2008, one column
+per text; it has no column for 2020, whose Schedule is not part of the official copy identified here
+(@sec-excise-2020).
+
+{{< include _gen/excise-products-tableau-valeurs.md >}}
+
+**Fuel.** Motor fuel paid 30% under the Schedule of 2002, a rate kept in 2008 when jet fuel was added to the heading
+[@et-proc-307-2002, Schedule, p. 2023(A); @et-proc-570-2008, art. 2(3), p. 4037]. Since 2020, the tax on petroleum
+products falls due on importation, unless the Minister grants special permits by directive
+[@et-proc-1186-2020, art. 7(4)(a), p. 12284]. The rates applied since 2020 are not established on an official text.
+<!-- TODO (documentaliste) taux du carburant depuis 2020 (le rapport MoF 2024 et le budget EFY 2018, A, citent 15 %) : à sourcer sur le First Schedule de la 1186/2020 ou de la 1287/2023 -->
+
+**Motor vehicles.** In 2002 cars, station wagons, utility vehicles, jeeps, pick-ups and motorised caravans paid 30%
+up to 1,300 cc, 60% from 1,301 to 1,800 cc and 100% above 1,800 cc [@et-proc-307-2002, Schedule, pp. 2023(A)-(B)]; the
+amendment of 2008 did not touch these rates. The amendment of 2023 defines new and used vehicles by age and mileage
+(@sec-excise-2023), and its preamble announces lower rates on imported new vehicles; the rates of 2020 and 2023 are
+not established on an official text.
+
+**Alcoholic beverages and tobacco.** The Schedule of 2002 taxed beer and stout, wine and whisky at 50%, other
+alcoholic drinks at 100%, alcohol of 80 degrees or more at 75%, cigarettes and other manufactured tobacco at 75% and
+tobacco leaf at 20% [@et-proc-307-2002, Schedule, pp. 2023(A)-(B)]. The directive of 2024 combines an ad valorem and
+a specific rate: beer pays the higher of the two, the rates being lower for beer made from local barley or local
+inputs, while tobacco products pay both (@tbl-excise-dir-2024).
+
+**Soft drinks, water, sugar and salt.** The amendment of 2008 lowered soft drinks and powder soft drinks from 40% to
+30% and bottled water from 30% to 20%; sugar (33%) and salt (30%) kept their rates of 2002
+[@et-proc-570-2008, art. 2(3), p. 4037; @et-proc-307-2002, Schedule, pp. 2023(A)-(B)]. Their later rates are not
+established on an official text.
+
+**Plastic bags.** Plastic bags were not in the Schedule of 2002. The directive of 2024 taxes them at 103 birr per
+kilogram [@et-mof-directive-1007-2024, Schedule].
+
+**Telecommunication services.** The amendment of 2023 gives the taxation of telecommunication services as one of its
+reasons [@et-proc-1287-2023, preamble, p. 15106]. Excisable services are those listed in Part II of the First
+Schedule [@et-proc-1186-2020, art. 2(8), p. 12279]; the heading and the rate for telecommunication services are
+not established on an official text.
+
+The rest of the Schedule of 2002, perfumes, jewellery, household appliances, carpets, asbestos, clocks and watches,
+dolls and toys, is given in the table (@tbl-excise-schedule-2002).
+
+<!-- TODO (documentaliste) taux des véhicules par cylindrée et propulsion, carburant, sucre, sel, télécoms (First Schedule 2020 et 2023) : voir RECHERCHE ACCISE-TAUX-1186 et ACCISE-1287-SCHEDULES -->
+
+<!-- TODO (documentaliste) accise sur les carburants 2010-2023 (montant fixe appliqué par l'EPSE selon une étude MoF/IFS) : décision primaire introuvable ; ne rien publier -->
+
+## Deduction of excise paid on inputs {#sec-excise-inputs}
+
+A manufacturer who uses excisable goods as inputs would, without relief, pay the excise twice: once on the input and
+once on the finished product. The deduction was born with the amendment of [April 2008](#r-excise-2008), which
+provided that "in calculating the Excise Tax payable on textile and textile products locally produced in a factory
+and vehicles assembled locally, the tax paid on import of inputs that are used to produce such goods shall be
+deducted" [@et-proc-570-2008, art. 2(2), pp. 4036-4037]. It then covered two industries only, and only excise paid
+at import.
+
+Under the Proclamation of 2020, "the excise tax paid on the raw materials shall be offset against the excise tax
+payable on the finished goods" [@et-proc-1186-2020, art. 14(1), p. 12289]. The deduction is no longer tied to an
+industry or to imported inputs.
+
+The Proclamation of [2020](#r-excise-2020) thus made general what 2008 had granted to two industries, with one
+exception: the offset "shall not apply to alcohol, tobacco and sugar" [@et-proc-1186-2020, art. 14(2), p. 12289]. The
+texts identified give no reason for the exception.
+
+## Exemptions and privileged imports {#sec-excise-exemptions}
+
+The Proclamation of [2002](#r-excise-2002) had no list of exemptions. It gave the Minister the power to waive the tax
+in whole or in part "for Economic, Social or administrative reasons or for reasons specified under Article 42 (b) of
+the Income Tax Proclamation No. 286/2002" [@et-proc-307-2002, art. 34, p. 2023]. The Proclamation of
+[2020](#r-excise-2020) introduced a list: goods exempted under the Second Schedule are outside the tax
+[@et-proc-1186-2020, art. 8(1)(a), pp. 12284-12285].
+
+Beside the operations outside the tax (@sec-excise-computation), two rules apply to exempt goods. Goods imported free
+of excise and later put to another use bear the excise at the rate in force at that time
+[@et-proc-1186-2020, art. 33, p. 12305]. Goods supplied to the persons listed under items 2 and 3 of the Second
+Schedule must be marked [@et-proc-1186-2020, art. 29(3), pp. 12301-12302]. The Second Schedule itself is not part of
+the official copy of the Proclamation identified here, and its content is not given.
+
+The amendment of [the end of April 2023](#r-excise-2023) narrowed the exemptions in two ways. Exemptions are now
+granted only to goods meeting the conditions of the Second Schedule [@et-proc-1287-2023, art. 2(4), p. 15109], and the
+preamble explains that "it is found not proper to grant persons and organizations with special tax and duty
+privileges to also import goods on which excise tax is imposed because of the damage they inflict on the environment
+free of excise tax" [@et-proc-1287-2023, preamble, p. 15106]. Goods to be imported free of duties under a bank permit
+obtained before the amendment kept their treatment if imported within two months [@et-proc-1287-2023, art. 2(5),
+p. 15109]; the amendment as a whole is set out in @sec-excise-2023.
+
+<!-- TODO (documentaliste) contenu du Second Schedule de la 1186/2020 et de la 1287/2023 (exonérations, conditions) : non conservé ; l'énoncé du rapport MoF 2024 sur les investisseurs (A) n'est pas publiable comme droit -->
+
+## What the tax brings {#sec-excise-revenue}
+
+The federal budget gives the only official figures by type of excise. For 2024/25 (2017 E.C.), the Ministry of
+Finance estimated excise revenue at 46.0 billion birr, 32.3 billion on domestic goods and 13.7 billion on imports,
+7% of federal tax revenue [@et-mof-budget-efy2018, Table 3, p. 27]; the table, with the value added tax and the
+turnover tax, is in the [value added tax volume](../vat/index.html#tbl-vat-revenue-fed). These are estimates made
+for the next budget, not audited outturn, and the gap with the budget voted for the same year shows how uncertain they
+are: excise on imports had been budgeted at 31.3 billion birr, against an estimate of 13.7 billion
+[@et-mof-budget-efy2018, Table 3, p. 27].
+
+The budget plan for 2025/26 (2018 E.C.) gives the composition by product. It forecasts 49.5 billion birr of excise
+on domestic goods, of which 18.6 billion on beer, 9.8 billion on soft drinks, 6.8 billion on tobacco, 4.9 billion on
+sugar and 2.4 billion on alcoholic drinks other than beer; and 111.1 billion on imports, of which 80.7 billion on
+fuel, 20.1 billion on motor vehicles and 5.9 billion on textiles [@et-mof-budget-efy2018, pp. 51-52]. On these
+forecasts, fuel alone would bring half of all excise revenue, and fuel and motor vehicles together more than
+three fifths; beer would remain the first source of excise on domestic production. These are planned amounts, not
+results.
+
+<!-- TODO (rédacteur) : la série en % du PIB de l'étude MoF/IFS (2014/15-2022/23, Table A.2) n'est publiable qu'en famille « études », dans un encadré titré par sa source, après documentation de l'incohérence de ses sous-colonnes (note § 7) -->
+
+<!-- TODO (données) saisir le détail par produit du plan EFY 2018 (budget EFY 2018 vol. I, printed p. 51-52) et le total des recettes fiscales fédérales prévues pour 2018 (Table 3, printed p. 27 ; non relevé dans la note) ; PIB 2025/26 pour la part du PIB -->
+
+<!-- TODO (documentaliste) série d'exécution budgétaire des accises 2003-2025 (MoF Annual Fiscal Performance) introuvable -->
+
+<!-- TODO (documentaliste) l'accise sur les télécommunications n'apparaît pas comme ligne du budget (peut-être dans « autres ») -->
+
+## Not covered {#sec-excise-limits}
+
+This chapter gives no rates for 2020 and 2023 other than those set by the directive of 2024, since the Schedules of
+the two Proclamations are not part of the official copies identified here. It does not describe the sales and excise
+tax of 1993 to 2002 beyond its repeal. The excise tax on khat, Proclamation No. 767/2012, is a distinct tax and is
+not covered. The directives on excise stamps and on the administration of the tax (No. 1004/2024, 1071/2025,
+1072/2025 and 1079/2025) and the regulation of the Council of Ministers provided for by article 42(1) of the
+Proclamation of 2020 are not summarised. The surtax and the social welfare levy charged on imports are other levies
+and fall outside this chapter.
+
+<!-- TODO (documentaliste) : 767/2012 (khat), directives 1004/2024, 1071, 1072, 1079/2025 et règlement d'application (art. 42(1)) non lus -->
+
+## Legal basis {.unnumbered}
+
+{{< include _gen/excise-base-legislative.md >}}
