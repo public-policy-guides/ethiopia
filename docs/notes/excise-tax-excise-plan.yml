@@ -1,0 +1,369 @@
+# Plan du chapitre « Excise tax » (volume excise-tax, site/en/excise-tax/_excise.qmd) — architecte, 31/12/2026.
+# Matière : docs/notes/note-excise.md (7 textes MoJ lus) et la section « The excise tax » de site/en/vat/_vat.qmd
+# (l. 421-472), déplacée ici (un fait raconté une seule fois ; la TVA garde un renvoi, voir la fiche .md).
+# Fiche d'accompagnement : docs/notes/excise-tax-excise-plan.md (ruptures, classement, étapes de dispositifs/excise.yml,
+# règle de datation, questions). dispositifs/excise.yml n'existe pas encore : les ids de paramètres et d'étapes
+# cités ci-dessous sont ceux que la fiche propose (§ 6) ; contrôle fait avec un dispositif provisoire hors dépôt.
+# Consignes en français (internes) ; titres et texte publié en anglais.
+chapitre:
+  titre: Excise tax
+  ancre: sec-excise
+  prefixe: excise
+dispositif: dispositifs/excise.yml
+qmd: site/en/excise-tax/_excise.qmd
+date_etat: "2026-12-31"
+langue: en
+sections:
+  # --- Ouverture : le schéma n'a pas de prose de chapitre ; le rédacteur place le paragraphe d'ouverture sous
+  # le titre du chapitre, avant cet encadré (même forme que _vat.qmd, l. 7-26).
+  - id: dates
+    titre: How dates are read in this chapter
+    type: autre
+    etablit: le lecteur sait lire les dates et les numéros de texte avant le premier tableau
+    prose:
+      - >-
+        OUVERTURE (sous le titre du chapitre, avant l'encadré) : objet — l'accise fédérale, impôt perçu en plus de la
+        TVA sur une liste fermée de biens (depuis 2020 aussi de services), à l'importation et à la sortie d'usine ; le
+        texte fondateur (Excise Tax Proclamation No. 307/2002, en vigueur le 31/12/2002, art. 38) et la loi en vigueur
+        (1186/2020 modifiée par 1229/2020 et 1287/2023). Renvoi au volume TVA pour la TVA et la turnover tax.
+      - >-
+        ENCADRÉ (callout-note appearance=simple, titre de la section dedans comme dans _vat.qmd) : (1) chaque
+        proclamation fixe à son dernier article le jour d'entrée en vigueur ; « from » = entrée en vigueur, la date de
+        publication est dite comme telle ; la 1186/2020 entre en vigueur à sa ratification (13/02/2020), avant sa
+        publication (17/03/2020) [art. 45] ; (2) la 1287/2023 : version anglaise 29 avril 2023, version amharique
+        19 Miyazya 2015 E.C. = 27 avril 2023, publiée le 15/09/2023 [art. 3] — dire les deux, sans trancher ;
+        (3) la directive 1007/2024 entre en vigueur à son enregistrement au ministère de la Justice, jour non porté au
+        texte (art. 3) ; (4) numérotation grégorienne du texte anglais (1186/2020 = 1186/2012 E.C. ; directive
+        1007/2024 = 1007/2016 E.C.).
+    todo:
+      - "(documentaliste) ACCISE-DATE-1287 : chiffre amharique du jour d'effet (፲፱ ou ፳፱ Miazia) et version qui fait foi en cas de discordance"
+      - "(documentaliste) date d'enregistrement MoJ de la directive 1007/2024 (fiche MoJ, dépôt /2024/07/)"
+
+  - id: overview
+    titre: Overview
+    type: en_bref
+    etablit: >-
+      ce que taxe l'accise, sur quelle valeur, qui la paie ; deux lois fondatrices (2002, 2020) et leurs étapes ;
+      ce qui commande la recette (carburants, bière, véhicules) et pourquoi les taux en vigueur ne sont connus qu'en partie
+    prose:
+      - >-
+        L'essentiel en un paragraphe : un impôt sur une liste fermée (Schedule de 2002 : 19 rubriques ; First Schedule
+        de 2020, biens Part I et services Part II), dû par le fabricant, l'importateur ou le fournisseur de services
+        (1186 art. 5(1), 6) ; valeur imposable = valeur en douane + droits à l'importation, prix départ-usine hors TVA
+        à la production (art. 9(2)-(3)). Puis la phrase d'annonce du tableau des réformes (deux ruptures, entre
+        elles et après elles des étapes : 570/2008, 1287/2023, directive 1007/2024).
+      - >-
+        Trois points (liste, gras en tête) : (1) la valeur imposable est passée du coût de production au prix
+        départ-usine, et du tout ad valorem (10 % à 100 %, 2002) aux taux spécifiques et mixtes (2020, 2024) ;
+        (2) les taux bougent sans loi : directive du ministre (±10 %) et indexation annuelle des taux spécifiques
+        (art. 10(1)-(2)) ; les annexes de taux de 2020 et 2023 ne sont pas dans la copie officielle conservée, si bien
+        que le chapitre ne donne de taux en vigueur que pour la bière, les boissons fermentées, le tabac et les sacs
+        plastique (directive 1007/2024) ; (3) le poids : renvoi chiffré à @sec-excise-revenue (accise ≈ 46,0 Md birr
+        estimés en 2024/25, 7 % des recettes fiscales fédérales, chiffre déjà publié au chapitre TVA,
+        tbl-vat-revenue-fed — le citer, ne pas le recalculer).
+      - "Plan du chapitre en une phrase (renvois @sec-excise-2002 … @sec-excise-revenue)."
+    blocs:
+      - type: reformes
+        legende: >-
+          The excise tax: the two founding Proclamations (2002, 2020); the amending texts of 2008, 2023 and 2024 are
+          steps, set out in the sections that follow.
+    todo:
+      - "(rédacteur) si la revue retient la 1287/2023 comme rupture (fiche § 3), le tableau en compte trois : aucune prose à réécrire, le bloc se régénère"
+
+  - id: "2002"
+    titre: "2002: the Excise Tax Proclamation No. 307/2002"
+    type: mise_en_place
+    etablit: >-
+      l'antécédent (taxe sur les ventes et accise de 1993) et l'architecture d'origine : une liste fermée de biens,
+      des taux ad valorem, une valeur imposable au coût de production ou CAF, une dispense ministérielle pour seule
+      exonération
+    prose:
+      - >-
+        Antécédent : la 307/2002 abroge la Sales and Excise Tax Proclamation 68/1993 (as amended) le jour de son entrée
+        en vigueur (art. 37) ; l'accise exigible avant reste due selon la loi de 1993 (art. 36). Le contenu du régime
+        1993-2002 n'est pas lu : ne rien en dire au-delà. Le paquet de 2002 (TVA, TOT, accise) et la question des
+        quinze jours entre le 31/12/2002 et le 15/01/2003 sont au volume TVA : renvoi à sec-vat-transition, sans
+        redire.
+      - >-
+        Ce que la loi cherche, par ses mots (préambule, p. 2011 : « to improve government revenue… », « luxury goods
+        and basic goods which are demand inelastic », « goods that are hazardous to health… will reduce the consumption
+        thereof »). Architecture (une phrase par point, chacun rattaché à son article) : champ = biens du Schedule (art.
+        3-4), à l'importation et à la production locale ; valeur = coût de production défini par l'art. 2(8) (sans
+        amortissement des machines) ou CAF (art. 5) ; redevable : producteur ou importateur (art. 6(1)) ; échéance :
+        dédouanement, ou 30 jours après la production (art. 6(2)) ; déclaration tous les 30 jours (art. 8(b)) ;
+        aucune liste d'exonérations, seulement la dispense du ministre « for Economic, Social or administrative
+        reasons » (art. 34). Les taux : 19 rubriques, de 10 % (textiles, récepteurs de télévision) à 100 %
+        (spiritueux autres, parfums, voitures > 1 800 cm³) : renvoi au tableau de @sec-excise-products.
+      - "Entrée en vigueur le 31/12/2002, jour de sa signature (art. 38) ; autorité fiscale : FIRA et autorités régionales (art. 2(6))."
+    todo:
+      - "(documentaliste) ACCISE-AVANT-2002 : 68/1993 et modificatifs 77/1997, 149/1998, 228/2001, 237/2001 non lus ; ce que la 307 reprend ou écarte n'est pas établi"
+      - "(documentaliste) 307/2002 pdf p. 9-12 : confirmer à l'œil l'absence d'article d'exonération (note § 3.1)"
+
+  - id: computation
+    titre: How the tax is computed
+    type: calcul
+    etablit: >-
+      la chaîne de liquidation de la loi en vigueur (1186/2020 modifiée), de la liste des biens au paiement, et la
+      façon dont l'accise entre dans la base de la TVA
+    prose:
+      - "Objet : comment une bouteille de bière, un paquet de cigarettes ou une voiture importée paient l'accise sous la loi en vigueur."
+      - >-
+        Chaîne en étapes numérotées, chacune rattachée à son article de la 1186/2020 : (1) le bien ou le service
+        figure au First Schedule, Part I ou II (art. 2(7)-(8), 5(1)) ; (2) fait générateur : sortie d'usine
+        (consommation sur place assimilée), importation, fourniture du service (art. 7(1)-(4)) ; (3) valeur imposable
+        : valeur en douane + droits de douane (art. 9(2)) ; prix départ-usine hors TVA, timbres et emballages consignés
+        (art. 9(3), 11) ; prix du service hors TVA (art. 9(4)-(5)) ; (4) taux du First Schedule en vigueur au fait
+        générateur (art. 5(2) dans la rédaction de la 1287) : ad valorem, spécifique sur la quantité nette (art. 12)
+        ou mixte ; (5) imputation de l'accise payée sur les matières premières, sauf alcool, tabac et sucre (art. 14,
+        renvoi @sec-excise-inputs) ; (6) paiement le 30 du mois suivant (fabricant) ou à l'importation, la loi
+        douanière s'appliquant « as if excise tax were customs duty » (art. 36-37).
+      - >-
+        Formules en symboles (notation unique : V valeur imposable, Q quantité nette, t taux ad valorem, s taux
+        spécifique) : E = t·V ; E = s·Q ; mixte « le plus élevé des deux » E = max(t·V, s·Q) ; mixte additif
+        E = t·V + s·Q. Les égalités datées viennent de la directive 1007/2024 (bière de malt : t = 40 %, s = 28 birr/l,
+        le plus élevé ; cigarettes : t = 30 % + s = 20 birr par paquet de 20) — une seule fois, ici ; l'état du droit
+        renvoie.
+      - >-
+        Hors champ (art. 8(1)) en une phrase : exportations sous contrôle douanier, services exportés, biens détruits
+        avec autorisation, alcool dénaturé, pertes accidentelles, fournitures aux entités exonérées par la loi, dispense
+        ministérielle ; les exonérations proprement dites : @sec-excise-exemptions.
+      - >-
+        Administration en deux phrases, après l'économique : licence du fabricant, de l'importateur de biens à timbre et
+        du fournisseur de services (art. 15(1)) ; timbres fiscaux sur les biens désignés par directive (art. 29) ;
+        remboursement sur demande (art. 30, conditions non dépouillées : ne pas les décrire).
+    sous_sections:
+      - id: vat
+        titre: Excise tax and value added tax
+        type: autre
+        etablit: les deux impôts se cumulent ; l'accise est dans la base de la TVA à l'importation, la TVA hors de la base de l'accise à la production
+        prose:
+          - >-
+            Base TVA à l'importation = valeur en douane + droits + accise + autres charges (1341/2024 art. 27(1)(b)) ;
+            base de l'accise à la production hors TVA (1186 art. 9(3)(a)) ; formule de la cascade à l'importation :
+            V_TVA = VD + D + E, avec E = t·(VD + D). Les biens soumis à accise sont exclus de la règle de vente à
+            distance par plateforme (1341 art. 23(2)(d)) et les timbres d'accise sont exonérés de TVA (règlement
+            596/2026, item 17). Renvoi au volume TVA pour la TVA elle-même.
+    todo:
+      - "(documentaliste) art. 15-35 de la 1186/2020 lus par intitulé seulement (licence, pénalités, appels) ; conditions de remboursement de l'art. 30 non dépouillées"
+
+  - id: reforms
+    titre: Reforms since 2002
+    type: reformes
+    etablit: >-
+      ce qui change entre la loi de 2002 et celle de 2020, et ce qu'y ajoute l'amendement de 2023 ; les textes date
+      par date
+    prose:
+      - "Objet en une phrase : une seule loi nouvelle (2020) en vingt-quatre ans ; entre-temps des amendements et, depuis 2020, des directives de taux."
+      - >-
+        Phrase d'entre-temps finale (2023-2026) : aucune proclamation modificative trouvée au MoJ après la 1287/2023 ;
+        les taux spécifiques ont bougé par la directive 1007/2024 (renvoi @sec-excise-in-force) ; renvoi au registre.
+    blocs:
+      - type: registre
+        titre: "Excise tax: texts date by date, 2002-2024"
+        ancres: all
+    sous_sections:
+      - id: amend-2008
+        titre: "Between 2003 and 2020: the two amending Proclamations of 2008"
+        type: autre
+        etablit: "une étape (570/2008 : base d'importation, taux des boissons, imputation des intrants) et un ajustement de procédure (610/2008)"
+        prose:
+          - >-
+            Entre 2003 et 2020, … : la 570/2008, en vigueur à sa publication le 11/04/2008 (art. 4), ajoute les droits de
+            douane à la valeur imposable des importations (art. 2(1), nouvel art. 5(2)) ; baisse les boissons gazeuses
+            et en poudre (40 → 30 %), l'eau en bouteille (30 → 20 %), ajoute le kérosène aviation à la rubrique des
+            carburants (30 % inchangé) (art. 2(3)) — chiffres au tableau de @sec-excise-products, ne pas les
+            répéter ; crée l'imputation pour textiles et véhicules assemblés localement (art. 2(2), renvoi
+            @sec-excise-inputs). Objet de la loi : non relevé (pas de préambule dans la note) — ne pas en prêter un.
+          - >-
+            La 610/2008 (25/12/2008) : procédure seulement — ERCA à la place de la FIRA, déclaration et paiement
+            simultanés tous les 30 jours, renonciation aux pénalités par directive, délai d'appel, responsabilité de
+            l'agent fiscal (art. 2(1)-(5)) ; aucun changement de taux ni de base.
+      - id: "2020"
+        titre: "2020: the Excise Tax Proclamation No. 1186/2020"
+        type: autre
+        etablit: >-
+          la seconde loi fondatrice : ce qu'elle cherche (ses mots), avant → après (valeur, champ, nature des taux,
+          licences, timbres), son entrée en vigueur avant publication et ses dispositions transitoires
+        prose:
+          - >-
+            Reprendre et compléter le texte de _vat.qmd § sec-vat-1186 (l. 429-447), sans redite avec @sec-excise-computation
+            : ce que la loi cherche (préambule p. 12278 : imposer « goods and services that are believed to be luxury,
+            hazardous to health, causes social problems as well as… basic goods which are demand inelastic » ; le prix
+            départ-usine « will alleviate the problem encountered by taxpayers due to lack of predictability » ;
+            « shortcomings in the current excise tax proclamation »). Contexte : objet non relevé dans des sources de
+            l'époque (aucune dans la note) — s'en tenir au préambule.
+          - >-
+            Avant → après, en un paragraphe « Before 2020 … ; from 13 February 2020 … » : biens seuls → biens et services
+            (art. 5(1)(c)) ; coût de production → prix départ-usine (art. 9(3)) ; ad valorem → ad valorem, spécifique ou
+            mixte (art. 12), taux modifiables par directive (±10 %) et taux spécifiques indexés au moins une fois l'an
+            (art. 10) ; licence et timbres nouveaux (art. 15, 29) ; abrogation de la 307 (art. 44(1)) ; entrée en vigueur
+            le 13/02/2020 à la ratification, publication le 17/03/2020 (art. 45).
+          - >-
+            Transition : importations sous lettres de crédit ouvertes avant la loi : six mois sous l'ancienne loi (art.
+            43(3)-(4)) ; six mois sans licence (art. 43(1)), délai porté au 9 mars 2021 par la 1229/2020 en vigueur le
+            12/11/2020 « due to COVID-19 pandemic crisis » (préambule, art. 2-3) — une phrase, l'ajustement ne fait pas
+            section.
+          - >-
+            Constat des annexes (phrase de droit, pas de récit de recherche) : le First Schedule (taux) et le Second
+            (exonérations) ne figurent pas dans la copie officielle conservée ; le chapitre ne donne donc aucun taux de
+            2020.
+        todo:
+          - "(documentaliste) RECHERCHE ACCISE-TAUX-1186 : First et Second Schedule de la 1186/2020 (Negarit 26th Year No. 25 complet, pages après 12311) — ancre RECHERCHE à reprendre de _vat.qmd l. 441"
+      - id: "2023"
+        titre: "2023: vehicles, telecommunications and privileged imports (Proclamation 1287/2023)"
+        type: autre
+        etablit: >-
+          l'amendement de 2023 par ses trois motifs (taux des véhicules neufs importés, fin des importations
+          privilégiées en franchise, accise sur les télécommunications) et ce que ses articles lus changent
+        prose:
+          - >-
+            Déplacer ici le texte de _vat.qmd § sec-vat-1287 (l. 449-471) : publication le 15/09/2023, préambule (trois
+            citations), définitions (alcool éthylique ≥ 80°, véhicule neuf : CBU des positions 87.02-87.05 et 87.11
+            arrivés dans les trois années civiles, ≤ 4 000 km, quatre années pour les autres ; véhicule usagé) (art.
+            2(1)) ; taux du First Schedule « in force at the time the liability arises » (art. 2(2)) ; matières grasses
+            alimentaires : début de la perception fixé par le MoF sur avis du ministère de la Santé (art. 2(3)) ;
+            exonérations par le seul Second Schedule (art. 2(4)) ; biens importés en franchise avec permis bancaire
+            antérieur et importés dans les deux mois : loi non applicable (art. 2(5), nouvel art. 43(5)).
+          - >-
+            Dates d'effet : les deux versions, dites comme telles (anglais 29 avril 2023 ; amharique 19 Miyazya 2015 E.C.
+            = 27 avril 2023) ; la date du registre suit la règle de la fiche (§ 6). Les nouveaux taux (véhicules,
+            télécommunications, sucre, sel, carburant) ne sont pas dans la copie officielle conservée : phrase de droit,
+            aucun chiffre (les baisses citées par le rapport MoF 2024 restent hors du texte publié).
+        todo:
+          - "(documentaliste) RECHERCHE ACCISE-1287-SCHEDULES : First et Second Schedule de la 1287/2023 (Negarit 29th Year No. 39, p. 15111 et suivantes)"
+          - "(documentaliste) ACCISE-DATE-1287 : jour d'effet (voir section des dates)"
+
+  - id: in-force
+    titre: The law in force at the end of 2026
+    type: etat_du_droit
+    etablit: >-
+      la loi en vigueur au 31/12/2026 (1186/2020 modifiée), les seuls taux établis sur texte (directive 1007/2024) et
+      ce qui reste inconnu ; les redevables
+    prose:
+      - >-
+        L'état du droit au 31 December 2026 : 1186/2020 modifiée par 1229/2020 (disposition épuisée le 9/3/2021) et
+        1287/2023 ; aucune loi modificative postérieure trouvée. Taux établis sur texte : seulement ceux de la
+        directive 1007/2024, prise sur l'art. 10(2) (indexation sur le déflateur du PIB 2020-2023, considérants) :
+        bière, boissons fermentées et prêts à boire, tabac, sacs plastique (tableau). Toutes les autres rubriques
+        (boissons non alcoolisées, sucre, sel, carburants, véhicules, télécommunications, matières grasses, textiles…) :
+        phrase de droit « not established here on an official text ».
+      - >-
+        Redevables : fabricants titulaires d'une licence, importateurs, fournisseurs de services imposables (art. 6) ;
+        population couverte non mesurée (aucun effectif de licenciés dans la note) — le dire en une phrase, sans
+        chiffre.
+    blocs:
+      - type: etat_du_droit
+      - type: tableau_valeurs
+        label: tbl-excise-dir-2024
+        legende: "Excise rates set by Directive No. 1007/2024, by tariff heading"
+        orientation: parametres_en_lignes
+        entete: Rate
+        format_date: mois   # directive 1007/2024 : jamais datée au jour (fiche § 6)
+        ids: [dir_biere_malt_taux, dir_biere_malt_birr_l, dir_biere_orge_locale_taux, dir_biere_orge_locale_birr_l,
+              dir_biere_locale_75_taux, dir_biere_locale_75_birr_l, dir_fermentees_taux, dir_fermentees_birr_l,
+              dir_pret_a_boire_taux, dir_pret_a_boire_birr_l, dir_cigarettes_taux, dir_cigarettes_birr_paquet,
+              dir_cigares_tabacs_taux, dir_cigares_tabacs_birr_kg, dir_sacs_plastique_birr_kg]
+    todo:
+      - "(documentaliste) ACCISE-MODIFICATIFS : directive de taux spécifiques postérieure à la 1007/2024 (le budget EFY 2018 la dit révisée) ; directives 1004/2024 (timbres), 1071, 1072, 1079/2025 non lues"
+      - "(documentaliste) directive du MoF fixant le début de l'accise sur les matières grasses (1287 art. 5(3)) : non trouvée"
+
+  - id: products
+    titre: "Rates by product, 2002-2024"
+    type: autre
+    etablit: >-
+      l'accise vue produit par produit — carburants, véhicules, boissons, tabac, sacs plastique, télécommunications —
+      avec la suite complète des taux établis sur texte et les trous
+    prose:
+      - >-
+        Objet : la suite complète des taux par produit, dans l'ordre du poids budgétaire (carburants et véhicules
+        à l'importation, bière et boissons gazeuses à la production : renvoi @sec-excise-revenue). Le tableau donne le
+        Schedule de 2002 et ses modifications de 2008, une colonne par texte ; aucune colonne 2020 (annexe non
+        conservée).
+      - >-
+        Paragraphes courts, gras en tête, un par produit : **Fuel** : 30 % en 2002 et 2008, kérosène aviation ajouté
+        en 2008 ; depuis 2020 le fait générateur est l'importation sauf permis spécial (art. 7(4)(a)) ; taux postérieurs
+        non établis sur texte. **Vehicles** : 30 / 60 / 100 % selon la cylindrée (≤ 1 300, 1 301-1 800, > 1 800 cm³) en
+        2002 ; définitions neuf/usagé de 2023 (renvoi @sec-excise-2023) ; taux 2020 et 2023 non établis.
+        **Alcoholic beverages and tobacco** : 2002 (bière, vin, whisky 50 %, autres 100 %, alcool pur 75 %, cigarettes
+        75 %, feuille 20 %) ; 2024 : renvoi @tbl-excise-dir-2024. **Plastic bags** : absents en 2002, 103 birr/kg en
+        2024. **Telecommunications** : taxées depuis 2023 (préambule 1287) ; taux non établi sur texte. Le reste du
+        Schedule (parfums, bijoux, appareils ménagers, tapis, amiante, montres, jouets) est au tableau.
+    blocs:
+      - type: tableau_valeurs
+        label: tbl-excise-schedule-2002
+        legende: "Ad valorem excise rates of the Schedule, 2002 and 2008"
+        orientation: parametres_en_lignes
+        dates: ["2002-12-31", "2008-04-11"]
+        entete: Heading
+        ids: [av_sucre, av_boissons_gazeuses, av_boissons_poudre, av_eau_bouteille, av_biere, av_vin, av_whisky,
+              av_autres_alcools, av_alcool_pur, av_tabac_feuille, av_tabac_manufacture, av_sel, av_carburants,
+              av_parfums, av_textiles, av_bijoux, av_lave_vaisselle, av_machines_laver, av_magnetoscopes,
+              av_televiseurs_cameras, av_recepteurs_tv, av_vehicules_1300, av_vehicules_1800, av_vehicules_plus,
+              av_tapis, av_amiante, av_montres, av_jouets]
+    todo:
+      - "(documentaliste) taux des véhicules par cylindrée et propulsion, carburant, sucre, sel, télécoms (First Schedule 2020 et 2023) : voir RECHERCHE ACCISE-TAUX-1186 et ACCISE-1287-SCHEDULES"
+      - "(documentaliste) accise sur les carburants 2010-2023 (montant fixe appliqué par l'EPSE selon une étude MoF/IFS) : décision primaire introuvable ; ne rien publier"
+
+  - id: inputs
+    titre: Deduction of excise paid on inputs
+    type: secondaire
+    etablit: l'imputation de l'accise sur intrants, née en 2008 pour deux industries et généralisée en 2020 sauf alcool, tabac et sucre
+    prose:
+      - "Née de la 570/2008 (art. 2(2), nouvel art. 7(6)) : textiles produits en usine et véhicules assemblés localement déduisent l'accise payée à l'importation de leurs intrants."
+      - "Le mécanisme sous la 1186/2020 : l'accise payée sur les matières premières s'impute sur celle du produit fini (art. 14(1))."
+      - "Son évolution propre : généralisée en 2020, avec l'exclusion de l'alcool, du tabac et du sucre (art. 14(2)) ; objet non relevé (aucun motif dans les textes lus)."
+
+  - id: exemptions
+    titre: Exemptions and privileged imports
+    type: secondaire
+    etablit: >-
+      des exonérations sans liste en 2002 (dispense du ministre) à une liste annexée en 2020, puis à la fin des
+      importations privilégiées en franchise en 2023 ; ce que l'on ne sait pas faute d'annexe
+    prose:
+      - "Née de… : 2002, aucune liste, dispense du ministre pour raisons économiques, sociales ou administratives (307 art. 34) ; 2020, Second Schedule (1186 art. 8(1)(a))."
+      - >-
+        Le mécanisme : hors champ de l'art. 8(1) (renvoi @sec-excise-computation, ne pas redire) ; biens importés en
+        franchise puis affectés à un autre usage : accise due au taux du moment (art. 33) ; marquage des biens livrés
+        aux personnes des nos 2 et 3 du Second Schedule (art. 29(3)) ; Second Schedule non conservé : son contenu n'est
+        pas donné.
+      - >-
+        Son évolution propre : 2023, exonération par le seul Second Schedule (1287 art. 2(4)) et, par les mots du
+        préambule, fin des importations en franchise par les personnes à privilèges fiscaux (citation) ; mesure
+        transitoire des deux mois (art. 2(5)) — renvoi @sec-excise-2023 pour le récit, ici la règle seule.
+    todo:
+      - "(documentaliste) contenu du Second Schedule de la 1186/2020 et de la 1287/2023 (exonérations, conditions) : non conservé ; l'énoncé du rapport MoF 2024 sur les investisseurs (A) n'est pas publiable comme droit"
+
+  - id: revenue
+    titre: What the tax brings
+    type: rendement
+    etablit: >-
+      le poids de l'accise dans les recettes fédérales et sa composition par produit, en prévisions budgétaires
+      (famille budgétaire), avant toute étude
+    prose:
+      - >-
+        Budgétaire d'abord : l'estimation 2024/25 (32,3 Md birr sur biens produits, 13,7 Md à l'importation) est déjà
+        au tableau tbl-vat-revenue-fed du volume TVA : la citer avec renvoi, ne pas la retabuler. Puis la composition
+        prévue pour 2025/26 (plan EFY 2018) : 49,5 Md birr sur la production (bière 18,6 ; boissons gazeuses 9,8 ;
+        tabac 6,8 ; sucre 4,9…) et 111,1 Md à l'importation (carburants 80,7 ; automobiles 20,1 ; textiles 5,9…)
+        [budget EFY 2018, détail printed p. 51-52] — ce sont des prévisions : le dire, avec l'écart 2017 budget /
+        estimation à l'importation (31,3 contre 13,7 Md) comme mesure de l'incertitude.
+      - >-
+        Familles séparées : la série en % du PIB de l'étude MoF/IFS (2014/15-2022/23) est une étude économique, à part,
+        dans un encadré ou une sous-section titrée par sa source — seulement après documentation de l'incohérence de
+        ses sous-colonnes (note § 7) ; sinon rien.
+    todo:
+      - "(données) saisir le détail par produit du plan EFY 2018 (budget EFY 2018 vol. I, printed p. 51-52) et le total des recettes fiscales fédérales prévues pour 2018 (Table 3, printed p. 27 ; non relevé dans la note) ; PIB 2025/26 pour la part du PIB"
+      - "(documentaliste) série d'exécution budgétaire des accises 2003-2025 (MoF Annual Fiscal Performance) introuvable"
+      - "(documentaliste) l'accise sur les télécommunications n'apparaît pas comme ligne du budget (peut-être dans « autres »)"
+
+  - id: limits
+    titre: Not covered
+    type: autre
+    etablit: ce que le chapitre ne couvre pas, pour que le lecteur ne prenne pas un silence pour une absence de règle
+    prose:
+      - >-
+        En une phrase par point : les taux de 2020 et 2023 hors directive 1007/2024 ; le contenu du régime 1993-2002 ;
+        l'impôt sur le khat (767/2012, impôt distinct, non lu) ; les directives sur les timbres et la gestion de
+        l'accise (1004/2024, 1071, 1072, 1079/2025) ; le règlement d'application (art. 42(1)) ; la surtaxe et le social
+        welfare levy à l'importation (autres prélèvements).
+base_legislative: true

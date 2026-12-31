@@ -1,16 +1,16 @@
 # Value added tax {#sec-vat}
 
 <!-- Un dispositif principal, la taxe sur la valeur ajoutée fédérale (taux normal, taux zéro et exonérations,
-seuil d'immatriculation, retenue par l'acheteur), et ses deux compagnons de la réforme de 2002 : la turnover tax
-des petits contribuables et l'accise. Chaque valeur est reliée à un texte : voir dispositifs/tva.yml et la note
+seuil d'immatriculation, retenue par l'acheteur), et la turnover tax des petits contribuables (réforme de 2002) ;
+l'accise a son volume (site/en/excise-tax/_excise.qmd et son dispositif) depuis le 31/12/2026. Chaque valeur est reliée à un texte : voir dispositifs/tva.yml et la note
 documentaire docs/notes/note-vat.md (statuts V seulement ; ce qui est R reste en TODO). -->
 
 This chapter covers the federal [value added tax](#g-value-added-tax) of Ethiopia, a tax on the consumption of goods and services
 collected at each stage of production and distribution, from the Value Added Tax Proclamation No. 285/2002,
 which created it [@et-proc-285-2002], to the Value Added Tax Proclamation No. 1341/2024, which replaced it
 [@et-proc-1341-2024]: its standard rate, the zero rate, the exemptions and the registration threshold. It also
-covers the two taxes introduced alongside it at the turn of 2003, the [turnover tax](#g-turnover-tax) on traders too small to
-register and the [excise tax](#g-excise-tax) on selected goods.
+covers the [turnover tax](#g-turnover-tax), introduced alongside it at the turn of 2003, on traders too small to
+register; the [excise tax](#g-excise-tax) on selected goods, the third tax of that reform, has its own volume.
 
 ::: {.callout-note appearance="simple"}
 ## How dates are read in this chapter
@@ -71,8 +71,8 @@ Indirect taxes bring half of a small tax take. In 2023/24 all levels of governme
   birr of taxes, 6.1% of GDP; indirect taxes, VAT foremost, made up 52% of it (@sec-vat-revenue).
 
 The chapter follows the tax in time, from the sales tax it replaced (@sec-vat-before) to the law in force at
-the end of 2026 (@sec-vat-in-force), then turns to the turnover tax (@sec-vat-tot) and the excise tax
-(@sec-vat-excise).
+the end of 2026 (@sec-vat-in-force), then turns to the turnover tax (@sec-vat-tot); the excise tax has its own
+volume (@sec-vat-excise).
 
 ## Before 2003: the sales and excise tax {#sec-vat-before}
 
@@ -420,55 +420,11 @@ contrôler. -->
 
 ## The excise tax {#sec-vat-excise}
 
-The excise tax is levied on selected goods, alongside the value added tax. The Excise Tax Proclamation
-No. 307/2002 came into force on [31 December 2002](#r-excise-2002) and rescinded the Sales and Excise Tax
-Proclamation No. 68/1993 [@et-proc-307-2002, art. 37].
-<!-- TODO (documentaliste) : taux de la 307/2002 (Schedule) et amendements 570/2008, 610/2008, 767/2012 (khat)
-non lus ; rien ne peut être dit des taux 2002-2020. -->
-
-### 2020: the Excise Tax Proclamation No. 1186/2020 {#sec-vat-1186}
-
-The Excise Tax Proclamation No. 1186/2020, published on 17 March 2020, applies from its ratification by the House of
-Peoples' Representatives on [13 February 2020](#r-excise-2020) [@et-proc-1186-2020, art. 45, pp. 12278-12311]. It
-repeals and replaces the Proclamation of 2002 [@et-proc-1186-2020, art. 44(1)]. The rates are those of its First
-Schedule, and they can move without a new Proclamation in two ways: the Minister may by directive change them by
-up to 10%, and the Authority adjusts the specific rates at least once a year to take account of inflation
-[@et-proc-1186-2020, art. 10(1)-(2)]. Imports under letters of credit opened before the Proclamation remain under
-the old law for six months [@et-proc-1186-2020, art. 43(3)-(4)]. The First Schedule, which sets the rates, and the
-Second, which sets the exemptions, are not identified here in an official copy; this chapter therefore gives no
-excise rate.
-<!-- RECHERCHE ACCISE-TAUX-1186 : First Schedule (taux) de la 1186/2020 (voir docs/notes/note-vat.md, §9) -->
-<!-- TODO (documentaliste) : taux lus sur une copie tierce en OCR (R) — boissons, bières, spiritueux, tabac,
-véhicules : à confirmer sur un fac-similé complet du Negarit 26th Year No. 25 ; directive 1007/2024 (ajustement
-des taux spécifiques), non lue. -->
-
-The Excise Tax (Amendment) Proclamation No. 1229/2020, published on 2 December 2020 and effective from its
-ratification on [12 November 2020](#r-excise-2020-amend), allowed manufacturing without a licence "until March 9th,
-2021" [@et-proc-1229-2020, art. 2, pp. 12911-12913].
-
-### 2023: vehicles, telecommunications and privileged imports (Proclamation 1287/2023) {#sec-vat-1287}
-
-The Excise Tax (Amendment) Proclamation No. 1287/2023 was published on
-[15 September 2023](#r-excise-2023). Its preamble gives three
-reasons: "it has become necessary to lower the exaggerated excise tax rate imposed on imported new vehicles and some
-other items"; "it is found not proper to grant persons and organizations with special tax and duty privileges to
-also import goods on which excise tax is imposed because of the damage they inflict on the environment free of
-excise tax"; and "imposing excise tax on telecommunication services will help generate more revenue"
-[@et-proc-1287-2023, preamble, pp. 15106-15110]. It defines ethyl alcohol, new vehicles (built-up vehicles of
-headings 87.02 to 87.05 and 87.11 arriving at customs within three calendar years and with no more than 4,000 km,
-four years otherwise) and used vehicles [@et-proc-1287-2023, art. 2(1)]; provides that the rate is that of the First
-Schedule "in force at the time the liability arises" [@et-proc-1287-2023, art. 2(2)]; leaves the start of the excise
-tax on edible fats and oils to a decision of the Ministry of Finance on the advice of the Ministry of Health; and
-grants exemptions only through the Second Schedule [@et-proc-1287-2023, art. 2(3)-(4)].
-
-The English and Amharic versions give different dates of entry into force. The English text applies from "the
-date of its adoption by the House of Peoples Representatives on the 29 day of April 2023"; the Amharic text from
-19 Miyazya 2015 E.C., which corresponds to [27 April 2023]{.insecable} [@et-proc-1287-2023, art. 3, p. 15109].
-The new rates for vehicles and telecommunications are not identified here in an official copy.
-<!-- Art. 3 lu sur le fac-similé le 27/12 : « ፲፱ » (19) Miyazya ; la couche texte lit « 09 ». Version qui fait foi
-en cas de discordance (Proclamation sur le Negarit, primauté de l'amharique ?) non vérifiée. -->
-<!-- TODO (documentaliste) : nouveaux taux (véhicules, télécoms) à sourcer sur le Negarit
-29th Year No. 39 complet.  -->
+The excise tax came into force on [31 December 2002](../excise-tax/index.html#sec-excise-2002), a fortnight before the
+value added tax, and is charged on top of it on a closed list of goods and, since 2020, of services, at import and
+when goods leave the factory. Its history, its computation and the rates known from official texts are set out in
+the [excise tax volume](../excise-tax/index.html#sec-excise), which also explains how the two taxes combine on
+imports.
 
 ## What the taxes bring {#sec-vat-revenue}
 
@@ -540,23 +496,19 @@ print(": Federal revenue from VAT, excise and turnover tax in 2024/25 (2017 E.C.
 
 ## Not covered {#sec-vat-limits}
 
-This chapter does not give the rates of the sales tax before 2003, nor the excise rates, nor the content of the
+This chapter does not give the rates of the sales tax before 2003, nor the content of the
 schedules of the 2024 Proclamation, which is printed in Amharic only. The Regulations of 2002 and 2025 are summarised
 only for the points cited; the procedural directives (fiscal invoices, withholding) are not covered.
 
-::: {.chronologie-repliable titre="Value added tax, turnover tax and excise tax: texts date by date, 2002-2026"}
+::: {.chronologie-repliable titre="Value added tax and turnover tax: texts date by date, 2002-2026"}
 
 | Effect | Scope | Text and articles | Before → after |
 |:--|:--|:--|:--|
 | [31 December 2002]{.insecable} []{#r-tot-2002} | break | Turnover Tax Proclamation No. 308/2002, art. 3-5, 7, 41 [@et-proc-308-2002] | Sales tax → turnover tax on persons not registered for VAT: 2% on goods; 2% or 10% on services |
-| [31 December 2002]{.insecable} []{#r-excise-2002} | break | Excise Tax Proclamation No. 307/2002, art. 37 [@et-proc-307-2002] | Sales and Excise Tax Proclamation 68/1993 → excise tax |
 | [15 January 2003]{.insecable} []{#r-vat-2003} | break | Value Added Tax Proclamation No. 285/2002, art. 7, 8, 16, 65, 66 [@et-proc-285-2002] | Sales tax → VAT at 15%; zero rate; exemptions; registration above 500,000 birr |
 | [25 December 2008]{.insecable} []{#r-vat-2008} | step | VAT (Amendment) Proclamation No. 609/2008, art. 7(5), 8(2)(a) [@et-proc-609-2008] | Withholding by the buyer; housing exemption limited to dwellings used for two years |
 | [25 December 2008]{.insecable} []{#r-tot-2008} | adjustment | Turnover Tax (Amendment) Proclamation No. 611/2008 [@et-proc-611-2008] | Procedure: authority, returns and payment, waiver of penalties |
 | [13 August 2019]{.insecable} []{#r-vat-2019} | step | VAT (Amendment) Proclamation No. 1157/2019, art. 2 [@et-proc-1157-2019] | Withholding of the whole tax → 50%; monthly or quarterly periods; credit for capital goods |
-| [13 February 2020]{.insecable} []{#r-excise-2020} | break | Excise Tax Proclamation No. 1186/2020, art. 10, 43-45 [@et-proc-1186-2020] | Proclamation 307/2002 → new excise law; rates adjustable by directive |
-| [12 November 2020]{.insecable} []{#r-excise-2020-amend} | adjustment | Excise Tax (Amendment) Proclamation No. 1229/2020, art. 2 [@et-proc-1229-2020] | Manufacturing without licence allowed until 9 March 2021 |
-| [27 April 2023]{.insecable} (Amharic text; published [15 September 2023]{.insecable}) []{#r-excise-2023} | step | Excise Tax (Amendment) Proclamation No. 1287/2023, art. 2 [@et-proc-1287-2023] | Definitions of new and used vehicles; rate in force when liability arises; exemptions by Second Schedule only |
 | [20 June 2024]{.insecable} []{#r-vat-dir-2024} | adjustment | Directive No. 1006/2024, art. 2-3 and Annex [@et-dir-1006-2024] | Exemptions by directive rewritten: cereals, agricultural inputs, injera, bread, milk, leased capital goods, nets, condoms; others withdrawn |
 | 2024 (published [21 August 2024]{.insecable}) []{#r-vat-2024} | break | Value Added Tax Proclamation No. 1341/2024, art. 8-12, 73-75 [@et-proc-1341-2024] | Threshold 500,000 → 2,000,000 birr; schedules of zero-rated and exempt supplies; repeal of 285/2002 |
 | [5 September 2024]{.insecable} []{#r-vat-dir-2024-water} | adjustment | Directive No. 1021/2024, art. 2 [@et-dir-1021-2024] | Domestic electricity exempt up to 200 kWh and water up to 15 m³ a month |

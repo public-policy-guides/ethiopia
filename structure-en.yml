@@ -17,7 +17,7 @@ site:
   bibliography:
   - references.json
   - ../references.json
-  objet: Ethiopia's value added tax, income tax on employment income, business profit tax, pension contributions, health
+  objet: Ethiopia's value added tax, excise tax, income tax on employment income, business profit tax, pension contributions, health
     insurance and Productive Safety Net Programme, each value dated and tied to the Proclamation, Regulation or programme manual that set it.
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
@@ -38,15 +38,27 @@ parties:
   volumes:
   - slug: vat
     titre: Value added tax
-    resume: The VAT Proclamation of 2002, its standard rate and registration threshold, the turnover tax for small
-      businesses and excise duties, Proclamation by Proclamation to the VAT Proclamation of 2024.
+    resume: The VAT Proclamation of 2002, its standard rate and registration threshold and the turnover tax for small
+      businesses, Proclamation by Proclamation to the VAT Proclamation of 2024.
     chapitres:
     - index.qmd
     - _vat.qmd
     annexes:
     - _glossaire.qmd
     adjacent_topics:
+    - {topic: Excise tax, volume: excise-tax}
     - {topic: Income tax on employment income, volume: income-tax}
+  - slug: excise-tax
+    titre: Excise tax
+    resume: The Excise Tax Proclamation of 2002 and its schedule of rates, its replacement in 2020, the amendments of
+      2008 and 2023 and the inflation adjustment of the specific rates in 2024.
+    chapitres:
+    - index.qmd
+    - _excise.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Value added tax, volume: vat}
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
   resume: Current taxes on income, social contributions paid by employees and employers, and social transfers.
