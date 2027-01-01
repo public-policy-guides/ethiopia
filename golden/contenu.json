@@ -73,18 +73,28 @@
    "titres": []
   },
   "en/excise-tax/_glossaire.html": {
-   "empreinte": "40116ba5ad23579a4b368c5f3c30a14472569629",
+   "empreinte": "12443c3eed4851eeee6457485bc020a67ed21a1f",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "5a846ab3e6bb4d3f01335e61b05829d51c229761",
+   "empreinte_titres": "49a32867e60af59c83aa0f3a02905285bd9c7d46",
    "figures": 0,
-   "mots_prose": 212,
+   "mots_prose": 740,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
     "Glossary",
+    "Ad valorem rate",
+    "Cost of production",
+    "Ex-factory selling price",
+    "Excisable goods",
+    "Excisable services",
+    "Excise stamp",
     "Excise tax",
     "Federal Negarit Gazette",
+    "Licensed manufacturer",
+    "New vehicle",
+    "Specific rate",
     "Turnover tax",
+    "Used vehicle",
     "Value added tax (VAT)"
    ]
   },
@@ -93,7 +103,7 @@
    "empreinte_cellules": "72074d21f1503bc53a37b160452eff8d5458766a",
    "empreinte_titres": "4bc21a8caee1b17b6781b1bc6f3ac150e50cf3bf",
    "figures": 0,
-   "mots_prose": 6207,
+   "mots_prose": 6218,
    "n_cellules": 175,
    "titres": [
     "Table of contents",
@@ -310,12 +320,12 @@
    "titres": []
   },
   "en/psnp/index.html": {
-   "empreinte": "81cdcaaedec9b5a98ca4423e976270ae0b47d597",
-   "empreinte_cellules": "2ffcd8152a49b146011e55635c27e811649b0902",
+   "empreinte": "e02c3156a4e421a201001ecdf9d222cd0ba1eb8c",
+   "empreinte_cellules": "9d4d67a46d22216395cb70348e2a8a57de63e203",
    "empreinte_titres": "835e385dbcab0958842d6f4742d65cf21ffed04e",
    "figures": 0,
    "mots_prose": 3780,
-   "n_cellules": 121,
+   "n_cellules": 127,
    "titres": [
     "Table of contents",
     "Productive Safety Net Programme",
@@ -400,8 +410,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "65f09ec8e4b960b6acfb74fdf587b0cf83e1ad07",
-   "empreinte_cellules": "adf515fec54ac2c30c92cdb2cb7dabcddf4c99d5",
+   "empreinte": "d1fb7a3b81b2b729dc7d2b5a7989252b5e9a8a77",
+   "empreinte_cellules": "0e0b6b5965927b0ee2d3c72f2c1c664d9d462153",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,

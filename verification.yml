@@ -22,3 +22,14 @@ chapters:
         sha256: 82cdd52f42370aa60f3f55db039172df583ec4a8c1df16f17b091ebd51a78116
         date: 2026-12-31
         anchor: sec-vat-in-force
+  excise-tax/_excise.qmd:
+    source_checks:
+      - id: excise-beer-2002-wb
+        claim: "beer and stout taxed at 50% under the Schedule of 2002"
+        value: "50 (column Tax Rate (%))"
+        source: "World Bank, Fiscal Incidence Analysis for Ethiopia (2020), Table A.6 (PDF p. 54): \"All types of beer & stout ... 50\" (Tax Rate (%))"
+        issuer: World Bank
+        copy: corpus/tiers/wb-fiscal-incidence-ethiopia.pdf
+        sha256: 82cdd52f42370aa60f3f55db039172df583ec4a8c1df16f17b091ebd51a78116
+        date: 2027-01-01
+        anchor: sec-excise-products

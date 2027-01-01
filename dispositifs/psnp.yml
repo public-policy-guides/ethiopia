@@ -24,6 +24,8 @@
 
 id: psnp
 titre: Productive Safety Net Programme (PSNP)
+traductions:
+  en: {titre: Productive Safety Net Programme (PSNP)}
 etapes:
   # annonce : aucun texte de l'État ne fonde la New Coalition (registre MoJ, 31/12) ; seul le PIM 2014 la rapporte.
   - id: new-coalition-2003
@@ -36,12 +38,21 @@ etapes:
       identify key actions to break the cycle of emergency appeals—which saved lives but did little to
       protect household assets—and comprehensively address food insecurity » (PIM 2014, § 2.1, p. 2-1).
       Document fondateur de la Coalition non lu.
+    traductions:
+      en:
+        periode: "2003 (after the drought of 2002/2003)"
+        nature: >-
+          After the drought of 2002/2003, the government formed the New Coalition for Food Security "to
+          identify key actions to break the cycle of emergency appeals—which saved lives but did little to
+          protect household assets—and comprehensively address food insecurity" (PIM 2014, § 2.1, p. 2-1).
     portee: etape
     statut: annonce
     textes:
       - titre: "Ministry of Agriculture, PSNP Phase IV Programme Implementation Manual (déc. 2014)"
         article: "§ 2.1, p. 2-1"
         cle: et-moa-pim-2014
+        traductions:
+          en: {titre: "Ministry of Agriculture, PSNP Phase IV Programme Implementation Manual (December 2014)", article: "§ 2.1, p. 2-1"}
 
   - id: ratification-apl1-2005
     periode: "18 février 2005 (Proclamation 441/2005)"

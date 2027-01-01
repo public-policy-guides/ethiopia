@@ -3,7 +3,7 @@
 | Volume | Chapter | Status |
 |---|---|---|
 | Business profit tax | [Business profit tax](business-profit-tax/_business_profit_tax.html) | *In preparation* — first draft, automatically compared with the texts (4/4) — agreement not measured |
-| Excise tax | [Excise tax](excise-tax/_excise.html) | first draft, automatically compared with the texts (7/7) — agreement not measured |
+| Excise tax | [Excise tax](excise-tax/_excise.html) | first draft, automatically compared with the texts (7/7) · 1 figure matching an official source (World Bank) — agreement not measured |
 | Health insurance | [Health insurance](health-insurance/_health_insurance.html) | first draft, automatically compared with the texts (4/4) — agreement not measured |
 | Income tax on employment income | [Income tax on employment income](income-tax/_income_tax.html) | first draft, automatically compared with the texts (3/3) — agreement not measured |
 | Pension contributions | [Pension contributions](pension-contributions/_pensions.html) | first draft, automatically compared with the texts (5/5) — agreement not measured |

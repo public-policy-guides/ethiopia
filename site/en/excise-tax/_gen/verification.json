@@ -1,10 +1,10 @@
 {
  "_excise.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7). [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7) · 1 figure matching an official source (World Bank). [How this guide is verified](../verification.html)",
+  "level": 3
  },
  "index.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7). [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7) · 1 figure matching an official source (World Bank). [How this guide is verified](../verification.html)",
+  "level": 3
  }
 }
