@@ -154,6 +154,126 @@ entries:
         Tax charged on excisable goods manufactured in or imported into Ethiopia and on excisable services supplied by a licensed person, at the rates of the First Schedule (Proclamation No. 1186/2020, art. 5).
       synonymes: []
 
+  - id: excisable-goods
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1186-2020, locator: "art. 2(7)"}
+    references: []
+    voir_aussi: [excise-tax, excisable-services]
+    en:
+      terme: Excisable goods
+      definition: >-
+        The goods specified in Part I of the First Schedule to the Excise Tax Proclamation No. 1186/2020 (art. 2(7)).
+      synonymes: []
+
+  - id: excisable-services
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1186-2020, locator: "art. 2(8)"}
+    references: []
+    voir_aussi: [excise-tax, excisable-goods]
+    en:
+      terme: Excisable services
+      definition: >-
+        The services specified in Part II of the First Schedule to the Excise Tax Proclamation No. 1186/2020 (art. 2(8)).
+      synonymes: []
+
+  - id: licensed-manufacturer
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1186-2020, locator: "art. 2(20)"}
+    references: []
+    voir_aussi: [excise-tax, excisable-goods]
+    en:
+      terme: Licensed manufacturer
+      definition: >-
+        A person licensed to manufacture excisable goods (Proclamation No. 1186/2020, art. 2(20); the licence is required by art. 15).
+      synonymes: []
+
+  - id: ex-factory-selling-price
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1186-2020, locator: "art. 11(1)"}
+    references: []
+    voir_aussi: [excise-tax, cost-of-production]
+    en:
+      terme: Ex-factory selling price
+      definition: >-
+        The base of the excise tax on goods made in Ethiopia: the price paid by the purchaser where the manufacturer sells in an arm's length transaction, and otherwise the open market value of the goods when they leave the factory (art. 9(3) and 11).
+      synonymes: []
+
+  - id: cost-of-production
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-307-2002, locator: "art. 2(8)"}
+    references: []
+    voir_aussi: [excise-tax, ex-factory-selling-price]
+    en:
+      terme: Cost of production
+      definition: >-
+        Under the repealed Excise Tax Proclamation No. 307/2002, the base of the tax on goods made in Ethiopia: direct labour and raw material cost, cost of indirect inputs and overhead costs, excluding depreciation of machinery.
+      synonymes: []
+
+  - id: ad-valorem-rate
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1186-2020, locator: "art. 10(2), First Schedule"}
+    references: []
+    voir_aussi: [excise-tax, specific-rate]
+    en:
+      terme: Ad valorem rate
+      definition: >-
+        An excise rate expressed as a percentage of the excisable value of the good, as opposed to a specific rate; the only kind of rate in the Proclamation of 2002.
+      synonymes: []
+
+  - id: specific-rate
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1186-2020, locator: "art. 10(2), 12"}
+    references: []
+    voir_aussi: [excise-tax, ad-valorem-rate]
+    en:
+      terme: Specific rate
+      definition: >-
+        An excise rate fixed in birr per unit of quantity (litre, kilogram or pack) rather than as a percentage of value; the Authority adjusts it at least once a year for inflation (art. 10(2)).
+      synonymes: []
+
+  - id: excise-stamp
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1186-2020, locator: "art. 2(16)"}
+    references: []
+    voir_aussi: [excise-tax, excisable-goods]
+    en:
+      terme: Excise stamp
+      definition: >-
+        A mark or an object affixed on excisable goods to indicate that the excise tax has been paid on them (art. 2(16); the goods concerned are set by directive under art. 29).
+      synonymes: []
+
+  - id: new-vehicle
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1287-2023, locator: "art. 2(1), inserting art. 2(24)"}
+    references: []
+    voir_aussi: [excise-tax, used-vehicle]
+    en:
+      terme: New vehicle
+      definition: >-
+        A vehicle not used beyond a set age and mileage since its year of manufacture, including vehicles imported in knocked-down form for local assembly; for built-up vehicles of certain tariff headings, at most three calendar years and 4,000 km driven abroad (art. 2(24) as inserted in 2023).
+      synonymes: []
+
+  - id: used-vehicle
+    acronyme: null
+    statut: valide
+    source_definition: {ref: et-proc-1287-2023, locator: "art. 2(1), inserting art. 2(25)"}
+    references: []
+    voir_aussi: [excise-tax, new-vehicle]
+    en:
+      terme: Used vehicle
+      definition: >-
+        Any vehicle that is not a new vehicle; its age is counted from its manufacturing calendar year to the calendar year of its arrival at the Ethiopian customs territory (art. 2(25) as inserted in 2023).
+      synonymes: []
+
   - id: vat-withholding
     acronyme: null
     statut: valide

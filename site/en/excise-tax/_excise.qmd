@@ -12,8 +12,6 @@ Tax Proclamation No. 1186/2020, as amended by Proclamations No. 1229/2020 and No
 @et-proc-1229-2020; @et-proc-1287-2023]. The value added tax and the [turnover tax](#g-turnover-tax), with which the
 excise tax was created, are set out in the [value added tax volume](../vat/index.html#sec-vat).
 
-<!-- TODO (terminologue) : notions sans ancre de glossaire, employées dans ce chapitre — excisable goods (1186 art. 2(7)), excisable services (art. 2(8)), ex-factory selling price (art. 9(3), 11), specific rate / ad valorem rate (art. 10(2), 12), licensed manufacturer (art. 15), excise stamp (art. 29), cost of production (307 art. 2(8)), new vehicle / used vehicle (1287 art. 2(1)) ; voir note-excise.md §12 -->
-
 ::: {.callout-note appearance="simple"}
 ## How dates are read in this chapter {#sec-excise-dates}
 
@@ -47,11 +45,11 @@ English text is used here.
 
 The excise tax applies only to what the law lists. The Proclamation of 2002 annexed a Schedule of nineteen
 headings, from sugar and soft drinks to motor vehicles, carpets and toys [@et-proc-307-2002, Schedule,
-pp. 2023(A)-(B)]; since 2020 the list is the First Schedule, whose Part I names the excisable goods and Part II the
-excisable services [@et-proc-1186-2020, art. 2(7)-(8), p. 12279]. The tax is owed by the licensed manufacturer of
+pp. 2023(A)-(B)]; since 2020 the list is the First Schedule, whose Part I names the [excisable goods](#g-excisable-goods) and Part II the
+[excisable services](#g-excisable-services) [@et-proc-1186-2020, art. 2(7)-(8), p. 12279]. The tax is owed by the [licensed manufacturer](#g-licensed-manufacturer) of
 the goods, by their importer, or by the supplier of the service [@et-proc-1186-2020, art. 5(1) and 6,
 pp. 12283-12284]. It is assessed on the customs value of imported goods plus the customs duty payable on them, and
-on the ex-factory selling price of goods made in Ethiopia, excluding the value added tax
+on the [ex-factory selling price](#g-ex-factory-selling-price) of goods made in Ethiopia, excluding the value added tax
 [@et-proc-1186-2020, art. 9(2)-(3), p. 12286]. Fuel and motor vehicles at import, beer and soft drinks at
 production dominate the yield (@sec-excise-revenue).
 
@@ -66,10 +64,10 @@ bags.
 
 Three points stand out.
 
-- **The base and the nature of the rates have changed.** In 2002 the tax was assessed on the cost of production of
-  local goods and on the C.I.F. value of imports, at ad valorem rates only, from 10% to 100%
+- **The base and the nature of the rates have changed.** In 2002 the tax was assessed on the [cost of production](#g-cost-of-production) of
+  local goods and on the C.I.F. value of imports, at [ad valorem rates](#g-ad-valorem-rate) only, from 10% to 100%
   [@et-proc-307-2002, art. 5, p. 2012; Schedule, pp. 2023(A)-(B)]. Since 2020 it is assessed on the ex-factory
-  selling price, and the law provides for specific rates, charged per litre, kilogram or pack
+  selling price, and the law provides for [specific rates](#g-specific-rate), charged per litre, kilogram or pack
   [@et-proc-1186-2020, art. 9(3), 10(2) and 12, pp. 12286-12289]; the directive of 2024 combines the two kinds of
   rate for beer and tobacco (@sec-excise-computation).
 - **Rates move without a new law.** Since 2020 the Minister may raise or lower a rate of the First Schedule by up
@@ -142,7 +140,7 @@ The computation runs in six steps.
    service, when it is supplied [@et-proc-1186-2020, art. 7(1)-(4), p. 12284].
 3. **The excisable value is set.** At import it is the customs value of the goods plus the customs duty
    [@et-proc-1186-2020, art. 9(2), p. 12286]. At production it is the ex-factory selling price, excluding the
-   value added tax, the cost of excise stamps and the cost of returnable containers; where the sale is not at arm's
+   value added tax, the cost of [excise stamps](#g-excise-stamp) and the cost of returnable containers; where the sale is not at arm's
    length, the open market value at the time of removal is used, and the excise is shown separately on the invoice
    [@et-proc-1186-2020, art. 9(3) and 11, p. 12287]. For a service it is the fee, commission or charge payable,
    excluding the value added tax [@et-proc-1186-2020, art. 9(4)-(5), pp. 12286-12287].
@@ -294,10 +292,10 @@ goods on which excise tax is imposed because of the damage they inflict on the e
 "imposing excise tax on telecommunication services will help generate more revenue to finance development
 activities carried out by the Government" [@et-proc-1287-2023, preamble, p. 15106].
 
-The amendment first redefines its terms. Ethyl alcohol is alcohol "of purity of 80 degrees or more". A new vehicle
+The amendment first redefines its terms. Ethyl alcohol is alcohol "of purity of 80 degrees or more". A [new vehicle](#g-new-vehicle)
 is one assembled locally from imported kits, or a built-up vehicle of tariff headings 87.02 to 87.05 and 87.11 that
 reaches Ethiopian customs within three Gregorian calendar years, counting the year of manufacture, with no more than
-4,000 km driven abroad; for other vehicles the period is four years. Any other vehicle is a used vehicle, whose age
+4,000 km driven abroad; for other vehicles the period is four years. Any other vehicle is a [used vehicle](#g-used-vehicle), whose age
 is counted from its year of manufacture to the year of its arrival [@et-proc-1287-2023, art. 2(1), pp. 15107-15108].
 It then provides that the rate is that of the First Schedule "in force at the time the liability arises"
 [@et-proc-1287-2023, art. 2(2), p. 15108]; leaves the start of the excise tax on edible animal or vegetable fats and
