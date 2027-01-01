@@ -99,12 +99,12 @@
    ]
   },
   "en/excise-tax/index.html": {
-   "empreinte": "079aa7965804cf831ea1110ca69881675df12f62",
-   "empreinte_cellules": "72074d21f1503bc53a37b160452eff8d5458766a",
+   "empreinte": "7c923256b8d455d04a2afd4ea48b836bfe003402",
+   "empreinte_cellules": "6f2c49580412f0dccc4688dbd62dde23330da8ba",
    "empreinte_titres": "4bc21a8caee1b17b6781b1bc6f3ac150e50cf3bf",
    "figures": 0,
-   "mots_prose": 6218,
-   "n_cellules": 175,
+   "mots_prose": 6259,
+   "n_cellules": 245,
    "titres": [
     "Table of contents",
     "Excise tax",
