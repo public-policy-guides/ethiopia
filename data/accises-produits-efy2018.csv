@@ -1,0 +1,21 @@
+origine,code,poste,plan_birr,ligne_source
+domestic,1201,fuel,3432525,ከነዳጅና የነዳጅ ዉጤቶች
+domestic,1202,sugar,4862998294,ስኳር
+domestic,1203,salt,3665144,ከጨው
+domestic,1204,soft_drinks,9835177697,ለስላሳ መጠጥ
+domestic,1205,mineral_water,794001447,የማዕድን ውሃ
+domestic,1206,alcohol,2401123558,አልኮልና የአልኮል መጠጦች
+domestic,1207,beer,18564982039,ቢራ
+domestic,1208,tobacco,6827129117,ትምባሆና የትምባሆ ውጤቶች
+domestic,1209,textiles,1043678707,ጨርቃ ጨርቅና ልብሶች
+domestic,1212,plastics,79241689,የፕላስቲክ ምርቶች
+domestic,1219,other,5076736027,ሌሎች ዕቃዎች
+domestic,1200-1210,total,49492166244,በአገር ውስጥ ከሚመረቱ ዕቃዎች ኤክሳይዝ ታክስ
+imports,1331,fuel,80736030857,ነዳጅ
+imports,1332,motor_vehicles,20064480006,አውቶሞቢሎች
+imports,1333,textiles,5885693792,ጨርቃ ጨርቅ
+imports,1334,tobacco,254873992,ትምባሆና የትምባሆ ውጤቶች
+imports,1335,alcohol,908339252,አልኮልና የአልኮል መጠጦች
+imports,1349,other,3270721280,ሌሎች ዕቃዎች
+imports,1330-1340,total,111120139179,ከገቢ ዕቃዎች ኤክሳይዝ ታክስ
+federal,table3,tax_revenue,1099113000000,የታክስ ገቢ ድምር (Table 3, million birr)

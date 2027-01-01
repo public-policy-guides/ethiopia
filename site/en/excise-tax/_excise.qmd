@@ -450,12 +450,42 @@ on domestic goods, of which 18.6 billion on beer, 9.8 billion on soft drinks, 6.
 sugar and 2.4 billion on alcoholic drinks other than beer; and 111.1 billion on imports, of which 80.7 billion on
 fuel, 20.1 billion on motor vehicles and 5.9 billion on textiles [@et-mof-budget-efy2018, pp. 51-52]. On these
 forecasts, fuel alone would bring half of all excise revenue, and fuel and motor vehicles together more than
-three fifths; beer would remain the first source of excise on domestic production. These are planned amounts, not
-results.
+three fifths; beer would remain the first source of excise on domestic production. Excise as a whole would bring
+160.6 billion birr, 14.6% of the 1,099.1 billion birr of federal tax revenue planned for the year, against 7% in the
+estimate for 2024/25 [@et-mof-budget-efy2018, Table 3, p. 27]. These are planned amounts, not results.
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from ppg_core.quarto import racine
+rows = list(csv.DictReader(open(racine() / "data" / "accises-produits-efy2018.csv", encoding="utf-8")))
+lab = {"fuel": "Fuel and fuel products", "motor_vehicles": "Motor vehicles", "beer": "Beer",
+       "soft_drinks": "Soft drinks", "tobacco": "Tobacco and tobacco products", "textiles": "Textiles and clothing",
+       "sugar": "Sugar", "alcohol": "Alcohol and alcoholic drinks other than beer",
+       "mineral_water": "Mineral water", "plastics": "Plastic products", "salt": "Salt", "other": "Other goods"}
+val = {(r["origine"], r["poste"]): float(r["plan_birr"]) for r in rows}
+tot = val[("domestic", "total")] + val[("imports", "total")]
+def bn(x): return f"{x / 1e9:.1f}"
+produits = sorted(lab, key=lambda p: -(val.get(("domestic", p), 0) + val.get(("imports", p), 0)))
+produits.remove("other"); produits.append("other")
+print("| Product | Domestic goods | Imports | Total | % of excise revenue |")
+print("|---|--:|--:|--:|--:|")
+for p in produits:
+    d, i = val.get(("domestic", p)), val.get(("imports", p))
+    t = (d or 0) + (i or 0)
+    print(f"| {lab[p]} | {bn(d) if d is not None else '–'} | {bn(i) if i is not None else '–'} "
+          f"| {bn(t)} | {100 * t / tot:.1f} |")
+print(f"| Excise tax | {bn(val[('domestic', 'total')])} | {bn(val[('imports', 'total')])} | {bn(tot)} | 100.0 |")
+print()
+print(": Planned excise revenue by product in 2025/26 (2018 E.C.), billion birr. A dash marks a product with no line "
+      "in the budget. Fuel on domestic goods is planned at 3.4 million birr and salt at 3.7 million. "
+      "Source: [@et-mof-budget-efy2018, Table 3, p. 27, and pp. 51-52]. {#tbl-excise-revenue-products}")
+```
 
 <!-- TODO (rédacteur) : la série en % du PIB de l'étude MoF/IFS (2014/15-2022/23, Table A.2) n'est publiable qu'en famille « études », dans un encadré titré par sa source, après documentation de l'incohérence de ses sous-colonnes (note § 7) -->
 
-<!-- TODO (données) saisir le détail par produit du plan EFY 2018 (budget EFY 2018 vol. I, printed p. 51-52) et le total des recettes fiscales fédérales prévues pour 2018 (Table 3, printed p. 27 ; non relevé dans la note) ; PIB 2025/26 pour la part du PIB -->
+<!-- TODO (données) PIB 2025/26 (projection officielle) pour la part du PIB des accises prévues ; détail par produit saisi dans data/accises-produits-efy2018.csv (01/01/2027) -->
 
 <!-- TODO (documentaliste) série d'exécution budgétaire des accises 2003-2025 (MoF Annual Fiscal Performance) introuvable -->
 
